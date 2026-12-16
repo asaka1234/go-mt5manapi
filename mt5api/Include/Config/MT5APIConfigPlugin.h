@@ -103,5 +103,6 @@ public:
    virtual void      OnPluginUpdate(const IMTConPlugin* /*plugin*/) {  }
    virtual void      OnPluginDelete(const IMTConPlugin* /*plugin*/) {  }
    virtual void      OnPluginSync(void)                             {  }
+   virtual void      OnPluginShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

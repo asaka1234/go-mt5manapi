@@ -26,7 +26,7 @@ public:
    virtual int64_t   Ping(void) const=0;
    virtual MTAPIRES  Ping(const int64_t ping)=0;
    virtual int64_t   PingUnknown(void) const=0;
-//--- explicit destructor is prohibited
+   //--- explicit destructor is prohibited
 protected:
                     ~IMTConUltProviderPoint(void) {}
   };
@@ -102,7 +102,7 @@ public:
    virtual uint32_t  ParameterTotal(void) const=0;
    virtual MTAPIRES  ParameterNext(const uint32_t pos,IMTConParam* param) const=0;
    virtual MTAPIRES  ParameterGet(LPCWSTR name,IMTConParam* param) const=0;
-//--- explicit destructor is prohibited
+   //--- explicit destructor is prohibited
 protected:
                     ~IMTConUltProvider(void) {}
   };
@@ -116,5 +116,6 @@ public:
    virtual void      OnUltProviderUpdate(const IMTConUltProvider* /*config*/) {  }
    virtual void      OnUltProviderDelete(const IMTConUltProvider* /*config*/) {  }
    virtual void      OnUltProviderSync(void)                                  {  }
+   virtual void      OnUltProviderShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

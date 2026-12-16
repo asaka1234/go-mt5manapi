@@ -195,6 +195,11 @@ public:
    virtual uint32_t  StateReceivedNews(void) const=0;
    virtual uint32_t  StateTrafficIn(void) const=0;
    virtual uint32_t  StateTrafficOut(void) const=0;
+   virtual uint64_t  StateReceivedTicks64(void) const=0;
+   virtual uint64_t  StateReceivedBooks64(void) const=0;
+   virtual uint64_t  StateReceivedNews64(void) const=0;
+   virtual uint64_t  StateTrafficIn64(void) const=0;
+   virtual uint64_t  StateTrafficOut64(void) const=0;
    //--- explicit destructor is prohibited
 protected:
                     ~IMTConFeeder(void) {}
@@ -209,6 +214,7 @@ public:
    virtual void      OnFeederUpdate(const IMTConFeeder* /*feeder*/) {  }
    virtual void      OnFeederDelete(const IMTConFeeder* /*feeder*/) {  }
    virtual void      OnFeederSync(void)                             {  }
+   virtual void      OnFeederShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+
 

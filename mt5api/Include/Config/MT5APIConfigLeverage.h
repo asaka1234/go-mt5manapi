@@ -156,5 +156,6 @@ public:
    virtual MTAPIRES  HookLeverageAdd(const uint64_t /*login*/,IMTConLeverage* /*new_cfg*/)                                  { return(MT_RET_OK); }
    virtual MTAPIRES  HookLeverageUpdate(const uint64_t /*login*/,const IMTConLeverage* /*cfg*/,IMTConLeverage* /*new_cfg*/) { return(MT_RET_OK); }
    virtual MTAPIRES  HookLeverageDelete(const uint64_t /*login*/,const IMTConLeverage* /*cfg*/)                             { return(MT_RET_OK); }
+   virtual void      OnLeverageShift(const uint32_t /*pos*/,const int32_t /*shift*/)                                        {  }
   };
 //+------------------------------------------------------------------+ 

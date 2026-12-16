@@ -213,6 +213,11 @@ public:
    virtual uint32_t  StateTrafficOut(void) const=0;
    virtual uint32_t  StateTradesTotal(void) const=0;
    virtual uint32_t  StateTradesAverageTime(void) const=0;
+   virtual uint64_t  StateReceivedTicks64(void) const=0;
+   virtual uint64_t  StateReceivedBooks64(void) const=0;
+   virtual uint64_t  StateTrafficIn64(void) const=0;
+   virtual uint64_t  StateTrafficOut64(void) const=0;
+   virtual uint64_t  StateTradesTotal64(void) const=0;
    //--- explicit destructor is prohibited
 protected:
                     ~IMTConGateway(void) {}
@@ -227,6 +232,7 @@ public:
    virtual void      OnGatewayUpdate(const IMTConGateway* /*gateway*/) {  }
    virtual void      OnGatewayDelete(const IMTConGateway* /*gateway*/) {  }
    virtual void      OnGatewaySync(void)                               {  }
+   virtual void      OnGatewayShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+
 

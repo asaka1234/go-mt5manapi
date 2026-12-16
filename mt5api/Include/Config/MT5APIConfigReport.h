@@ -38,6 +38,14 @@ public:
       TYPE_LAST              =TYPE_TABLE,
       TYPE_ALL               =TYPE_HTML|TYPE_TABLE
      };
+   //--- report flags
+   enum EnFlags
+     {
+      FLAG_AUTO_REQUEST      =0x1,        // do first request automatically when report selected
+      //--- enumeration borders
+      FLAG_NONE              =0,
+      FLAG_ALL               =FLAG_AUTO_REQUEST,
+     };
    //--- common methods
    virtual void      Release(void)=0;
    virtual MTAPIRES  Assign(const IMTConReportModule* param)=0;
@@ -53,7 +61,7 @@ public:
    //--- report index in file
    virtual uint32_t  Index(void) const=0;
    //--- MT5 server-owner id
-   virtual uint64_t    Server(void) const=0;
+   virtual uint64_t  Server(void) const=0;
    //--- plugin version
    virtual uint32_t  Version(void) const=0;
    //--- plugin Server API version
@@ -72,6 +80,8 @@ public:
    virtual uint32_t  InputTotal(void) const=0;
    virtual MTAPIRES  InputNext(const uint32_t pos,IMTConParam* param) const=0;
    virtual MTAPIRES  InputGet(LPCWSTR name,IMTConParam* param) const=0;
+   //--- report flags
+   virtual uint64_t  Flags(void) const=0;
    //--- explicit destructor is prohibited
 protected:
                     ~IMTConReportModule(void) {}
@@ -130,5 +140,6 @@ public:
    virtual void      OnReportUpdate(const IMTConReport* /*report*/) {  }
    virtual void      OnReportDelete(const IMTConReport* /*report*/) {  }
    virtual void      OnReportSync(void)                             {  }
+   virtual void      OnReportShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

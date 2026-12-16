@@ -22,11 +22,19 @@ private:
    //--- constants
    enum constants
      {
+#ifdef SWIG
       SIG_DECIMAL    ='.',
       SIG_NEGATIVE   ='-',
       SIG_THOUSAND   =' ',
       VOLUME_K       ='K',
       VOLUME_M       ='M',
+#else
+      SIG_DECIMAL    =L'.',
+      SIG_NEGATIVE   =L'-',
+      SIG_THOUSAND   =L' ',
+      VOLUME_K       =L'K',
+      VOLUME_M       =L'M',
+#endif
      };
 
 public:
@@ -170,6 +178,7 @@ inline LPCWSTR SMTFormat::FormatError(const MTAPIRES retcode)
       { MT_RET_CFG_NO_LICENSE_FILE,   L"License file is absent"                 },
       { MT_RET_CFG_GATEWAY_LOGIN_EXIST,L"Gateway with same login already exists"},
       { MT_RET_CFG_INVALID_COMPANY    ,L"Company name does not belong to a license or whitelabel" },
+      { MT_RET_CFG_HOSTED_PLATFORM    ,L"Unable to cancel hosted instance with active trade/history servers" },
       //--- client errors
       { MT_RET_USR_LAST_ADMIN,        L"Last admin account cannot be deleted" },
       { MT_RET_USR_LOGIN_EXHAUSTED,   L"Login range exhausted"             },

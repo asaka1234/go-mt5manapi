@@ -64,5 +64,6 @@ public:
    virtual void      OnUltTranslateUpdate(const IMTConUltTranslate* /*config*/) {  }
    virtual void      OnUltTranslateDelete(const IMTConUltTranslate* /*config*/) {  }
    virtual void      OnUltTranslateSync(void)                                  {  }
+   virtual void      OnUltTranslateShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

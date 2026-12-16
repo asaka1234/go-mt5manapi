@@ -227,6 +227,14 @@ public:
    //--- overnight days EnOvernightDays
    virtual uint32_t  OvernightDays(void) const=0;
    virtual MTAPIRES  OvernightDays(const uint32_t days)=0;
+   //--- CRM client ID ranges for this trade server (inclusive boundaries)
+   virtual MTAPIRES  ClientsRangeAdd(IMTConServerRange* range)=0;
+   virtual MTAPIRES  ClientsRangeUpdate(const uint32_t pos,const IMTConServerRange* range)=0;
+   virtual MTAPIRES  ClientsRangeDelete(const uint32_t pos)=0;
+   virtual MTAPIRES  ClientsRangeClear(void)=0;
+   virtual MTAPIRES  ClientsRangeShift(const uint32_t pos,const int32_t shift)=0;
+   virtual uint32_t  ClientsRangeTotal(void) const=0;
+   virtual MTAPIRES  ClientsRangeNext(const uint32_t pos,IMTConServerRange* range) const=0;
    //--- explicit destructor is prohibited
 protected:
                     ~IMTConServerTrade(void) {}
@@ -703,5 +711,6 @@ public:
    virtual void      OnConServerUpdate(const IMTConServer* /*server*/) {  }
    virtual void      OnConServerDelete(const IMTConServer* /*server*/) {  }
    virtual void      OnConServerSync(void)                             {  }
+   virtual void      OnConServerShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

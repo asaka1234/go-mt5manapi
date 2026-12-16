@@ -1431,5 +1431,6 @@ public:
    virtual void      OnAutomationUpdate(const IMTConAutomation* /*config*/) {  }
    virtual void      OnAutomationDelete(const IMTConAutomation* /*config*/) {  }
    virtual void      OnAutomationSync(void)                                 {  }
+   virtual void      OnAutomationShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

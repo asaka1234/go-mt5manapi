@@ -256,5 +256,6 @@ public:
    virtual void      OnFundUpdate(const IMTConFund* /*config*/) {  }
    virtual void      OnFundDelete(const IMTConFund* /*config*/) {  }
    virtual void      OnFundSync(void)                           {  }
+   virtual void      OnFundShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

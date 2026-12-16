@@ -13,10 +13,11 @@ public:
    //--- confirm flags
    enum EnConfirmFlags
      {
-      CONFIRM_FLAG_NONE=0,          // none
-      CONFIRM_FLAG_TICK=1,          // add quoted price into MT5 price stream
+      CONFIRM_FLAG_NONE   =0x00000000, // none
+      CONFIRM_FLAG_TICK   =0x00000001, // add quoted price into MT5 price stream
+      CONFIRM_FLAG_COMMENT=0x00000002, // copy comment to canceled order
       //--- enumeration borders
-      CONFIRM_FLAG_ALL =CONFIRM_FLAG_TICK
+      CONFIRM_FLAG_ALL =CONFIRM_FLAG_TICK|CONFIRM_FLAG_COMMENT
      };
    //--- common methods
    virtual void      Release(void)=0;

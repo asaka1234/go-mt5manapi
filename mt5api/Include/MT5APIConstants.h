@@ -89,6 +89,7 @@ enum EnMTAPIRetcode
    MT_RET_CFG_NO_LICENSE_FILE   =2019,    // License file is absent
    MT_RET_CFG_GATEWAY_LOGIN_EXIST=2020,   // Gateway with same login already exist
    MT_RET_CFG_INVALID_COMPANY    =2021,   // Company name does not belong to a license or whitelabel
+   MT_RET_CFG_HOSTED_PLATFORM    =2022,   // Unable to cancel hosted instance with active trade/history servers
 //--- client management retcodes
    MT_RET_USR_LAST_ADMIN        =3001,    // Last admin account deleting
    MT_RET_USR_LOGIN_EXHAUSTED   =3002,    // Logins range exhausted

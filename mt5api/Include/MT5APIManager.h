@@ -8,8 +8,8 @@
 //+------------------------------------------------------------------+
 //| Manager API version                                              |
 //+------------------------------------------------------------------+
-#define MTManagerAPIVersion  6230
-#define MTManagerAPIDate     L"25 Sep 2026"
+#define MTManagerAPIVersion  6410
+#define MTManagerAPIDate     L"11 Dec 2026"
 
 #include <wincrypt.h>
 #include <cstdint>

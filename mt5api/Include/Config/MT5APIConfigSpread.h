@@ -107,5 +107,6 @@ public:
    virtual void      OnSpreadUpdate(const IMTConSpread* /*config*/) {  }
    virtual void      OnSpreadDelete(const IMTConSpread* /*config*/) {  }
    virtual void      OnSpreadSync(void)                             {  }
+   virtual void      OnSpreadShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

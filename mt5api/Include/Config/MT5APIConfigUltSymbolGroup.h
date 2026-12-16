@@ -20,7 +20,7 @@ public:
    //--- name
    virtual LPCWSTR   Name(void) const=0;
    virtual MTAPIRES  Name(LPCWSTR name)=0;
-//--- explicit destructor is prohibited
+   //--- explicit destructor is prohibited
 protected:
                     ~IMTConUltSymbolGroup(void) {}
   };
@@ -34,5 +34,6 @@ public:
    virtual void      OnUltSymbolGroupUpdate(const IMTConUltSymbolGroup* /*config*/) {  }
    virtual void      OnUltSymbolGroupDelete(const IMTConUltSymbolGroup* /*config*/) {  }
    virtual void      OnUltSymbolGroupSync(void)                                      {  }
+   virtual void      OnUltSymbolGroupShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

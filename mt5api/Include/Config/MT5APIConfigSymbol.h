@@ -978,5 +978,6 @@ public:
    virtual MTAPIRES  HookSymbolAdd(const uint64_t /*login*/,IMTConSymbol* /*new_cfg*/)                                { return(MT_RET_OK); }
    virtual MTAPIRES  HookSymbolUpdate(const uint64_t /*login*/,const IMTConSymbol* /*cfg*/,IMTConSymbol* /*new_cfg*/) { return(MT_RET_OK); }
    virtual MTAPIRES  HookSymbolDelete(const uint64_t /*login*/,const IMTConSymbol* /*cfg*/)                           { return(MT_RET_OK); }
+   virtual void      OnSymbolShift(const uint32_t /*pos*/,const int32_t /*shift*/)                                    {  }
   };
 //+------------------------------------------------------------------+

@@ -59,5 +59,6 @@ public:
    virtual void      OnEmailUpdate(const IMTConEmail* /*config*/) {  }
    virtual void      OnEmailDelete(const IMTConEmail* /*config*/) {  }
    virtual void      OnEmailSync(void)                            {  }
+   virtual void      OnEmailShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

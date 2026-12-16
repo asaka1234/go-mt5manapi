@@ -401,5 +401,6 @@ public:
    virtual void      OnSubscriptionCfgUpdate(const IMTConSubscription* /*config*/) {  }
    virtual void      OnSubscriptionCfgDelete(const IMTConSubscription* /*config*/) {  }
    virtual void      OnSubscriptionCfgSync(void)                                   {  }
+   virtual void      OnSubscriptionCfgShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

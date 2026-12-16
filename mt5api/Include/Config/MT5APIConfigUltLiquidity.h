@@ -89,7 +89,7 @@ public:
    //--- coverage leverage
    virtual uint32_t  CoverageLeverage(void) const=0;
    virtual MTAPIRES  CoverageLeverage(const uint32_t leverage)=0;
-//--- explicit destructor is prohibited
+   //--- explicit destructor is prohibited
 protected:
                     ~IMTConUltLiquidity(void) {}
   };
@@ -127,7 +127,7 @@ public:
    //--- parameter for FIX
    virtual LPCWSTR   ParameterFIXSenderSubID(void) const=0;
    virtual MTAPIRES  ParameterFIXSenderSubID(LPCWSTR id)=0;
-//--- explicit destructor is prohibited
+   //--- explicit destructor is prohibited
 protected:
                     ~IMTConUltLiquidityHistory(void) {}
   };
@@ -141,6 +141,7 @@ public:
    virtual void      OnUltLiquidityUpdate(const IMTConUltLiquidity* /*config*/) {  }
    virtual void      OnUltLiquidityDelete(const IMTConUltLiquidity* /*config*/) {  }
    virtual void      OnUltLiquiditySync(void)                                    {  }
+   virtual void      OnUltLiquidityShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+
 //| Config events notification interface                             |
@@ -152,5 +153,6 @@ public:
    virtual void      OnUltLiqHistoryUpdate(const IMTConUltLiquidityHistory* /*config*/) {  }
    virtual void      OnUltLiqHistoryDelete(const IMTConUltLiquidityHistory* /*config*/) {  }
    virtual void      OnUltLiqHistorySync(void)                                           {  }
+   virtual void      OnUltLiqHistoryShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

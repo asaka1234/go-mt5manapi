@@ -861,5 +861,6 @@ public:
    virtual MTAPIRES  HookGroupAdd(const uint64_t /*login*/,IMTConGroup* /*new_cfg*/)                               { return(MT_RET_OK); }
    virtual MTAPIRES  HookGroupUpdate(const uint64_t /*login*/,const IMTConGroup* /*cfg*/,IMTConGroup* /*new_cfg*/) { return(MT_RET_OK); }
    virtual MTAPIRES  HookGroupDelete(const uint64_t /*login*/,const IMTConGroup* /*cfg*/)                          { return(MT_RET_OK); }
+   virtual void      OnGroupShift(const uint32_t /*pos*/,const int32_t /*shift*/)                                  {  }
   };
 //+------------------------------------------------------------------+ 

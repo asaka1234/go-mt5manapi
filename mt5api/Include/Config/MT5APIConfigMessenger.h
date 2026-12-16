@@ -194,5 +194,6 @@ public:
    virtual void      OnMessengerUpdate(const IMTConMessenger* /*config*/) {  }
    virtual void      OnMessengerDelete(const IMTConMessenger* /*config*/) {  }
    virtual void      OnMessengerSync(void)                                {  }
+   virtual void      OnMessengerShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

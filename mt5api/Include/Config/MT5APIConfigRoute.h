@@ -35,6 +35,7 @@ public:
       CONDITION_DATETIME_DATE       =18,      // current date
       CONDITION_DATETIME_TIME       =19,      // current time (in minutes from 00:00)
       CONDITION_DATETIME_WEEKDAY    =20,      // current day of week 0 - sunday
+      CONDITION_REQUEST_SERVER_ID   =21,      // request trade server identifier
       //--- client data
       CONDITION_LOGIN               =1000,    // login
       CONDITION_GROUP               =1001,    // group
@@ -452,5 +453,6 @@ public:
    virtual void      OnRouteUpdate(const IMTConRoute* /*config*/) {  }
    virtual void      OnRouteDelete(const IMTConRoute* /*config*/) {  }
    virtual void      OnRouteSync(void)                            {  }
+   virtual void      OnRouteShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

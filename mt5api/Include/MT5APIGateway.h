@@ -7,8 +7,8 @@
 //+------------------------------------------------------------------+
 //| Gateway API version                                              |
 //+------------------------------------------------------------------+
-#define MTGatewayAPIVersion  6230
-#define MTGatewayAPIDate     L"25 Sep 2026"
+#define MTGatewayAPIVersion  6410
+#define MTGatewayAPIDate     L"11 Dec 2026"
 
 #include <wincrypt.h>
 #include <winsock2.h>

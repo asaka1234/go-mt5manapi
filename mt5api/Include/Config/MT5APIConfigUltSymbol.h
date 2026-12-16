@@ -17,7 +17,7 @@ public:
    //--- id
    virtual uint32_t  ID(void) const=0;
    virtual MTAPIRES  ID(const uint32_t id)=0;
-//--- explicit destructor is prohibited
+   //--- explicit destructor is prohibited
 protected:
                     ~IMTConUltSymbolLP(void) {}
   };
@@ -49,7 +49,7 @@ public:
    //--- EnDomLevelSides
    virtual uint32_t  Side(void) const=0;
    virtual MTAPIRES  Side(const uint32_t side)=0;
-//--- explicit destructor is prohibited
+   //--- explicit destructor is prohibited
 protected:
                     ~IMTConUltSymbolBand(void) {}
   };
@@ -81,7 +81,7 @@ public:
    //--- flags EnFlags
    virtual uint64_t  Flags(void) const=0;
    virtual MTAPIRES  Flags(const uint64_t flags)=0;
-//--- explicit destructor is prohibited
+   //--- explicit destructor is prohibited
 protected:
                     ~IMTConUltSymbolSyntheticCross(void) {}
   };
@@ -336,7 +336,7 @@ public:
    virtual MTAPIRES  ExecutionMarkupLossMax(const uint32_t markup)=0;
    //--- specific symbol interfaces
    virtual IMTConUltSymbolSyntheticCross* SyntheticCross(void)=0;
-//--- explicit destructor is prohibited
+   //--- explicit destructor is prohibited
 protected:
                     ~IMTConUltSymbol(void) {}
   };
@@ -350,5 +350,6 @@ public:
    virtual void      OnUltSymbolUpdate(const IMTConUltSymbol* /*config*/) {  }
    virtual void      OnUltSymbolDelete(const IMTConUltSymbol* /*config*/) {  }
    virtual void      OnUltSymbolSync(void)                               {  }
+   virtual void      OnUltSymbolShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

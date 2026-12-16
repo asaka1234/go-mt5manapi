@@ -89,6 +89,7 @@ public:
       CONDITION_REQUEST_DATE                  =2015,
       CONDITION_REQUEST_TIME                  =2016,
       CONDITION_REQUEST_WEEKDAY               =2017,
+      CONDITION_REQUEST_SERVER_ID             =2018,
       CONDITION_REQUEST_FIRST                 =CONDITION_REQUEST_SYMBOL,
       CONDITION_REQUEST_LAST                  =3000,
       //--- position
@@ -249,7 +250,7 @@ public:
    virtual MTAPIRES  ValueWeekDay(const uint32_t value)=0;
    virtual uint64_t  ValueVolumeExt(void) const=0;
    virtual MTAPIRES  ValueVolumeExt(const uint64_t value)=0;
-//--- explicit destructor is prohibited
+   //--- explicit destructor is prohibited
 protected:
                     ~IMTConUltRouteCondition(void) {}
   };
@@ -318,7 +319,7 @@ public:
    virtual MTAPIRES  ConditionShift(const uint32_t pos,const int32_t shift)=0;
    virtual uint32_t  ConditionTotal(void) const=0;
    virtual MTAPIRES  ConditionNext(const uint32_t pos,IMTConUltRouteCondition* condition) const=0;
-//--- explicit destructor is prohibited
+   //--- explicit destructor is prohibited
 protected:
                     ~IMTConUltRoute(void) {}
   };
@@ -332,5 +333,6 @@ public:
    virtual void      OnUltRouteUpdate(const IMTConUltRoute* /*config*/) {  }
    virtual void      OnUltRouteDelete(const IMTConUltRoute* /*config*/) {  }
    virtual void      OnUltRouteSync(void)                               {  }
+   virtual void      OnUltRouteShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

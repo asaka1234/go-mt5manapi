@@ -387,5 +387,6 @@ public:
    virtual void      OnUltLiquiditySymbolUpdate(const IMTConUltLiquiditySymbol* /*config*/) {  }
    virtual void      OnUltLiquiditySymbolDelete(const IMTConUltLiquiditySymbol* /*config*/) {  }
    virtual void      OnUltLiquiditySymbolSync(void)                                          {  }
+   virtual void      OnUltLiquiditySymbolShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

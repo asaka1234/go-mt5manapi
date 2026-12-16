@@ -50,6 +50,7 @@ public:
    virtual void      OnFirewallUpdate(const IMTConFirewall* /*config*/) {  }
    virtual void      OnFirewallDelete(const IMTConFirewall* /*config*/) {  }
    virtual void      OnFirewallSync(void)                               {  }
+   virtual void      OnFirewallShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+
 

@@ -252,5 +252,6 @@ public:
    virtual MTAPIRES  HookManagerAdd(const uint64_t /*login*/,IMTConManager* /*new_cfg*/)                                 { return(MT_RET_OK); }
    virtual MTAPIRES  HookManagerUpdate(const uint64_t /*login*/,const IMTConManager* /*cfg*/,IMTConManager* /*new_cfg*/) { return(MT_RET_OK); }
    virtual MTAPIRES  HookManagerDelete(const uint64_t /*login*/,const IMTConManager* /*cfg*/)                            { return(MT_RET_OK); }
+   virtual void      OnManagerShift(const uint32_t /*pos*/,const int32_t /*shift*/)                                      {  }
   };
 //+------------------------------------------------------------------+

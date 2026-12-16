@@ -210,7 +210,7 @@ public:
    //--- person last name
    virtual LPCWSTR   PersonLastName(void) const=0;
    virtual MTAPIRES  PersonLastName(LPCWSTR last_name)=0;
-   //--- person birth date
+   //--- person birth date (FILETIME)
    virtual int64_t   PersonBirthDate(void) const=0;
    virtual MTAPIRES  PersonBirthDate(const int64_t date)=0;
    //--- person citizenship

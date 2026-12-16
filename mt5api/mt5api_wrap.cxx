@@ -991,6 +991,16 @@ MTAPIRES SwigDirector_IMTConGroupSink::HookGroupDelete(uint64_t const arg0,IMTCo
   return c_result;
 }
 
+extern "C" void Swig_DirectorIMTConGroupSink_callback_OnGroupShift_mt5api_28337e7f9bb00307(int, intgo arg2, intgo arg3);
+void SwigDirector_IMTConGroupSink::OnGroupShift(uint32_t const arg0,int32_t const arg1) {
+  intgo swig_arg2;
+  intgo swig_arg3;
+  
+  swig_arg2 = (uint32_t)arg0; 
+  swig_arg3 = (int32_t)arg1; 
+  Swig_DirectorIMTConGroupSink_callback_OnGroupShift_mt5api_28337e7f9bb00307(go_val, swig_arg2, swig_arg3);
+}
+
 SwigDirector_IMTConHolidaySink::SwigDirector_IMTConHolidaySink(int swig_p)
     : IMTConHolidaySink(),
       go_val(swig_p), swig_mem(0)
@@ -1023,6 +1033,16 @@ void SwigDirector_IMTConHolidaySink::OnHolidayDelete(IMTConHoliday const *arg0) 
 extern "C" void Swig_DirectorIMTConHolidaySink_callback_OnHolidaySync_mt5api_28337e7f9bb00307(int);
 void SwigDirector_IMTConHolidaySink::OnHolidaySync() {
   Swig_DirectorIMTConHolidaySink_callback_OnHolidaySync_mt5api_28337e7f9bb00307(go_val);
+}
+
+extern "C" void Swig_DirectorIMTConHolidaySink_callback_OnHolidayShift_mt5api_28337e7f9bb00307(int, intgo arg2, intgo arg3);
+void SwigDirector_IMTConHolidaySink::OnHolidayShift(uint32_t const arg0,int32_t const arg1) {
+  intgo swig_arg2;
+  intgo swig_arg3;
+  
+  swig_arg2 = (uint32_t)arg0; 
+  swig_arg3 = (int32_t)arg1; 
+  Swig_DirectorIMTConHolidaySink_callback_OnHolidayShift_mt5api_28337e7f9bb00307(go_val, swig_arg2, swig_arg3);
 }
 
 SwigDirector_IMTConSymbolSink::SwigDirector_IMTConSymbolSink(int swig_p)
@@ -1103,6 +1123,16 @@ MTAPIRES SwigDirector_IMTConSymbolSink::HookSymbolDelete(uint64_t const arg0,IMT
   return c_result;
 }
 
+extern "C" void Swig_DirectorIMTConSymbolSink_callback_OnSymbolShift_mt5api_28337e7f9bb00307(int, intgo arg2, intgo arg3);
+void SwigDirector_IMTConSymbolSink::OnSymbolShift(uint32_t const arg0,int32_t const arg1) {
+  intgo swig_arg2;
+  intgo swig_arg3;
+  
+  swig_arg2 = (uint32_t)arg0; 
+  swig_arg3 = (int32_t)arg1; 
+  Swig_DirectorIMTConSymbolSink_callback_OnSymbolShift_mt5api_28337e7f9bb00307(go_val, swig_arg2, swig_arg3);
+}
+
 SwigDirector_IMTConLeverageSink::SwigDirector_IMTConLeverageSink(int swig_p)
     : IMTConLeverageSink(),
       go_val(swig_p), swig_mem(0)
@@ -1179,6 +1209,16 @@ MTAPIRES SwigDirector_IMTConLeverageSink::HookLeverageDelete(uint64_t const arg0
   result = Swig_DirectorIMTConLeverageSink_callback_HookLeverageDelete_mt5api_28337e7f9bb00307(go_val, swig_arg2, swig_arg3);
   c_result = (MTAPIRES)result; 
   return c_result;
+}
+
+extern "C" void Swig_DirectorIMTConLeverageSink_callback_OnLeverageShift_mt5api_28337e7f9bb00307(int, intgo arg2, intgo arg3);
+void SwigDirector_IMTConLeverageSink::OnLeverageShift(uint32_t const arg0,int32_t const arg1) {
+  intgo swig_arg2;
+  intgo swig_arg3;
+  
+  swig_arg2 = (uint32_t)arg0; 
+  swig_arg3 = (int32_t)arg1; 
+  Swig_DirectorIMTConLeverageSink_callback_OnLeverageShift_mt5api_28337e7f9bb00307(go_val, swig_arg2, swig_arg3);
 }
 
 SwigDirector_IMTTickSink::SwigDirector_IMTTickSink(int swig_p)
@@ -2281,7 +2321,7 @@ wchar_t *_wrap_MTGatewayAPIDate_mt5api_28337e7f9bb00307() {
   wchar_t *_swig_go_result;
   
   
-  result = L"25 Sep 2026";
+  result = L"11 Dec 2026";
   
   *(wchar_t **)&_swig_go_result = (wchar_t *)result; 
   return _swig_go_result;
@@ -7998,7 +8038,7 @@ wchar_t *_wrap_MTManagerAPIDate_mt5api_28337e7f9bb00307() {
   wchar_t *_swig_go_result;
   
   
-  result = L"25 Sep 2026";
+  result = L"11 Dec 2026";
   
   *(wchar_t **)&_swig_go_result = (wchar_t *)result; 
   return _swig_go_result;
@@ -34972,6 +35012,18 @@ intgo _wrap_MT_RET_CFG_INVALID_COMPANY_mt5api_28337e7f9bb00307() {
 }
 
 
+intgo _wrap_MT_RET_CFG_HOSTED_PLATFORM_mt5api_28337e7f9bb00307() {
+  EnMTAPIRetcode result;
+  intgo _swig_go_result;
+  
+  
+  result = MT_RET_CFG_HOSTED_PLATFORM;
+  
+  _swig_go_result = (intgo)result; 
+  return _swig_go_result;
+}
+
+
 intgo _wrap_MT_RET_USR_LAST_ADMIN_mt5api_28337e7f9bb00307() {
   EnMTAPIRetcode result;
   intgo _swig_go_result;
@@ -48837,6 +48889,20 @@ intgo _wrap__swig_DirectorIMTConGroupSink_upcall_HookGroupDelete_mt5api_28337e7f
 }
 
 
+void _wrap__swig_DirectorIMTConGroupSink_upcall_OnGroupShift_mt5api_28337e7f9bb00307(SwigDirector_IMTConGroupSink *_swig_go_0, intgo _swig_go_1, intgo _swig_go_2) {
+  SwigDirector_IMTConGroupSink *arg1 = 0 ;
+  uint32_t arg2 ;
+  int32_t arg3 ;
+  
+  arg1 = *(SwigDirector_IMTConGroupSink **)&_swig_go_0; 
+  arg2 = (uint32_t)_swig_go_1; 
+  arg3 = (int32_t)_swig_go_2; 
+  
+  arg1->_swig_upcall_OnGroupShift(arg2, arg3);
+  
+}
+
+
 void _wrap_IMTConGroupSink_OnGroupAdd_mt5api_28337e7f9bb00307(IMTConGroupSink *_swig_go_0, IMTConGroup *_swig_go_1) {
   IMTConGroupSink *arg1 = 0 ;
   IMTConGroup *arg2 = 0 ;
@@ -48933,6 +48999,20 @@ intgo _wrap_IMTConGroupSink_HookGroupDelete_mt5api_28337e7f9bb00307(IMTConGroupS
   result = (MTAPIRES)(arg1)->HookGroupDelete(arg2,(IMTConGroup const *)arg3);
   _swig_go_result = result; 
   return _swig_go_result;
+}
+
+
+void _wrap_IMTConGroupSink_OnGroupShift_mt5api_28337e7f9bb00307(IMTConGroupSink *_swig_go_0, intgo _swig_go_1, intgo _swig_go_2) {
+  IMTConGroupSink *arg1 = 0 ;
+  uint32_t arg2 ;
+  int32_t arg3 ;
+  
+  arg1 = *(IMTConGroupSink **)&_swig_go_0; 
+  arg2 = (uint32_t)_swig_go_1; 
+  arg3 = (int32_t)_swig_go_2; 
+  
+  (arg1)->OnGroupShift(arg2,arg3);
+  
 }
 
 
@@ -49476,6 +49556,20 @@ void _wrap__swig_DirectorIMTConHolidaySink_upcall_OnHolidaySync_mt5api_28337e7f9
 }
 
 
+void _wrap__swig_DirectorIMTConHolidaySink_upcall_OnHolidayShift_mt5api_28337e7f9bb00307(SwigDirector_IMTConHolidaySink *_swig_go_0, intgo _swig_go_1, intgo _swig_go_2) {
+  SwigDirector_IMTConHolidaySink *arg1 = 0 ;
+  uint32_t arg2 ;
+  int32_t arg3 ;
+  
+  arg1 = *(SwigDirector_IMTConHolidaySink **)&_swig_go_0; 
+  arg2 = (uint32_t)_swig_go_1; 
+  arg3 = (int32_t)_swig_go_2; 
+  
+  arg1->_swig_upcall_OnHolidayShift(arg2, arg3);
+  
+}
+
+
 void _wrap_IMTConHolidaySink_OnHolidayAdd_mt5api_28337e7f9bb00307(IMTConHolidaySink *_swig_go_0, IMTConHoliday *_swig_go_1) {
   IMTConHolidaySink *arg1 = 0 ;
   IMTConHoliday *arg2 = 0 ;
@@ -49518,6 +49612,20 @@ void _wrap_IMTConHolidaySink_OnHolidaySync_mt5api_28337e7f9bb00307(IMTConHoliday
   arg1 = *(IMTConHolidaySink **)&_swig_go_0; 
   
   (arg1)->OnHolidaySync();
+  
+}
+
+
+void _wrap_IMTConHolidaySink_OnHolidayShift_mt5api_28337e7f9bb00307(IMTConHolidaySink *_swig_go_0, intgo _swig_go_1, intgo _swig_go_2) {
+  IMTConHolidaySink *arg1 = 0 ;
+  uint32_t arg2 ;
+  int32_t arg3 ;
+  
+  arg1 = *(IMTConHolidaySink **)&_swig_go_0; 
+  arg2 = (uint32_t)_swig_go_1; 
+  arg3 = (int32_t)_swig_go_2; 
+  
+  (arg1)->OnHolidayShift(arg2,arg3);
   
 }
 
@@ -57987,6 +58095,20 @@ intgo _wrap__swig_DirectorIMTConSymbolSink_upcall_HookSymbolDelete_mt5api_28337e
 }
 
 
+void _wrap__swig_DirectorIMTConSymbolSink_upcall_OnSymbolShift_mt5api_28337e7f9bb00307(SwigDirector_IMTConSymbolSink *_swig_go_0, intgo _swig_go_1, intgo _swig_go_2) {
+  SwigDirector_IMTConSymbolSink *arg1 = 0 ;
+  uint32_t arg2 ;
+  int32_t arg3 ;
+  
+  arg1 = *(SwigDirector_IMTConSymbolSink **)&_swig_go_0; 
+  arg2 = (uint32_t)_swig_go_1; 
+  arg3 = (int32_t)_swig_go_2; 
+  
+  arg1->_swig_upcall_OnSymbolShift(arg2, arg3);
+  
+}
+
+
 void _wrap_IMTConSymbolSink_OnSymbolAdd_mt5api_28337e7f9bb00307(IMTConSymbolSink *_swig_go_0, IMTConSymbol *_swig_go_1) {
   IMTConSymbolSink *arg1 = 0 ;
   IMTConSymbol *arg2 = 0 ;
@@ -58086,6 +58208,20 @@ intgo _wrap_IMTConSymbolSink_HookSymbolDelete_mt5api_28337e7f9bb00307(IMTConSymb
 }
 
 
+void _wrap_IMTConSymbolSink_OnSymbolShift_mt5api_28337e7f9bb00307(IMTConSymbolSink *_swig_go_0, intgo _swig_go_1, intgo _swig_go_2) {
+  IMTConSymbolSink *arg1 = 0 ;
+  uint32_t arg2 ;
+  int32_t arg3 ;
+  
+  arg1 = *(IMTConSymbolSink **)&_swig_go_0; 
+  arg2 = (uint32_t)_swig_go_1; 
+  arg3 = (int32_t)_swig_go_2; 
+  
+  (arg1)->OnSymbolShift(arg2,arg3);
+  
+}
+
+
 IMTConSymbolSink *_wrap_new_IMTConSymbolSink_mt5api_28337e7f9bb00307() {
   IMTConSymbolSink *result = 0 ;
   IMTConSymbolSink *_swig_go_result;
@@ -58104,6 +58240,212 @@ void _wrap_delete_IMTConSymbolSink_mt5api_28337e7f9bb00307(IMTConSymbolSink *_sw
   
   delete arg1;
   
+}
+
+
+intgo _wrap_IMTCountryArray_MAX_TEXT_LENGTH_IMTCountryArray_mt5api_28337e7f9bb00307() {
+  unsigned int result;
+  intgo _swig_go_result;
+  
+  
+  result = (unsigned int)(IMTCountryArray::MAX_TEXT_LENGTH);
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+void _wrap_IMTCountryArray_Release_mt5api_28337e7f9bb00307(IMTCountryArray *_swig_go_0) {
+  IMTCountryArray *arg1 = 0 ;
+  
+  arg1 = *(IMTCountryArray **)&_swig_go_0; 
+  
+  (arg1)->Release();
+  
+}
+
+
+intgo _wrap_IMTCountryArray_Assign_mt5api_28337e7f9bb00307(IMTCountryArray *_swig_go_0, IMTCountryArray *_swig_go_1) {
+  IMTCountryArray *arg1 = 0 ;
+  IMTCountryArray *arg2 = 0 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTCountryArray **)&_swig_go_0; 
+  arg2 = *(IMTCountryArray **)&_swig_go_1; 
+  
+  result = (MTAPIRES)(arg1)->Assign((IMTCountryArray const *)arg2);
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTCountryArray_Clear_mt5api_28337e7f9bb00307(IMTCountryArray *_swig_go_0) {
+  IMTCountryArray *arg1 = 0 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTCountryArray **)&_swig_go_0; 
+  
+  result = (MTAPIRES)(arg1)->Clear();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTCountryArray_Add_mt5api_28337e7f9bb00307(IMTCountryArray *_swig_go_0, LPCWSTR *_swig_go_1) {
+  IMTCountryArray *arg1 = 0 ;
+  LPCWSTR arg2 ;
+  LPCWSTR *argp2 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTCountryArray **)&_swig_go_0; 
+  
+  argp2 = (LPCWSTR *)_swig_go_1;
+  if (argp2 == NULL) {
+    _swig_gopanic("Attempt to dereference null LPCWSTR");
+  }
+  arg2 = (LPCWSTR)*argp2;
+  
+  
+  result = (MTAPIRES)(arg1)->Add(SWIG_STD_MOVE(arg2));
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTCountryArray_Delete_mt5api_28337e7f9bb00307(IMTCountryArray *_swig_go_0, LPCWSTR *_swig_go_1) {
+  IMTCountryArray *arg1 = 0 ;
+  LPCWSTR arg2 ;
+  LPCWSTR *argp2 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTCountryArray **)&_swig_go_0; 
+  
+  argp2 = (LPCWSTR *)_swig_go_1;
+  if (argp2 == NULL) {
+    _swig_gopanic("Attempt to dereference null LPCWSTR");
+  }
+  arg2 = (LPCWSTR)*argp2;
+  
+  
+  result = (MTAPIRES)(arg1)->Delete(SWIG_STD_MOVE(arg2));
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+bool _wrap_IMTCountryArray_Contains_mt5api_28337e7f9bb00307(IMTCountryArray *_swig_go_0, LPCWSTR *_swig_go_1) {
+  IMTCountryArray *arg1 = 0 ;
+  LPCWSTR arg2 ;
+  LPCWSTR *argp2 ;
+  bool result;
+  bool _swig_go_result;
+  
+  arg1 = *(IMTCountryArray **)&_swig_go_0; 
+  
+  argp2 = (LPCWSTR *)_swig_go_1;
+  if (argp2 == NULL) {
+    _swig_gopanic("Attempt to dereference null LPCWSTR");
+  }
+  arg2 = (LPCWSTR)*argp2;
+  
+  
+  result = (bool)((IMTCountryArray const *)arg1)->Contains(SWIG_STD_MOVE(arg2));
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+bool _wrap_IMTCountryArray_Empty_mt5api_28337e7f9bb00307(IMTCountryArray *_swig_go_0) {
+  IMTCountryArray *arg1 = 0 ;
+  bool result;
+  bool _swig_go_result;
+  
+  arg1 = *(IMTCountryArray **)&_swig_go_0; 
+  
+  result = (bool)((IMTCountryArray const *)arg1)->Empty();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTCountryArray_Total_mt5api_28337e7f9bb00307(IMTCountryArray *_swig_go_0) {
+  IMTCountryArray *arg1 = 0 ;
+  uint32_t result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTCountryArray **)&_swig_go_0; 
+  
+  result = (uint32_t)((IMTCountryArray const *)arg1)->Total();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTCountryArray_Next_mt5api_28337e7f9bb00307(IMTCountryArray *_swig_go_0, intgo _swig_go_1, LPCWSTR *_swig_go_2, long long *_swig_go_3) {
+  IMTCountryArray *arg1 = 0 ;
+  uint32_t arg2 ;
+  LPCWSTR *arg3 = 0 ;
+  uint64_t *arg4 = 0 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTCountryArray **)&_swig_go_0; 
+  arg2 = (uint32_t)_swig_go_1; 
+  arg3 = *(LPCWSTR **)&_swig_go_2; 
+  arg4 = *(uint64_t **)&_swig_go_3; 
+  
+  result = (MTAPIRES)((IMTCountryArray const *)arg1)->Next(arg2,*arg3,*arg4);
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTCountryArray_Format_mt5api_28337e7f9bb00307(IMTCountryArray *_swig_go_0, LPWSTR *_swig_go_1, long long _swig_go_2) {
+  IMTCountryArray *arg1 = 0 ;
+  LPWSTR arg2 ;
+  uint64_t arg3 ;
+  LPWSTR *argp2 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTCountryArray **)&_swig_go_0; 
+  
+  argp2 = (LPWSTR *)_swig_go_1;
+  if (argp2 == NULL) {
+    _swig_gopanic("Attempt to dereference null LPWSTR");
+  }
+  arg2 = (LPWSTR)*argp2;
+  
+  arg3 = (uint64_t)_swig_go_2; 
+  
+  result = (MTAPIRES)((IMTCountryArray const *)arg1)->Format(SWIG_STD_MOVE(arg2),arg3);
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTCountryArray_Parse_mt5api_28337e7f9bb00307(IMTCountryArray *_swig_go_0, LPCWSTR *_swig_go_1) {
+  IMTCountryArray *arg1 = 0 ;
+  LPCWSTR arg2 ;
+  LPCWSTR *argp2 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTCountryArray **)&_swig_go_0; 
+  
+  argp2 = (LPCWSTR *)_swig_go_1;
+  if (argp2 == NULL) {
+    _swig_gopanic("Attempt to dereference null LPCWSTR");
+  }
+  arg2 = (LPCWSTR)*argp2;
+  
+  
+  result = (MTAPIRES)(arg1)->Parse(SWIG_STD_MOVE(arg2));
+  _swig_go_result = result; 
+  return _swig_go_result;
 }
 
 
@@ -58281,6 +58623,42 @@ intgo _wrap_TYPE_PERIOD_IMTConParam_mt5api_28337e7f9bb00307() {
   
   
   result = IMTConParam::TYPE_PERIOD;
+  
+  _swig_go_result = (intgo)result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_TYPE_ENUM_IMTConParam_mt5api_28337e7f9bb00307() {
+  IMTConParam::EnParamType result;
+  intgo _swig_go_result;
+  
+  
+  result = IMTConParam::TYPE_ENUM;
+  
+  _swig_go_result = (intgo)result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_TYPE_ENUM_SET_IMTConParam_mt5api_28337e7f9bb00307() {
+  IMTConParam::EnParamType result;
+  intgo _swig_go_result;
+  
+  
+  result = IMTConParam::TYPE_ENUM_SET;
+  
+  _swig_go_result = (intgo)result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_TYPE_COUNTRIES_IMTConParam_mt5api_28337e7f9bb00307() {
+  IMTConParam::EnParamType result;
+  intgo _swig_go_result;
+  
+  
+  result = IMTConParam::TYPE_COUNTRIES;
   
   _swig_go_result = (intgo)result; 
   return _swig_go_result;
@@ -58708,7 +59086,7 @@ COLORREF *_wrap_IMTConParam_ValueColor__SWIG_0_mt5api_28337e7f9bb00307(IMTConPar
 intgo _wrap_IMTConParam_ValueColor__SWIG_1_mt5api_28337e7f9bb00307(IMTConParam *_swig_go_0, COLORREF *_swig_go_1) {
   IMTConParam *arg1 = 0 ;
   COLORREF arg2 ;
-  COLORREF const *argp2 ;
+  COLORREF *argp2 ;
   MTAPIRES result;
   intgo _swig_go_result;
   
@@ -58716,7 +59094,7 @@ intgo _wrap_IMTConParam_ValueColor__SWIG_1_mt5api_28337e7f9bb00307(IMTConParam *
   
   argp2 = (COLORREF *)_swig_go_1;
   if (argp2 == NULL) {
-    _swig_gopanic("Attempt to dereference null COLORREF const");
+    _swig_gopanic("Attempt to dereference null COLORREF");
   }
   arg2 = (COLORREF)*argp2;
   
@@ -58869,6 +59247,231 @@ intgo _wrap_IMTConParam_ValuePeriod__SWIG_1_mt5api_28337e7f9bb00307(IMTConParam 
   arg2 = (MTPERIOD)_swig_go_1; 
   
   result = (MTAPIRES)(arg1)->ValuePeriod(arg2);
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTConParam_ValueEnum__SWIG_0_mt5api_28337e7f9bb00307(IMTConParam *_swig_go_0, LPCWSTR *_swig_go_1, long long *_swig_go_2) {
+  IMTConParam *arg1 = 0 ;
+  LPCWSTR *arg2 = 0 ;
+  uint64_t *arg3 = 0 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTConParam **)&_swig_go_0; 
+  arg2 = *(LPCWSTR **)&_swig_go_1; 
+  arg3 = *(uint64_t **)&_swig_go_2; 
+  
+  result = (MTAPIRES)((IMTConParam const *)arg1)->ValueEnum(*arg2,*arg3);
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTConParam_ValueEnum__SWIG_1_mt5api_28337e7f9bb00307(IMTConParam *_swig_go_0, LPCWSTR *_swig_go_1) {
+  IMTConParam *arg1 = 0 ;
+  LPCWSTR arg2 ;
+  LPCWSTR *argp2 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTConParam **)&_swig_go_0; 
+  
+  argp2 = (LPCWSTR *)_swig_go_1;
+  if (argp2 == NULL) {
+    _swig_gopanic("Attempt to dereference null LPCWSTR");
+  }
+  arg2 = (LPCWSTR)*argp2;
+  
+  
+  result = (MTAPIRES)(arg1)->ValueEnum(SWIG_STD_MOVE(arg2));
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTConParam_ValueEnumPossibleTotal_mt5api_28337e7f9bb00307(IMTConParam *_swig_go_0) {
+  IMTConParam *arg1 = 0 ;
+  uint32_t result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTConParam **)&_swig_go_0; 
+  
+  result = (uint32_t)((IMTConParam const *)arg1)->ValueEnumPossibleTotal();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTConParam_ValueEnumPossibleNext_mt5api_28337e7f9bb00307(IMTConParam *_swig_go_0, intgo _swig_go_1, LPCWSTR *_swig_go_2, long long *_swig_go_3) {
+  IMTConParam *arg1 = 0 ;
+  uint32_t arg2 ;
+  LPCWSTR *arg3 = 0 ;
+  uint64_t *arg4 = 0 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTConParam **)&_swig_go_0; 
+  arg2 = (uint32_t)_swig_go_1; 
+  arg3 = *(LPCWSTR **)&_swig_go_2; 
+  arg4 = *(uint64_t **)&_swig_go_3; 
+  
+  result = (MTAPIRES)((IMTConParam const *)arg1)->ValueEnumPossibleNext(arg2,*arg3,*arg4);
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTConParam_ValueEnumSetAdd_mt5api_28337e7f9bb00307(IMTConParam *_swig_go_0, LPCWSTR *_swig_go_1) {
+  IMTConParam *arg1 = 0 ;
+  LPCWSTR arg2 ;
+  LPCWSTR *argp2 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTConParam **)&_swig_go_0; 
+  
+  argp2 = (LPCWSTR *)_swig_go_1;
+  if (argp2 == NULL) {
+    _swig_gopanic("Attempt to dereference null LPCWSTR");
+  }
+  arg2 = (LPCWSTR)*argp2;
+  
+  
+  result = (MTAPIRES)(arg1)->ValueEnumSetAdd(SWIG_STD_MOVE(arg2));
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTConParam_ValueEnumSetDelete_mt5api_28337e7f9bb00307(IMTConParam *_swig_go_0, LPCWSTR *_swig_go_1) {
+  IMTConParam *arg1 = 0 ;
+  LPCWSTR arg2 ;
+  LPCWSTR *argp2 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTConParam **)&_swig_go_0; 
+  
+  argp2 = (LPCWSTR *)_swig_go_1;
+  if (argp2 == NULL) {
+    _swig_gopanic("Attempt to dereference null LPCWSTR");
+  }
+  arg2 = (LPCWSTR)*argp2;
+  
+  
+  result = (MTAPIRES)(arg1)->ValueEnumSetDelete(SWIG_STD_MOVE(arg2));
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+bool _wrap_IMTConParam_ValueEnumSetContains_mt5api_28337e7f9bb00307(IMTConParam *_swig_go_0, LPCWSTR *_swig_go_1) {
+  IMTConParam *arg1 = 0 ;
+  LPCWSTR arg2 ;
+  LPCWSTR *argp2 ;
+  bool result;
+  bool _swig_go_result;
+  
+  arg1 = *(IMTConParam **)&_swig_go_0; 
+  
+  argp2 = (LPCWSTR *)_swig_go_1;
+  if (argp2 == NULL) {
+    _swig_gopanic("Attempt to dereference null LPCWSTR");
+  }
+  arg2 = (LPCWSTR)*argp2;
+  
+  
+  result = (bool)((IMTConParam const *)arg1)->ValueEnumSetContains(SWIG_STD_MOVE(arg2));
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTConParam_ValueEnumSetTotal_mt5api_28337e7f9bb00307(IMTConParam *_swig_go_0) {
+  IMTConParam *arg1 = 0 ;
+  uint32_t result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTConParam **)&_swig_go_0; 
+  
+  result = (uint32_t)((IMTConParam const *)arg1)->ValueEnumSetTotal();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTConParam_ValueEnumSetNext_mt5api_28337e7f9bb00307(IMTConParam *_swig_go_0, intgo _swig_go_1, LPCWSTR *_swig_go_2, long long *_swig_go_3) {
+  IMTConParam *arg1 = 0 ;
+  uint32_t arg2 ;
+  LPCWSTR *arg3 = 0 ;
+  uint64_t *arg4 = 0 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTConParam **)&_swig_go_0; 
+  arg2 = (uint32_t)_swig_go_1; 
+  arg3 = *(LPCWSTR **)&_swig_go_2; 
+  arg4 = *(uint64_t **)&_swig_go_3; 
+  
+  result = (MTAPIRES)((IMTConParam const *)arg1)->ValueEnumSetNext(arg2,*arg3,*arg4);
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTConParam_ValueEnumSetClear_mt5api_28337e7f9bb00307(IMTConParam *_swig_go_0) {
+  IMTConParam *arg1 = 0 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTConParam **)&_swig_go_0; 
+  
+  result = (MTAPIRES)(arg1)->ValueEnumSetClear();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+IMTCountryArray *_wrap_IMTConParam_ValueCountriesCreate_mt5api_28337e7f9bb00307(IMTConParam *_swig_go_0) {
+  IMTConParam *arg1 = 0 ;
+  IMTCountryArray *result = 0 ;
+  IMTCountryArray *_swig_go_result;
+  
+  arg1 = *(IMTConParam **)&_swig_go_0; 
+  
+  result = (IMTCountryArray *)(arg1)->ValueCountriesCreate();
+  *(IMTCountryArray **)&_swig_go_result = (IMTCountryArray *)result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTConParam_ValueCountriesGet_mt5api_28337e7f9bb00307(IMTConParam *_swig_go_0, IMTCountryArray *_swig_go_1) {
+  IMTConParam *arg1 = 0 ;
+  IMTCountryArray *arg2 = 0 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTConParam **)&_swig_go_0; 
+  arg2 = *(IMTCountryArray **)&_swig_go_1; 
+  
+  result = (MTAPIRES)((IMTConParam const *)arg1)->ValueCountriesGet(arg2);
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_IMTConParam_ValueCountriesSet_mt5api_28337e7f9bb00307(IMTConParam *_swig_go_0, IMTCountryArray *_swig_go_1) {
+  IMTConParam *arg1 = 0 ;
+  IMTCountryArray *arg2 = 0 ;
+  MTAPIRES result;
+  intgo _swig_go_result;
+  
+  arg1 = *(IMTConParam **)&_swig_go_0; 
+  arg2 = *(IMTCountryArray **)&_swig_go_1; 
+  
+  result = (MTAPIRES)(arg1)->ValueCountriesSet((IMTCountryArray const *)arg2);
   _swig_go_result = result; 
   return _swig_go_result;
 }
@@ -60838,6 +61441,71 @@ intgo _wrap_IMTConFeeder_StateTrafficOut_mt5api_28337e7f9bb00307(IMTConFeeder *_
 }
 
 
+long long _wrap_IMTConFeeder_StateReceivedTicks64_mt5api_28337e7f9bb00307(IMTConFeeder *_swig_go_0) {
+  IMTConFeeder *arg1 = 0 ;
+  uint64_t result;
+  long long _swig_go_result;
+  
+  arg1 = *(IMTConFeeder **)&_swig_go_0; 
+  
+  result = (uint64_t)((IMTConFeeder const *)arg1)->StateReceivedTicks64();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+long long _wrap_IMTConFeeder_StateReceivedBooks64_mt5api_28337e7f9bb00307(IMTConFeeder *_swig_go_0) {
+  IMTConFeeder *arg1 = 0 ;
+  uint64_t result;
+  long long _swig_go_result;
+  
+  arg1 = *(IMTConFeeder **)&_swig_go_0; 
+  
+  result = (uint64_t)((IMTConFeeder const *)arg1)->StateReceivedBooks64();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+long long _wrap_IMTConFeeder_StateReceivedNews64_mt5api_28337e7f9bb00307(IMTConFeeder *_swig_go_0) {
+  IMTConFeeder *arg1 = 0 ;
+  uint64_t result;
+  long long _swig_go_result;
+  
+  arg1 = *(IMTConFeeder **)&_swig_go_0; 
+  
+  result = (uint64_t)((IMTConFeeder const *)arg1)->StateReceivedNews64();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+long long _wrap_IMTConFeeder_StateTrafficIn64_mt5api_28337e7f9bb00307(IMTConFeeder *_swig_go_0) {
+  IMTConFeeder *arg1 = 0 ;
+  uint64_t result;
+  long long _swig_go_result;
+  
+  arg1 = *(IMTConFeeder **)&_swig_go_0; 
+  
+  result = (uint64_t)((IMTConFeeder const *)arg1)->StateTrafficIn64();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+long long _wrap_IMTConFeeder_StateTrafficOut64_mt5api_28337e7f9bb00307(IMTConFeeder *_swig_go_0) {
+  IMTConFeeder *arg1 = 0 ;
+  uint64_t result;
+  long long _swig_go_result;
+  
+  arg1 = *(IMTConFeeder **)&_swig_go_0; 
+  
+  result = (uint64_t)((IMTConFeeder const *)arg1)->StateTrafficOut64();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
 void _wrap_IMTConFeederSink_OnFeederAdd_mt5api_28337e7f9bb00307(IMTConFeederSink *_swig_go_0, IMTConFeeder *_swig_go_1) {
   IMTConFeederSink *arg1 = 0 ;
   IMTConFeeder *arg2 = 0 ;
@@ -60880,6 +61548,20 @@ void _wrap_IMTConFeederSink_OnFeederSync_mt5api_28337e7f9bb00307(IMTConFeederSin
   arg1 = *(IMTConFeederSink **)&_swig_go_0; 
   
   (arg1)->OnFeederSync();
+  
+}
+
+
+void _wrap_IMTConFeederSink_OnFeederShift_mt5api_28337e7f9bb00307(IMTConFeederSink *_swig_go_0, intgo _swig_go_1, intgo _swig_go_2) {
+  IMTConFeederSink *arg1 = 0 ;
+  uint32_t arg2 ;
+  int32_t arg3 ;
+  
+  arg1 = *(IMTConFeederSink **)&_swig_go_0; 
+  arg2 = (uint32_t)_swig_go_1; 
+  arg3 = (int32_t)_swig_go_2; 
+  
+  (arg1)->OnFeederShift(arg2,arg3);
   
 }
 
@@ -62704,6 +63386,71 @@ intgo _wrap_IMTConGateway_StateTradesAverageTime_mt5api_28337e7f9bb00307(IMTConG
 }
 
 
+long long _wrap_IMTConGateway_StateReceivedTicks64_mt5api_28337e7f9bb00307(IMTConGateway *_swig_go_0) {
+  IMTConGateway *arg1 = 0 ;
+  uint64_t result;
+  long long _swig_go_result;
+  
+  arg1 = *(IMTConGateway **)&_swig_go_0; 
+  
+  result = (uint64_t)((IMTConGateway const *)arg1)->StateReceivedTicks64();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+long long _wrap_IMTConGateway_StateReceivedBooks64_mt5api_28337e7f9bb00307(IMTConGateway *_swig_go_0) {
+  IMTConGateway *arg1 = 0 ;
+  uint64_t result;
+  long long _swig_go_result;
+  
+  arg1 = *(IMTConGateway **)&_swig_go_0; 
+  
+  result = (uint64_t)((IMTConGateway const *)arg1)->StateReceivedBooks64();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+long long _wrap_IMTConGateway_StateTrafficIn64_mt5api_28337e7f9bb00307(IMTConGateway *_swig_go_0) {
+  IMTConGateway *arg1 = 0 ;
+  uint64_t result;
+  long long _swig_go_result;
+  
+  arg1 = *(IMTConGateway **)&_swig_go_0; 
+  
+  result = (uint64_t)((IMTConGateway const *)arg1)->StateTrafficIn64();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+long long _wrap_IMTConGateway_StateTrafficOut64_mt5api_28337e7f9bb00307(IMTConGateway *_swig_go_0) {
+  IMTConGateway *arg1 = 0 ;
+  uint64_t result;
+  long long _swig_go_result;
+  
+  arg1 = *(IMTConGateway **)&_swig_go_0; 
+  
+  result = (uint64_t)((IMTConGateway const *)arg1)->StateTrafficOut64();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
+long long _wrap_IMTConGateway_StateTradesTotal64_mt5api_28337e7f9bb00307(IMTConGateway *_swig_go_0) {
+  IMTConGateway *arg1 = 0 ;
+  uint64_t result;
+  long long _swig_go_result;
+  
+  arg1 = *(IMTConGateway **)&_swig_go_0; 
+  
+  result = (uint64_t)((IMTConGateway const *)arg1)->StateTradesTotal64();
+  _swig_go_result = result; 
+  return _swig_go_result;
+}
+
+
 void _wrap_IMTConGatewaySink_OnGatewayAdd_mt5api_28337e7f9bb00307(IMTConGatewaySink *_swig_go_0, IMTConGateway *_swig_go_1) {
   IMTConGatewaySink *arg1 = 0 ;
   IMTConGateway *arg2 = 0 ;
@@ -62746,6 +63493,20 @@ void _wrap_IMTConGatewaySink_OnGatewaySync_mt5api_28337e7f9bb00307(IMTConGateway
   arg1 = *(IMTConGatewaySink **)&_swig_go_0; 
   
   (arg1)->OnGatewaySync();
+  
+}
+
+
+void _wrap_IMTConGatewaySink_OnGatewayShift_mt5api_28337e7f9bb00307(IMTConGatewaySink *_swig_go_0, intgo _swig_go_1, intgo _swig_go_2) {
+  IMTConGatewaySink *arg1 = 0 ;
+  uint32_t arg2 ;
+  int32_t arg3 ;
+  
+  arg1 = *(IMTConGatewaySink **)&_swig_go_0; 
+  arg2 = (uint32_t)_swig_go_1; 
+  arg3 = (int32_t)_swig_go_2; 
+  
+  (arg1)->OnGatewayShift(arg2,arg3);
   
 }
 
@@ -63963,6 +64724,20 @@ intgo _wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageDelete_mt5api_28
 }
 
 
+void _wrap__swig_DirectorIMTConLeverageSink_upcall_OnLeverageShift_mt5api_28337e7f9bb00307(SwigDirector_IMTConLeverageSink *_swig_go_0, intgo _swig_go_1, intgo _swig_go_2) {
+  SwigDirector_IMTConLeverageSink *arg1 = 0 ;
+  uint32_t arg2 ;
+  int32_t arg3 ;
+  
+  arg1 = *(SwigDirector_IMTConLeverageSink **)&_swig_go_0; 
+  arg2 = (uint32_t)_swig_go_1; 
+  arg3 = (int32_t)_swig_go_2; 
+  
+  arg1->_swig_upcall_OnLeverageShift(arg2, arg3);
+  
+}
+
+
 void _wrap_IMTConLeverageSink_OnLeverageAdd_mt5api_28337e7f9bb00307(IMTConLeverageSink *_swig_go_0, IMTConLeverage *_swig_go_1) {
   IMTConLeverageSink *arg1 = 0 ;
   IMTConLeverage *arg2 = 0 ;
@@ -64059,6 +64834,20 @@ intgo _wrap_IMTConLeverageSink_HookLeverageDelete_mt5api_28337e7f9bb00307(IMTCon
   result = (MTAPIRES)(arg1)->HookLeverageDelete(arg2,(IMTConLeverage const *)arg3);
   _swig_go_result = result; 
   return _swig_go_result;
+}
+
+
+void _wrap_IMTConLeverageSink_OnLeverageShift_mt5api_28337e7f9bb00307(IMTConLeverageSink *_swig_go_0, intgo _swig_go_1, intgo _swig_go_2) {
+  IMTConLeverageSink *arg1 = 0 ;
+  uint32_t arg2 ;
+  int32_t arg3 ;
+  
+  arg1 = *(IMTConLeverageSink **)&_swig_go_0; 
+  arg2 = (uint32_t)_swig_go_1; 
+  arg3 = (int32_t)_swig_go_2; 
+  
+  (arg1)->OnLeverageShift(arg2,arg3);
+  
 }
 
 
@@ -83325,6 +84114,18 @@ intgo _wrap_CONFIRM_FLAG_TICK_IMTConfirm_mt5api_28337e7f9bb00307() {
   
   
   result = IMTConfirm::CONFIRM_FLAG_TICK;
+  
+  _swig_go_result = (intgo)result; 
+  return _swig_go_result;
+}
+
+
+intgo _wrap_CONFIRM_FLAG_COMMENT_IMTConfirm_mt5api_28337e7f9bb00307() {
+  IMTConfirm::EnConfirmFlags result;
+  intgo _swig_go_result;
+  
+  
+  result = IMTConfirm::CONFIRM_FLAG_COMMENT;
   
   _swig_go_result = (intgo)result; 
   return _swig_go_result;

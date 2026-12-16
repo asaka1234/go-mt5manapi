@@ -114,5 +114,6 @@ public:
    virtual void      OnHistorySyncUpdate(const IMTConHistorySync* /*config*/) {  }
    virtual void      OnHistorySyncDelete(const IMTConHistorySync* /*config*/) {  }
    virtual void      OnHistorySyncSync(void)                                  {  }
+   virtual void      OnHistorySyncShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+

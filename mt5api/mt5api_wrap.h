@@ -168,6 +168,10 @@ class SwigDirector_IMTConGroupSink : public IMTConGroupSink
     return IMTConGroupSink::HookGroupDelete(arg0,arg1);
   }
   virtual MTAPIRES HookGroupDelete(uint64_t const arg0,IMTConGroup const *arg1);
+  void _swig_upcall_OnGroupShift(uint32_t const arg0,int32_t const arg1) {
+    IMTConGroupSink::OnGroupShift(arg0,arg1);
+  }
+  virtual void OnGroupShift(uint32_t const arg0,int32_t const arg1);
  private:
   intgo go_val;
   Swig_memory *swig_mem;
@@ -193,6 +197,10 @@ class SwigDirector_IMTConHolidaySink : public IMTConHolidaySink
     IMTConHolidaySink::OnHolidaySync();
   }
   virtual void OnHolidaySync();
+  void _swig_upcall_OnHolidayShift(uint32_t const arg0,int32_t const arg1) {
+    IMTConHolidaySink::OnHolidayShift(arg0,arg1);
+  }
+  virtual void OnHolidayShift(uint32_t const arg0,int32_t const arg1);
  private:
   intgo go_val;
   Swig_memory *swig_mem;
@@ -230,6 +238,10 @@ class SwigDirector_IMTConSymbolSink : public IMTConSymbolSink
     return IMTConSymbolSink::HookSymbolDelete(arg0,arg1);
   }
   virtual MTAPIRES HookSymbolDelete(uint64_t const arg0,IMTConSymbol const *arg1);
+  void _swig_upcall_OnSymbolShift(uint32_t const arg0,int32_t const arg1) {
+    IMTConSymbolSink::OnSymbolShift(arg0,arg1);
+  }
+  virtual void OnSymbolShift(uint32_t const arg0,int32_t const arg1);
  private:
   intgo go_val;
   Swig_memory *swig_mem;
@@ -267,6 +279,10 @@ class SwigDirector_IMTConLeverageSink : public IMTConLeverageSink
     return IMTConLeverageSink::HookLeverageDelete(arg0,arg1);
   }
   virtual MTAPIRES HookLeverageDelete(uint64_t const arg0,IMTConLeverage const *arg1);
+  void _swig_upcall_OnLeverageShift(uint32_t const arg0,int32_t const arg1) {
+    IMTConLeverageSink::OnLeverageShift(arg0,arg1);
+  }
+  virtual void OnLeverageShift(uint32_t const arg0,int32_t const arg1);
  private:
   intgo go_val;
   Swig_memory *swig_mem;

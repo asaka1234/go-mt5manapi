@@ -5,6 +5,35 @@
 //+------------------------------------------------------------------+
 #pragma once
 //+------------------------------------------------------------------+
+//| Country set interface                                            |
+//+------------------------------------------------------------------+
+class IMTCountryArray
+  {
+public:
+   //--- constants
+   static constexpr uint32_t MAX_TEXT_LENGTH=2034; // maximum text representation buffer size including the terminating zero
+
+public:
+   //--- common methods
+   virtual void      Release(void)=0;
+   virtual MTAPIRES  Assign(const IMTCountryArray *countries)=0;
+   virtual MTAPIRES  Clear(void)=0;
+   //--- country set operations
+   virtual MTAPIRES  Add(LPCWSTR country)=0;
+   virtual MTAPIRES  Delete(LPCWSTR country)=0;
+   virtual bool      Contains(LPCWSTR country) const=0;
+   virtual bool      Empty(void) const=0;
+   //--- enumeration
+   virtual uint32_t  Total(void) const=0;
+   virtual MTAPIRES  Next(uint32_t pos,LPCWSTR &value,uint64_t &length) const=0;
+   //--- text representation
+   virtual MTAPIRES  Format(LPWSTR value,uint64_t capacity) const=0;
+   virtual MTAPIRES  Parse(LPCWSTR value)=0;
+   //--- explicit destructor is prohibited
+protected:
+                    ~IMTCountryArray(void) {}
+  };
+//+------------------------------------------------------------------+
 //| Name-value parameter interface                                   |
 //+------------------------------------------------------------------+
 class IMTConParam
@@ -28,9 +57,12 @@ public:
       TYPE_ULTENCY_PROVIDER        =12,  // Ultency liquidity provider
       TYPE_ULTENCY_SYMBOLS         =13,  // Ultency aggregated symbols list
       TYPE_PERIOD                  =14,  // period
+      TYPE_ENUM                    =15,  // enumerated string value
+      TYPE_ENUM_SET                =16,  // set of enumerated string values
+      TYPE_COUNTRIES               =17,  // set of country codes
       //--- enumeration borders
       TYPE_FIRST                   =TYPE_STRING,
-      TYPE_LAST                    =TYPE_PERIOD
+      TYPE_LAST                    =TYPE_COUNTRIES
      };
    //--- common methods
    virtual void      Release(void)=0;
@@ -41,7 +73,7 @@ public:
    virtual MTAPIRES  Name(LPCWSTR name)=0;
    //--- parameter type
    virtual uint32_t  Type(void) const=0;
-   virtual MTAPIRES  Type(const uint32_t type)=0;
+   virtual MTAPIRES  Type(uint32_t type)=0;
    //--- parameter value (raw string)
    virtual LPCWSTR   Value(void) const=0;
    virtual MTAPIRES  Value(LPCWSTR value)=0;
@@ -50,16 +82,16 @@ public:
    virtual MTAPIRES  ValueString(LPCWSTR value)=0;
    //--- parameter value integer
    virtual int64_t   ValueInt(void) const=0;
-   virtual MTAPIRES  ValueInt(const int64_t value)=0;
+   virtual MTAPIRES  ValueInt(int64_t value)=0;
    //--- parameter value float
    virtual double    ValueFloat(void) const=0;
-   virtual MTAPIRES  ValueFloat(const double value)=0;
+   virtual MTAPIRES  ValueFloat(double value)=0;
    //--- parameter value time
    virtual int64_t   ValueTime(void) const=0;
-   virtual MTAPIRES  ValueTime(const int64_t value)=0;
+   virtual MTAPIRES  ValueTime(int64_t value)=0;
    //--- parameter value datetime
    virtual int64_t   ValueDatetime(void) const=0;
-   virtual MTAPIRES  ValueDatetime(const int64_t value)=0;
+   virtual MTAPIRES  ValueDatetime(int64_t value)=0;
    //--- parameter value groups
    virtual LPCWSTR   ValueGroups(void) const=0;
    virtual MTAPIRES  ValueGroups(LPCWSTR value)=0;
@@ -68,10 +100,10 @@ public:
    virtual MTAPIRES  ValueSymbols(LPCWSTR value)=0;
    //--- parameter value bool
    virtual bool      ValueBool(void) const=0;
-   virtual MTAPIRES  ValueBool(const bool value)=0;
+   virtual MTAPIRES  ValueBool(bool value)=0;
    //--- parameter value color
    virtual COLORREF  ValueColor(void) const=0;
-   virtual MTAPIRES  ValueColor(const COLORREF value)=0;
+   virtual MTAPIRES  ValueColor(COLORREF value)=0;
    //--- parameter value gateway
    virtual uint64_t  ValueGateway(void) const=0;
    virtual MTAPIRES  ValueGateway(uint64_t value)=0;
@@ -87,6 +119,23 @@ public:
    //--- parameter value period
    virtual MTPERIOD  ValuePeriod(void) const=0;
    virtual MTAPIRES  ValuePeriod(MTPERIOD value)=0;
+   //--- parameter value enum
+   virtual MTAPIRES  ValueEnum(LPCWSTR &value,uint64_t &length) const=0;
+   virtual MTAPIRES  ValueEnum(LPCWSTR value)=0;
+   //--- possible enum and enum set values
+   virtual uint32_t  ValueEnumPossibleTotal(void) const=0;
+   virtual MTAPIRES  ValueEnumPossibleNext(uint32_t pos,LPCWSTR &value,uint64_t &length) const=0;
+   //--- parameter value enum set
+   virtual MTAPIRES  ValueEnumSetAdd(LPCWSTR value)=0;
+   virtual MTAPIRES  ValueEnumSetDelete(LPCWSTR value)=0;
+   virtual bool      ValueEnumSetContains(LPCWSTR value) const=0;
+   virtual uint32_t  ValueEnumSetTotal(void) const=0;
+   virtual MTAPIRES  ValueEnumSetNext(uint32_t pos,LPCWSTR &value,uint64_t &length) const=0;
+   virtual MTAPIRES  ValueEnumSetClear(void)=0;
+   //--- country set creation
+   virtual IMTCountryArray* ValueCountriesCreate(void)=0;
+   virtual MTAPIRES  ValueCountriesGet(IMTCountryArray *countries) const=0;
+   virtual MTAPIRES  ValueCountriesSet(const IMTCountryArray *countries)=0;
    //--- explicit destructor is prohibited
 protected:
                     ~IMTConParam(void) {}
@@ -107,15 +156,15 @@ public:
    virtual MTAPIRES  Add(IMTConParamArray* array)=0;
    virtual MTAPIRES  AddCopy(const IMTConParamArray* array)=0;
    //--- delete & detach
-   virtual MTAPIRES  Delete(const uint32_t pos)=0;
-   virtual IMTConParam* Detach(const uint32_t pos)=0;
+   virtual MTAPIRES  Delete(uint32_t pos)=0;
+   virtual IMTConParam* Detach(uint32_t pos)=0;
    //--- update
-   virtual MTAPIRES  Update(const uint32_t pos,IMTConParam* param)=0;
-   virtual MTAPIRES  UpdateCopy(const uint32_t pos,const IMTConParam* param)=0;
-   virtual MTAPIRES  Shift(const uint32_t pos,const int32_t shift)=0;
+   virtual MTAPIRES  Update(uint32_t pos,IMTConParam* param)=0;
+   virtual MTAPIRES  UpdateCopy(uint32_t pos,const IMTConParam* param)=0;
+   virtual MTAPIRES  Shift(uint32_t pos,int32_t shift)=0;
    //--- data access
    virtual uint32_t  Total(void) const=0;
-   virtual IMTConParam* Next(const uint32_t index) const=0;
+   virtual IMTConParam* Next(uint32_t index) const=0;
    //--- sorting and search
    virtual MTAPIRES  Sort(MTSortFunctionPtr sort_function)=0;
    virtual int32_t   Search(const void *key,MTSortFunctionPtr sort_function) const=0;

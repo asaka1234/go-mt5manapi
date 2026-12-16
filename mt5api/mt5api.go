@@ -709,7 +709,7 @@ typedef long long swig_type_679;
 typedef long long swig_type_680;
 typedef long long swig_type_681;
 typedef long long swig_type_682;
-typedef void* swig_type_683;
+typedef long long swig_type_683;
 typedef void* swig_type_684;
 typedef void* swig_type_685;
 typedef void* swig_type_686;
@@ -717,31 +717,31 @@ typedef void* swig_type_687;
 typedef void* swig_type_688;
 typedef void* swig_type_689;
 typedef void* swig_type_690;
-typedef long long swig_type_691;
+typedef void* swig_type_691;
 typedef long long swig_type_692;
 typedef long long swig_type_693;
 typedef long long swig_type_694;
 typedef long long swig_type_695;
 typedef long long swig_type_696;
-typedef void* swig_type_697;
-typedef void* swig_type_698;
-typedef void* swig_type_699;
-typedef void* swig_type_700;
-typedef void* swig_type_701;
-typedef void* swig_type_702;
-typedef void* swig_type_703;
-typedef void* swig_type_704;
+typedef long long swig_type_697;
+typedef long long swig_type_698;
+typedef long long swig_type_699;
+typedef long long swig_type_700;
+typedef long long swig_type_701;
+typedef long long swig_type_702;
+typedef long long swig_type_703;
+typedef long long swig_type_704;
 typedef long long swig_type_705;
 typedef long long swig_type_706;
 typedef long long swig_type_707;
-typedef long long swig_type_708;
-typedef long long swig_type_709;
-typedef long long swig_type_710;
-typedef long long swig_type_711;
-typedef long long swig_type_712;
-typedef long long swig_type_713;
-typedef long long swig_type_714;
-typedef long long swig_type_715;
+typedef void* swig_type_708;
+typedef void* swig_type_709;
+typedef void* swig_type_710;
+typedef void* swig_type_711;
+typedef void* swig_type_712;
+typedef void* swig_type_713;
+typedef void* swig_type_714;
+typedef void* swig_type_715;
 typedef long long swig_type_716;
 typedef long long swig_type_717;
 typedef long long swig_type_718;
@@ -823,25 +823,25 @@ typedef long long swig_type_793;
 typedef long long swig_type_794;
 typedef long long swig_type_795;
 typedef long long swig_type_796;
-typedef void* swig_type_797;
-typedef void* swig_type_798;
-typedef void* swig_type_799;
-typedef void* swig_type_800;
-typedef void* swig_type_801;
-typedef void* swig_type_802;
-typedef void* swig_type_803;
-typedef void* swig_type_804;
+typedef long long swig_type_797;
+typedef long long swig_type_798;
+typedef long long swig_type_799;
+typedef long long swig_type_800;
+typedef long long swig_type_801;
+typedef long long swig_type_802;
+typedef long long swig_type_803;
+typedef long long swig_type_804;
 typedef long long swig_type_805;
 typedef long long swig_type_806;
 typedef long long swig_type_807;
-typedef long long swig_type_808;
-typedef long long swig_type_809;
-typedef long long swig_type_810;
-typedef long long swig_type_811;
-typedef long long swig_type_812;
-typedef long long swig_type_813;
-typedef long long swig_type_814;
-typedef long long swig_type_815;
+typedef void* swig_type_808;
+typedef void* swig_type_809;
+typedef void* swig_type_810;
+typedef void* swig_type_811;
+typedef void* swig_type_812;
+typedef void* swig_type_813;
+typedef void* swig_type_814;
+typedef void* swig_type_815;
 typedef long long swig_type_816;
 typedef long long swig_type_817;
 typedef long long swig_type_818;
@@ -866,25 +866,25 @@ typedef long long swig_type_836;
 typedef long long swig_type_837;
 typedef long long swig_type_838;
 typedef long long swig_type_839;
-typedef void* swig_type_840;
-typedef void* swig_type_841;
-typedef void* swig_type_842;
-typedef void* swig_type_843;
-typedef void* swig_type_844;
-typedef void* swig_type_845;
-typedef void* swig_type_846;
-typedef void* swig_type_847;
+typedef long long swig_type_840;
+typedef long long swig_type_841;
+typedef long long swig_type_842;
+typedef long long swig_type_843;
+typedef long long swig_type_844;
+typedef long long swig_type_845;
+typedef long long swig_type_846;
+typedef long long swig_type_847;
 typedef long long swig_type_848;
 typedef long long swig_type_849;
 typedef long long swig_type_850;
-typedef long long swig_type_851;
-typedef long long swig_type_852;
-typedef long long swig_type_853;
-typedef long long swig_type_854;
-typedef long long swig_type_855;
-typedef long long swig_type_856;
-typedef long long swig_type_857;
-typedef long long swig_type_858;
+typedef void* swig_type_851;
+typedef void* swig_type_852;
+typedef void* swig_type_853;
+typedef void* swig_type_854;
+typedef void* swig_type_855;
+typedef void* swig_type_856;
+typedef void* swig_type_857;
+typedef void* swig_type_858;
 typedef long long swig_type_859;
 typedef long long swig_type_860;
 typedef long long swig_type_861;
@@ -896,18 +896,18 @@ typedef long long swig_type_866;
 typedef long long swig_type_867;
 typedef long long swig_type_868;
 typedef long long swig_type_869;
-typedef void* swig_type_870;
-typedef void* swig_type_871;
-typedef void* swig_type_872;
-typedef void* swig_type_873;
-typedef void* swig_type_874;
-typedef void* swig_type_875;
-typedef void* swig_type_876;
-typedef void* swig_type_877;
+typedef long long swig_type_870;
+typedef long long swig_type_871;
+typedef long long swig_type_872;
+typedef long long swig_type_873;
+typedef long long swig_type_874;
+typedef long long swig_type_875;
+typedef long long swig_type_876;
+typedef long long swig_type_877;
 typedef long long swig_type_878;
 typedef long long swig_type_879;
 typedef long long swig_type_880;
-typedef long long swig_type_881;
+typedef void* swig_type_881;
 typedef void* swig_type_882;
 typedef void* swig_type_883;
 typedef void* swig_type_884;
@@ -915,18 +915,18 @@ typedef void* swig_type_885;
 typedef void* swig_type_886;
 typedef void* swig_type_887;
 typedef void* swig_type_888;
-typedef void* swig_type_889;
+typedef long long swig_type_889;
 typedef long long swig_type_890;
 typedef long long swig_type_891;
 typedef long long swig_type_892;
-typedef long long swig_type_893;
-typedef long long swig_type_894;
-typedef long long swig_type_895;
-typedef long long swig_type_896;
-typedef long long swig_type_897;
-typedef long long swig_type_898;
-typedef long long swig_type_899;
-typedef long long swig_type_900;
+typedef void* swig_type_893;
+typedef void* swig_type_894;
+typedef void* swig_type_895;
+typedef void* swig_type_896;
+typedef void* swig_type_897;
+typedef void* swig_type_898;
+typedef void* swig_type_899;
+typedef void* swig_type_900;
 typedef long long swig_type_901;
 typedef long long swig_type_902;
 typedef long long swig_type_903;
@@ -951,25 +951,25 @@ typedef long long swig_type_921;
 typedef long long swig_type_922;
 typedef long long swig_type_923;
 typedef long long swig_type_924;
-typedef void* swig_type_925;
-typedef void* swig_type_926;
-typedef void* swig_type_927;
-typedef void* swig_type_928;
-typedef void* swig_type_929;
-typedef void* swig_type_930;
-typedef void* swig_type_931;
-typedef void* swig_type_932;
+typedef long long swig_type_925;
+typedef long long swig_type_926;
+typedef long long swig_type_927;
+typedef long long swig_type_928;
+typedef long long swig_type_929;
+typedef long long swig_type_930;
+typedef long long swig_type_931;
+typedef long long swig_type_932;
 typedef long long swig_type_933;
 typedef long long swig_type_934;
 typedef long long swig_type_935;
-typedef long long swig_type_936;
-typedef long long swig_type_937;
-typedef long long swig_type_938;
-typedef long long swig_type_939;
-typedef long long swig_type_940;
-typedef long long swig_type_941;
-typedef long long swig_type_942;
-typedef long long swig_type_943;
+typedef void* swig_type_936;
+typedef void* swig_type_937;
+typedef void* swig_type_938;
+typedef void* swig_type_939;
+typedef void* swig_type_940;
+typedef void* swig_type_941;
+typedef void* swig_type_942;
+typedef void* swig_type_943;
 typedef long long swig_type_944;
 typedef long long swig_type_945;
 typedef long long swig_type_946;
@@ -997,49 +997,49 @@ typedef long long swig_type_967;
 typedef long long swig_type_968;
 typedef long long swig_type_969;
 typedef long long swig_type_970;
-typedef void* swig_type_971;
-typedef void* swig_type_972;
-typedef void* swig_type_973;
-typedef void* swig_type_974;
-typedef void* swig_type_975;
-typedef void* swig_type_976;
-typedef void* swig_type_977;
-typedef void* swig_type_978;
+typedef long long swig_type_971;
+typedef long long swig_type_972;
+typedef long long swig_type_973;
+typedef long long swig_type_974;
+typedef long long swig_type_975;
+typedef long long swig_type_976;
+typedef long long swig_type_977;
+typedef long long swig_type_978;
 typedef long long swig_type_979;
 typedef long long swig_type_980;
 typedef long long swig_type_981;
-typedef long long swig_type_982;
-typedef long long swig_type_983;
-typedef long long swig_type_984;
-typedef long long swig_type_985;
-typedef long long swig_type_986;
-typedef long long swig_type_987;
-typedef long long swig_type_988;
-typedef long long swig_type_989;
+typedef void* swig_type_982;
+typedef void* swig_type_983;
+typedef void* swig_type_984;
+typedef void* swig_type_985;
+typedef void* swig_type_986;
+typedef void* swig_type_987;
+typedef void* swig_type_988;
+typedef void* swig_type_989;
 typedef long long swig_type_990;
 typedef long long swig_type_991;
 typedef long long swig_type_992;
 typedef long long swig_type_993;
 typedef long long swig_type_994;
-typedef void* swig_type_995;
-typedef void* swig_type_996;
-typedef void* swig_type_997;
-typedef void* swig_type_998;
-typedef void* swig_type_999;
-typedef void* swig_type_1000;
-typedef void* swig_type_1001;
-typedef void* swig_type_1002;
+typedef long long swig_type_995;
+typedef long long swig_type_996;
+typedef long long swig_type_997;
+typedef long long swig_type_998;
+typedef long long swig_type_999;
+typedef long long swig_type_1000;
+typedef long long swig_type_1001;
+typedef long long swig_type_1002;
 typedef long long swig_type_1003;
 typedef long long swig_type_1004;
 typedef long long swig_type_1005;
-typedef long long swig_type_1006;
-typedef long long swig_type_1007;
-typedef long long swig_type_1008;
-typedef long long swig_type_1009;
-typedef long long swig_type_1010;
-typedef long long swig_type_1011;
-typedef long long swig_type_1012;
-typedef long long swig_type_1013;
+typedef void* swig_type_1006;
+typedef void* swig_type_1007;
+typedef void* swig_type_1008;
+typedef void* swig_type_1009;
+typedef void* swig_type_1010;
+typedef void* swig_type_1011;
+typedef void* swig_type_1012;
+typedef void* swig_type_1013;
 typedef long long swig_type_1014;
 typedef long long swig_type_1015;
 typedef long long swig_type_1016;
@@ -1087,6 +1087,17 @@ typedef long long swig_type_1057;
 typedef long long swig_type_1058;
 typedef long long swig_type_1059;
 typedef long long swig_type_1060;
+typedef long long swig_type_1061;
+typedef long long swig_type_1062;
+typedef long long swig_type_1063;
+typedef long long swig_type_1064;
+typedef long long swig_type_1065;
+typedef long long swig_type_1066;
+typedef long long swig_type_1067;
+typedef long long swig_type_1068;
+typedef long long swig_type_1069;
+typedef long long swig_type_1070;
+typedef long long swig_type_1071;
 extern void _wrap_Swig_free_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_Swig_malloc_mt5api_28337e7f9bb00307(swig_intgo arg1);
 extern uintptr_t _wrap_new_WArgv_mt5api_28337e7f9bb00307(void);
@@ -3110,6 +3121,7 @@ extern swig_intgo _wrap_MT_RET_CFG_ANOTHER_SWITCH_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_MT_RET_CFG_NO_LICENSE_FILE_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_MT_RET_CFG_GATEWAY_LOGIN_EXIST_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_MT_RET_CFG_INVALID_COMPANY_mt5api_28337e7f9bb00307(void);
+extern swig_intgo _wrap_MT_RET_CFG_HOSTED_PLATFORM_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_MT_RET_USR_LAST_ADMIN_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_MT_RET_USR_LOGIN_EXHAUSTED_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_MT_RET_USR_LOGIN_PROHIBITED_mt5api_28337e7f9bb00307(void);
@@ -4090,6 +4102,7 @@ extern void _wrap__swig_DirectorIMTConGroupSink_upcall_OnGroupSync_mt5api_28337e
 extern swig_intgo _wrap__swig_DirectorIMTConGroupSink_upcall_HookGroupAdd_mt5api_28337e7f9bb00307(uintptr_t, swig_type_629 arg0, uintptr_t arg1);
 extern swig_intgo _wrap__swig_DirectorIMTConGroupSink_upcall_HookGroupUpdate_mt5api_28337e7f9bb00307(uintptr_t, swig_type_630 arg0, uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap__swig_DirectorIMTConGroupSink_upcall_HookGroupDelete_mt5api_28337e7f9bb00307(uintptr_t, swig_type_631 arg0, uintptr_t arg1);
+extern void _wrap__swig_DirectorIMTConGroupSink_upcall_OnGroupShift_mt5api_28337e7f9bb00307(uintptr_t, swig_intgo arg0, swig_intgo arg1);
 extern void _wrap_IMTConGroupSink_OnGroupAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConGroupSink_OnGroupUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConGroupSink_OnGroupDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
@@ -4097,6 +4110,7 @@ extern void _wrap_IMTConGroupSink_OnGroupSync_mt5api_28337e7f9bb00307(uintptr_t 
 extern swig_intgo _wrap_IMTConGroupSink_HookGroupAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_629 arg2, uintptr_t arg3);
 extern swig_intgo _wrap_IMTConGroupSink_HookGroupUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_630 arg2, uintptr_t arg3, uintptr_t arg4);
 extern swig_intgo _wrap_IMTConGroupSink_HookGroupDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_631 arg2, uintptr_t arg3);
+extern void _wrap_IMTConGroupSink_OnGroupShift_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_intgo arg3);
 extern uintptr_t _wrap_new_IMTConGroupSink_mt5api_28337e7f9bb00307(void);
 extern void _wrap_delete_IMTConGroupSink_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_HOLIDAY_DISABLED_IMTConHoliday_mt5api_28337e7f9bb00307(void);
@@ -4136,10 +4150,12 @@ extern void _wrap__swig_DirectorIMTConHolidaySink_upcall_OnHolidayAdd_mt5api_283
 extern void _wrap__swig_DirectorIMTConHolidaySink_upcall_OnHolidayUpdate_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
 extern void _wrap__swig_DirectorIMTConHolidaySink_upcall_OnHolidayDelete_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
 extern void _wrap__swig_DirectorIMTConHolidaySink_upcall_OnHolidaySync_mt5api_28337e7f9bb00307(uintptr_t);
+extern void _wrap__swig_DirectorIMTConHolidaySink_upcall_OnHolidayShift_mt5api_28337e7f9bb00307(uintptr_t, swig_intgo arg0, swig_intgo arg1);
 extern void _wrap_IMTConHolidaySink_OnHolidayAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConHolidaySink_OnHolidayUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConHolidaySink_OnHolidayDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConHolidaySink_OnHolidaySync_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_IMTConHolidaySink_OnHolidayShift_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_intgo arg3);
 extern uintptr_t _wrap_new_IMTConHolidaySink_mt5api_28337e7f9bb00307(void);
 extern void _wrap_delete_IMTConHolidaySink_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_IMTConSymbolSession_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -4783,6 +4799,7 @@ extern void _wrap__swig_DirectorIMTConSymbolSink_upcall_OnSymbolSync_mt5api_2833
 extern swig_intgo _wrap__swig_DirectorIMTConSymbolSink_upcall_HookSymbolAdd_mt5api_28337e7f9bb00307(uintptr_t, swig_type_668 arg0, uintptr_t arg1);
 extern swig_intgo _wrap__swig_DirectorIMTConSymbolSink_upcall_HookSymbolUpdate_mt5api_28337e7f9bb00307(uintptr_t, swig_type_669 arg0, uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap__swig_DirectorIMTConSymbolSink_upcall_HookSymbolDelete_mt5api_28337e7f9bb00307(uintptr_t, swig_type_670 arg0, uintptr_t arg1);
+extern void _wrap__swig_DirectorIMTConSymbolSink_upcall_OnSymbolShift_mt5api_28337e7f9bb00307(uintptr_t, swig_intgo arg0, swig_intgo arg1);
 extern void _wrap_IMTConSymbolSink_OnSymbolAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConSymbolSink_OnSymbolUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConSymbolSink_OnSymbolDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
@@ -4790,8 +4807,21 @@ extern void _wrap_IMTConSymbolSink_OnSymbolSync_mt5api_28337e7f9bb00307(uintptr_
 extern swig_intgo _wrap_IMTConSymbolSink_HookSymbolAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_668 arg2, uintptr_t arg3);
 extern swig_intgo _wrap_IMTConSymbolSink_HookSymbolUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_669 arg2, uintptr_t arg3, uintptr_t arg4);
 extern swig_intgo _wrap_IMTConSymbolSink_HookSymbolDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_670 arg2, uintptr_t arg3);
+extern void _wrap_IMTConSymbolSink_OnSymbolShift_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_intgo arg3);
 extern uintptr_t _wrap_new_IMTConSymbolSink_mt5api_28337e7f9bb00307(void);
 extern void _wrap_delete_IMTConSymbolSink_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTCountryArray_MAX_TEXT_LENGTH_IMTCountryArray_mt5api_28337e7f9bb00307(void);
+extern void _wrap_IMTCountryArray_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTCountryArray_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
+extern swig_intgo _wrap_IMTCountryArray_Clear_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTCountryArray_Add_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
+extern swig_intgo _wrap_IMTCountryArray_Delete_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
+extern _Bool _wrap_IMTCountryArray_Contains_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
+extern _Bool _wrap_IMTCountryArray_Empty_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTCountryArray_Total_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTCountryArray_Next_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, uintptr_t arg3, swig_voidp arg4);
+extern swig_intgo _wrap_IMTCountryArray_Format_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_671 arg3);
+extern swig_intgo _wrap_IMTCountryArray_Parse_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_TYPE_STRING_IMTConParam_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_TYPE_INT_IMTConParam_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_TYPE_FLOAT_IMTConParam_mt5api_28337e7f9bb00307(void);
@@ -4807,6 +4837,9 @@ extern swig_intgo _wrap_TYPE_ULTENCY_MATCHING_ENGINE_IMTConParam_mt5api_28337e7f
 extern swig_intgo _wrap_TYPE_ULTENCY_PROVIDER_IMTConParam_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_TYPE_ULTENCY_SYMBOLS_IMTConParam_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_TYPE_PERIOD_IMTConParam_mt5api_28337e7f9bb00307(void);
+extern swig_intgo _wrap_TYPE_ENUM_IMTConParam_mt5api_28337e7f9bb00307(void);
+extern swig_intgo _wrap_TYPE_ENUM_SET_IMTConParam_mt5api_28337e7f9bb00307(void);
+extern swig_intgo _wrap_TYPE_COUNTRIES_IMTConParam_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_TYPE_FIRST_IMTConParam_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_TYPE_LAST_IMTConParam_mt5api_28337e7f9bb00307(void);
 extern void _wrap_IMTConParam_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -4820,14 +4853,14 @@ extern uintptr_t _wrap_IMTConParam_Value__SWIG_0_mt5api_28337e7f9bb00307(uintptr
 extern swig_intgo _wrap_IMTConParam_Value__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern uintptr_t _wrap_IMTConParam_ValueString__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConParam_ValueString__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_671 _wrap_IMTConParam_ValueInt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTConParam_ValueInt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_672 arg2);
+extern swig_type_672 _wrap_IMTConParam_ValueInt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTConParam_ValueInt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_673 arg2);
 extern double _wrap_IMTConParam_ValueFloat__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConParam_ValueFloat__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_673 _wrap_IMTConParam_ValueTime__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTConParam_ValueTime__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_674 arg2);
-extern swig_type_675 _wrap_IMTConParam_ValueDatetime__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTConParam_ValueDatetime__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_676 arg2);
+extern swig_type_674 _wrap_IMTConParam_ValueTime__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTConParam_ValueTime__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_675 arg2);
+extern swig_type_676 _wrap_IMTConParam_ValueDatetime__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTConParam_ValueDatetime__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_677 arg2);
 extern uintptr_t _wrap_IMTConParam_ValueGroups__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConParam_ValueGroups__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern uintptr_t _wrap_IMTConParam_ValueSymbols__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -4836,16 +4869,29 @@ extern _Bool _wrap_IMTConParam_ValueBool__SWIG_0_mt5api_28337e7f9bb00307(uintptr
 extern swig_intgo _wrap_IMTConParam_ValueBool__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, _Bool arg2);
 extern uintptr_t _wrap_IMTConParam_ValueColor__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConParam_ValueColor__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_677 _wrap_IMTConParam_ValueGateway__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTConParam_ValueGateway__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_678 arg2);
-extern swig_type_679 _wrap_IMTConParam_ValueUltencyMatchingEngine__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTConParam_ValueUltencyMatchingEngine__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_680 arg2);
-extern swig_type_681 _wrap_IMTConParam_ValueUltencyProvider__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTConParam_ValueUltencyProvider__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_682 arg2);
+extern swig_type_678 _wrap_IMTConParam_ValueGateway__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTConParam_ValueGateway__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_679 arg2);
+extern swig_type_680 _wrap_IMTConParam_ValueUltencyMatchingEngine__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTConParam_ValueUltencyMatchingEngine__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_681 arg2);
+extern swig_type_682 _wrap_IMTConParam_ValueUltencyProvider__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTConParam_ValueUltencyProvider__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_683 arg2);
 extern uintptr_t _wrap_IMTConParam_ValueUltencySymbols__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConParam_ValueUltencySymbols__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern short _wrap_IMTConParam_ValuePeriod__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConParam_ValuePeriod__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2);
+extern swig_intgo _wrap_IMTConParam_ValueEnum__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_voidp arg3);
+extern swig_intgo _wrap_IMTConParam_ValueEnum__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
+extern swig_intgo _wrap_IMTConParam_ValueEnumPossibleTotal_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTConParam_ValueEnumPossibleNext_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, uintptr_t arg3, swig_voidp arg4);
+extern swig_intgo _wrap_IMTConParam_ValueEnumSetAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
+extern swig_intgo _wrap_IMTConParam_ValueEnumSetDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
+extern _Bool _wrap_IMTConParam_ValueEnumSetContains_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
+extern swig_intgo _wrap_IMTConParam_ValueEnumSetTotal_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTConParam_ValueEnumSetNext_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, uintptr_t arg3, swig_voidp arg4);
+extern swig_intgo _wrap_IMTConParam_ValueEnumSetClear_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern uintptr_t _wrap_IMTConParam_ValueCountriesCreate_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTConParam_ValueCountriesGet_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
+extern swig_intgo _wrap_IMTConParam_ValueCountriesSet_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConParamArray_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConParamArray_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTConParamArray_Clear_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -4860,14 +4906,14 @@ extern swig_intgo _wrap_IMTConParamArray_UpdateCopy_mt5api_28337e7f9bb00307(uint
 extern swig_intgo _wrap_IMTConParamArray_Shift_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_intgo arg3);
 extern swig_intgo _wrap_IMTConParamArray_Total_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTConParamArray_Next_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_intgo _wrap_IMTConParamArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_683 arg2);
-extern swig_intgo _wrap_IMTConParamArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_684 arg3);
-extern swig_intgo _wrap_IMTConParamArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_685 arg3);
-extern swig_intgo _wrap_IMTConParamArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_686 arg3);
-extern swig_intgo _wrap_IMTConParamArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_687 arg3);
-extern swig_intgo _wrap_IMTConParamArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_688 arg3);
-extern swig_intgo _wrap_IMTConParamArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_689 arg3);
-extern swig_intgo _wrap_IMTConParamArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_690 arg3);
+extern swig_intgo _wrap_IMTConParamArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_684 arg2);
+extern swig_intgo _wrap_IMTConParamArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_685 arg3);
+extern swig_intgo _wrap_IMTConParamArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_686 arg3);
+extern swig_intgo _wrap_IMTConParamArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_687 arg3);
+extern swig_intgo _wrap_IMTConParamArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_688 arg3);
+extern swig_intgo _wrap_IMTConParamArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_689 arg3);
+extern swig_intgo _wrap_IMTConParamArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_690 arg3);
+extern swig_intgo _wrap_IMTConParamArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_691 arg3);
 extern swig_intgo _wrap_FEED_FIELD_SERVER_IMTConFeederModule_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_FEED_FIELD_LOGIN_IMTConFeederModule_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_FEED_FIELD_PASS_IMTConFeederModule_mt5api_28337e7f9bb00307(void);
@@ -4968,8 +5014,8 @@ extern swig_intgo _wrap_IMTConFeeder_TranslateNext_mt5api_28337e7f9bb00307(uintp
 extern swig_intgo _wrap_IMTConFeeder_TranslateGet_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3);
 extern uintptr_t _wrap_IMTConFeeder_GatewayServer__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConFeeder_GatewayServer__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_691 _wrap_IMTConFeeder_GatewayLogin__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTConFeeder_GatewayLogin__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_692 arg2);
+extern swig_type_692 _wrap_IMTConFeeder_GatewayLogin__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTConFeeder_GatewayLogin__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_693 arg2);
 extern uintptr_t _wrap_IMTConFeeder_GatewayPassword__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConFeeder_GatewayPassword__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern _Bool _wrap_IMTConFeeder_StateConnected_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -4978,10 +5024,16 @@ extern swig_intgo _wrap_IMTConFeeder_StateReceivedBooks_mt5api_28337e7f9bb00307(
 extern swig_intgo _wrap_IMTConFeeder_StateReceivedNews_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConFeeder_StateTrafficIn_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConFeeder_StateTrafficOut_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_694 _wrap_IMTConFeeder_StateReceivedTicks64_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_695 _wrap_IMTConFeeder_StateReceivedBooks64_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_696 _wrap_IMTConFeeder_StateReceivedNews64_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_697 _wrap_IMTConFeeder_StateTrafficIn64_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_698 _wrap_IMTConFeeder_StateTrafficOut64_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_IMTConFeederSink_OnFeederAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConFeederSink_OnFeederUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConFeederSink_OnFeederDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConFeederSink_OnFeederSync_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_IMTConFeederSink_OnFeederShift_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_intgo arg3);
 extern uintptr_t _wrap_new_IMTConFeederSink_mt5api_28337e7f9bb00307(void);
 extern void _wrap_delete_IMTConFeederSink_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_GATEWAY_FIELD_SERVER_IMTConGatewayModule_mt5api_28337e7f9bb00307(void);
@@ -5039,8 +5091,8 @@ extern swig_intgo _wrap_IMTConGateway_Assign_mt5api_28337e7f9bb00307(uintptr_t a
 extern swig_intgo _wrap_IMTConGateway_Clear_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTConGateway_Name__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConGateway_Name__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_693 _wrap_IMTConGateway_ID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTConGateway_ID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_694 arg2);
+extern swig_type_699 _wrap_IMTConGateway_ID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTConGateway_ID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_700 arg2);
 extern uintptr_t _wrap_IMTConGateway_Module__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConGateway_Module__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern uintptr_t _wrap_IMTConGateway_TradingServer__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -5093,8 +5145,8 @@ extern swig_intgo _wrap_IMTConGateway_TranslateShift_mt5api_28337e7f9bb00307(uin
 extern swig_intgo _wrap_IMTConGateway_TranslateTotal_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConGateway_TranslateNext_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, uintptr_t arg3);
 extern swig_intgo _wrap_IMTConGateway_TranslateGet_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3);
-extern swig_type_695 _wrap_IMTConGateway_GatewayLogin__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTConGateway_GatewayLogin__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_696 arg2);
+extern swig_type_701 _wrap_IMTConGateway_GatewayLogin__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTConGateway_GatewayLogin__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_702 arg2);
 extern uintptr_t _wrap_IMTConGateway_GatewayPassword__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConGateway_GatewayPassword__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTConGateway_TranslateGetSource_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3);
@@ -5106,10 +5158,16 @@ extern swig_intgo _wrap_IMTConGateway_StateTrafficIn_mt5api_28337e7f9bb00307(uin
 extern swig_intgo _wrap_IMTConGateway_StateTrafficOut_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConGateway_StateTradesTotal_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConGateway_StateTradesAverageTime_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_703 _wrap_IMTConGateway_StateReceivedTicks64_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_704 _wrap_IMTConGateway_StateReceivedBooks64_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_705 _wrap_IMTConGateway_StateTrafficIn64_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_706 _wrap_IMTConGateway_StateTrafficOut64_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_707 _wrap_IMTConGateway_StateTradesTotal64_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_IMTConGatewaySink_OnGatewayAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConGatewaySink_OnGatewayUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConGatewaySink_OnGatewayDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConGatewaySink_OnGatewaySync_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_IMTConGatewaySink_OnGatewayShift_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_intgo arg3);
 extern uintptr_t _wrap_new_IMTConGatewaySink_mt5api_28337e7f9bb00307(void);
 extern void _wrap_delete_IMTConGatewaySink_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_IMTConLeverageTier_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -5176,29 +5234,31 @@ extern swig_intgo _wrap_IMTConLeverageArray_UpdateCopy_mt5api_28337e7f9bb00307(u
 extern swig_intgo _wrap_IMTConLeverageArray_Shift_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_intgo arg3);
 extern swig_intgo _wrap_IMTConLeverageArray_Total_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTConLeverageArray_Next_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_intgo _wrap_IMTConLeverageArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_697 arg2);
-extern swig_intgo _wrap_IMTConLeverageArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_698 arg3);
-extern swig_intgo _wrap_IMTConLeverageArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_699 arg3);
-extern swig_intgo _wrap_IMTConLeverageArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_700 arg3);
-extern swig_intgo _wrap_IMTConLeverageArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_701 arg3);
-extern swig_intgo _wrap_IMTConLeverageArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_702 arg3);
-extern swig_intgo _wrap_IMTConLeverageArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_703 arg3);
-extern swig_intgo _wrap_IMTConLeverageArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_704 arg3);
+extern swig_intgo _wrap_IMTConLeverageArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_708 arg2);
+extern swig_intgo _wrap_IMTConLeverageArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_709 arg3);
+extern swig_intgo _wrap_IMTConLeverageArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_710 arg3);
+extern swig_intgo _wrap_IMTConLeverageArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_711 arg3);
+extern swig_intgo _wrap_IMTConLeverageArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_712 arg3);
+extern swig_intgo _wrap_IMTConLeverageArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_713 arg3);
+extern swig_intgo _wrap_IMTConLeverageArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_714 arg3);
+extern swig_intgo _wrap_IMTConLeverageArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_715 arg3);
 extern uintptr_t _wrap__swig_NewDirectorIMTConLeverageSinkIMTConLeverageSink_mt5api_28337e7f9bb00307(int);
 extern void _wrap__swig_DirectorIMTConLeverageSink_upcall_OnLeverageAdd_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
 extern void _wrap__swig_DirectorIMTConLeverageSink_upcall_OnLeverageUpdate_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
 extern void _wrap__swig_DirectorIMTConLeverageSink_upcall_OnLeverageDelete_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
 extern void _wrap__swig_DirectorIMTConLeverageSink_upcall_OnLeverageSync_mt5api_28337e7f9bb00307(uintptr_t);
-extern swig_intgo _wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageAdd_mt5api_28337e7f9bb00307(uintptr_t, swig_type_705 arg0, uintptr_t arg1);
-extern swig_intgo _wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageUpdate_mt5api_28337e7f9bb00307(uintptr_t, swig_type_706 arg0, uintptr_t arg1, uintptr_t arg2);
-extern swig_intgo _wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageDelete_mt5api_28337e7f9bb00307(uintptr_t, swig_type_707 arg0, uintptr_t arg1);
+extern swig_intgo _wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageAdd_mt5api_28337e7f9bb00307(uintptr_t, swig_type_716 arg0, uintptr_t arg1);
+extern swig_intgo _wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageUpdate_mt5api_28337e7f9bb00307(uintptr_t, swig_type_717 arg0, uintptr_t arg1, uintptr_t arg2);
+extern swig_intgo _wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageDelete_mt5api_28337e7f9bb00307(uintptr_t, swig_type_718 arg0, uintptr_t arg1);
+extern void _wrap__swig_DirectorIMTConLeverageSink_upcall_OnLeverageShift_mt5api_28337e7f9bb00307(uintptr_t, swig_intgo arg0, swig_intgo arg1);
 extern void _wrap_IMTConLeverageSink_OnLeverageAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConLeverageSink_OnLeverageUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConLeverageSink_OnLeverageDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTConLeverageSink_OnLeverageSync_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTConLeverageSink_HookLeverageAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_705 arg2, uintptr_t arg3);
-extern swig_intgo _wrap_IMTConLeverageSink_HookLeverageUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_706 arg2, uintptr_t arg3, uintptr_t arg4);
-extern swig_intgo _wrap_IMTConLeverageSink_HookLeverageDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_707 arg2, uintptr_t arg3);
+extern swig_intgo _wrap_IMTConLeverageSink_HookLeverageAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_716 arg2, uintptr_t arg3);
+extern swig_intgo _wrap_IMTConLeverageSink_HookLeverageUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_717 arg2, uintptr_t arg3, uintptr_t arg4);
+extern swig_intgo _wrap_IMTConLeverageSink_HookLeverageDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_718 arg2, uintptr_t arg3);
+extern void _wrap_IMTConLeverageSink_OnLeverageShift_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_intgo arg3);
 extern uintptr_t _wrap_new_IMTConLeverageSink_mt5api_28337e7f9bb00307(void);
 extern void _wrap_delete_IMTConLeverageSink_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_MT_FEEDER_DEALER_mt5api_28337e7f9bb00307(void);
@@ -5211,22 +5271,22 @@ extern void _wrap_MTTick_symbol_set_mt5api_28337e7f9bb00307(uintptr_t arg1, uint
 extern uintptr_t _wrap_MTTick_symbol_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTick_bank_set_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern uintptr_t _wrap_MTTick_bank_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTick_datetime_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_708 arg2);
-extern swig_type_709 _wrap_MTTick_datetime_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTick_datetime_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_719 arg2);
+extern swig_type_720 _wrap_MTTick_datetime_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTick_bid_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_MTTick_bid_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTick_ask_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_MTTick_ask_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTick_last_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_MTTick_last_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTick_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_710 arg2);
-extern swig_type_711 _wrap_MTTick_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTick_datetime_msc_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_712 arg2);
-extern swig_type_713 _wrap_MTTick_datetime_msc_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTick_flags_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_714 arg2);
-extern swig_type_715 _wrap_MTTick_flags_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTick_volume_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_716 arg2);
-extern swig_type_717 _wrap_MTTick_volume_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTick_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_721 arg2);
+extern swig_type_722 _wrap_MTTick_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTick_datetime_msc_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_723 arg2);
+extern swig_type_724 _wrap_MTTick_datetime_msc_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTick_flags_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_725 arg2);
+extern swig_type_726 _wrap_MTTick_flags_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTick_volume_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_727 arg2);
+extern swig_type_728 _wrap_MTTick_volume_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTick_reserved_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_voidp arg2);
 extern swig_voidp _wrap_MTTick_reserved_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_new_MTTick_mt5api_28337e7f9bb00307(void);
@@ -5239,22 +5299,22 @@ extern swig_intgo _wrap_TICK_SHORT_FLAG_VOLUME_MTTickShort_mt5api_28337e7f9bb003
 extern swig_intgo _wrap_TICK_SHORT_FLAG_BUY_MTTickShort_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_TICK_SHORT_FLAG_SELL_MTTickShort_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_TICK_SHORT_FLAG_NONE_MTTickShort_mt5api_28337e7f9bb00307(void);
-extern void _wrap_MTTickShort_datetime_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_718 arg2);
-extern swig_type_719 _wrap_MTTickShort_datetime_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickShort_datetime_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_729 arg2);
+extern swig_type_730 _wrap_MTTickShort_datetime_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTickShort_bid_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_MTTickShort_bid_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTickShort_ask_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_MTTickShort_ask_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTickShort_last_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_MTTickShort_last_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickShort_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_720 arg2);
-extern swig_type_721 _wrap_MTTickShort_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickShort_datetime_msc_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_722 arg2);
-extern swig_type_723 _wrap_MTTickShort_datetime_msc_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickShort_flags_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_724 arg2);
-extern swig_type_725 _wrap_MTTickShort_flags_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickShort_volume_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_726 arg2);
-extern swig_type_727 _wrap_MTTickShort_volume_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickShort_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_731 arg2);
+extern swig_type_732 _wrap_MTTickShort_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickShort_datetime_msc_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_733 arg2);
+extern swig_type_734 _wrap_MTTickShort_datetime_msc_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickShort_flags_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_735 arg2);
+extern swig_type_736 _wrap_MTTickShort_flags_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickShort_volume_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_737 arg2);
+extern swig_type_738 _wrap_MTTickShort_volume_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTickShort_reserved_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_voidp arg2);
 extern swig_voidp _wrap_MTTickShort_reserved_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_new_MTTickShort_mt5api_28337e7f9bb00307(void);
@@ -5267,26 +5327,26 @@ extern swig_intgo _wrap_TICK_SHORT_FLAG_VOLUME_MTTickRate_mt5api_28337e7f9bb0030
 extern swig_intgo _wrap_TICK_SHORT_FLAG_BUY_MTTickRate_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_TICK_SHORT_FLAG_SELL_MTTickRate_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_TICK_SHORT_FLAG_NONE_MTTickRate_mt5api_28337e7f9bb00307(void);
-extern void _wrap_MTTickRate_datetime_msc_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_728 arg2);
-extern swig_type_729 _wrap_MTTickRate_datetime_msc_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickRate_datetime_msc_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_739 arg2);
+extern swig_type_740 _wrap_MTTickRate_datetime_msc_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTickRate_bid_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_MTTickRate_bid_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTickRate_ask_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_MTTickRate_ask_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTickRate_last_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_MTTickRate_last_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickRate_flags_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_730 arg2);
-extern swig_type_731 _wrap_MTTickRate_flags_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickRate_volume_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_732 arg2);
-extern swig_type_733 _wrap_MTTickRate_volume_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickRate_flags_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_741 arg2);
+extern swig_type_742 _wrap_MTTickRate_flags_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickRate_volume_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_743 arg2);
+extern swig_type_744 _wrap_MTTickRate_volume_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTickRate_reserved_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_voidp arg2);
 extern swig_voidp _wrap_MTTickRate_reserved_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_new_MTTickRate_mt5api_28337e7f9bb00307(void);
 extern void _wrap_delete_MTTickRate_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTickStat_symbol_set_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern uintptr_t _wrap_MTTickStat_symbol_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_datetime_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_734 arg2);
-extern swig_type_735 _wrap_MTTickStat_datetime_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_datetime_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_745 arg2);
+extern swig_type_746 _wrap_MTTickStat_datetime_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTickStat_bid_high_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_MTTickStat_bid_high_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTickStat_bid_low_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
@@ -5299,40 +5359,40 @@ extern void _wrap_MTTickStat_last_high_set_mt5api_28337e7f9bb00307(uintptr_t arg
 extern double _wrap_MTTickStat_last_high_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTickStat_last_low_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_MTTickStat_last_low_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_vol_high_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_736 arg2);
-extern swig_type_737 _wrap_MTTickStat_vol_high_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_vol_low_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_738 arg2);
-extern swig_type_739 _wrap_MTTickStat_vol_low_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_trade_deals_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_740 arg2);
-extern swig_type_741 _wrap_MTTickStat_trade_deals_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_trade_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_742 arg2);
-extern swig_type_743 _wrap_MTTickStat_trade_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_trade_turnover_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_744 arg2);
-extern swig_type_745 _wrap_MTTickStat_trade_turnover_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_trade_interest_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_746 arg2);
-extern swig_type_747 _wrap_MTTickStat_trade_interest_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_trade_buy_orders_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_748 arg2);
-extern swig_type_749 _wrap_MTTickStat_trade_buy_orders_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_trade_buy_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_750 arg2);
-extern swig_type_751 _wrap_MTTickStat_trade_buy_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_trade_sell_orders_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_752 arg2);
-extern swig_type_753 _wrap_MTTickStat_trade_sell_orders_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_trade_sell_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_754 arg2);
-extern swig_type_755 _wrap_MTTickStat_trade_sell_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_trade_volume_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_756 arg2);
-extern swig_type_757 _wrap_MTTickStat_trade_volume_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_trade_buy_volume_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_758 arg2);
-extern swig_type_759 _wrap_MTTickStat_trade_buy_volume_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_trade_sell_volume_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_760 arg2);
-extern swig_type_761 _wrap_MTTickStat_trade_sell_volume_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_vol_high_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_762 arg2);
-extern swig_type_763 _wrap_MTTickStat_vol_high_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_vol_low_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_764 arg2);
-extern swig_type_765 _wrap_MTTickStat_vol_low_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_vol_high_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_747 arg2);
+extern swig_type_748 _wrap_MTTickStat_vol_high_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_vol_low_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_749 arg2);
+extern swig_type_750 _wrap_MTTickStat_vol_low_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_trade_deals_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_751 arg2);
+extern swig_type_752 _wrap_MTTickStat_trade_deals_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_trade_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_753 arg2);
+extern swig_type_754 _wrap_MTTickStat_trade_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_trade_turnover_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_755 arg2);
+extern swig_type_756 _wrap_MTTickStat_trade_turnover_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_trade_interest_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_757 arg2);
+extern swig_type_758 _wrap_MTTickStat_trade_interest_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_trade_buy_orders_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_759 arg2);
+extern swig_type_760 _wrap_MTTickStat_trade_buy_orders_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_trade_buy_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_761 arg2);
+extern swig_type_762 _wrap_MTTickStat_trade_buy_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_trade_sell_orders_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_763 arg2);
+extern swig_type_764 _wrap_MTTickStat_trade_sell_orders_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_trade_sell_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_765 arg2);
+extern swig_type_766 _wrap_MTTickStat_trade_sell_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_trade_volume_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_767 arg2);
+extern swig_type_768 _wrap_MTTickStat_trade_volume_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_trade_buy_volume_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_769 arg2);
+extern swig_type_770 _wrap_MTTickStat_trade_buy_volume_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_trade_sell_volume_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_771 arg2);
+extern swig_type_772 _wrap_MTTickStat_trade_sell_volume_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_vol_high_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_773 arg2);
+extern swig_type_774 _wrap_MTTickStat_vol_high_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_vol_low_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_775 arg2);
+extern swig_type_776 _wrap_MTTickStat_vol_low_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTickStat_trade_reserved_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_voidp arg2);
 extern swig_voidp _wrap_MTTickStat_trade_reserved_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTTickStat_datetime_msc_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_766 arg2);
-extern swig_type_767 _wrap_MTTickStat_datetime_msc_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTTickStat_datetime_msc_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_777 arg2);
+extern swig_type_778 _wrap_MTTickStat_datetime_msc_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTickStat_price_open_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_MTTickStat_price_open_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTTickStat_price_close_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
@@ -5435,7 +5495,7 @@ extern void _wrap_IMTPosition_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTPosition_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTPosition_Clear_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTPosition_Print_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_768 _wrap_IMTPosition_Login_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_779 _wrap_IMTPosition_Login_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTPosition_Symbol__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTPosition_Symbol__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTPosition_Action__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -5446,10 +5506,10 @@ extern swig_intgo _wrap_IMTPosition_DigitsCurrency__SWIG_0_mt5api_28337e7f9bb003
 extern swig_intgo _wrap_IMTPosition_DigitsCurrency__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern double _wrap_IMTPosition_ContractSize__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTPosition_ContractSize__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_769 _wrap_IMTPosition_TimeCreate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTPosition_TimeCreate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_770 arg2);
-extern swig_type_771 _wrap_IMTPosition_TimeUpdate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTPosition_TimeUpdate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_772 arg2);
+extern swig_type_780 _wrap_IMTPosition_TimeCreate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTPosition_TimeCreate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_781 arg2);
+extern swig_type_782 _wrap_IMTPosition_TimeUpdate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTPosition_TimeUpdate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_783 arg2);
 extern double _wrap_IMTPosition_PriceOpen__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTPosition_PriceOpen__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTPosition_PriceCurrent__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -5458,8 +5518,8 @@ extern double _wrap_IMTPosition_PriceSL__SWIG_0_mt5api_28337e7f9bb00307(uintptr_
 extern swig_intgo _wrap_IMTPosition_PriceSL__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTPosition_PriceTP__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTPosition_PriceTP__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_773 _wrap_IMTPosition_Volume__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTPosition_Volume__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_774 arg2);
+extern swig_type_784 _wrap_IMTPosition_Volume__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTPosition_Volume__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_785 arg2);
 extern double _wrap_IMTPosition_Profit__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTPosition_Profit__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTPosition_Storage__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -5470,53 +5530,53 @@ extern double _wrap_IMTPosition_RateProfit__SWIG_0_mt5api_28337e7f9bb00307(uintp
 extern swig_intgo _wrap_IMTPosition_RateProfit__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTPosition_RateMargin__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTPosition_RateMargin__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_775 _wrap_IMTPosition_ExpertID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTPosition_ExpertID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_776 arg2);
-extern swig_type_777 _wrap_IMTPosition_ExpertPositionID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTPosition_ExpertPositionID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_778 arg2);
+extern swig_type_786 _wrap_IMTPosition_ExpertID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTPosition_ExpertID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_787 arg2);
+extern swig_type_788 _wrap_IMTPosition_ExpertPositionID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTPosition_ExpertPositionID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_789 arg2);
 extern uintptr_t _wrap_IMTPosition_Comment__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTPosition_Comment__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTPosition_ActivationMode__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_779 _wrap_IMTPosition_ActivationTime__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_790 _wrap_IMTPosition_ActivationTime__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern double _wrap_IMTPosition_ActivationPrice__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTPosition_ActivationFlags__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTPosition_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_780 arg4);
-extern swig_intgo _wrap_IMTPosition_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_781 arg4);
+extern swig_intgo _wrap_IMTPosition_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_791 arg4);
+extern swig_intgo _wrap_IMTPosition_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_792 arg4);
 extern swig_intgo _wrap_IMTPosition_ApiDataSet__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, double arg4);
 extern swig_intgo _wrap_IMTPosition_ApiDataGet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
 extern swig_intgo _wrap_IMTPosition_ApiDataGet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
 extern swig_intgo _wrap_IMTPosition_ApiDataGet__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
 extern swig_intgo _wrap_IMTPosition_ApiDataClear_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2);
 extern swig_intgo _wrap_IMTPosition_ApiDataClearAll_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_782 _wrap_IMTPosition_TimeCreateMsc__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTPosition_TimeCreateMsc__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_783 arg2);
-extern swig_type_784 _wrap_IMTPosition_TimeUpdateMsc__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTPosition_TimeUpdateMsc__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_785 arg2);
+extern swig_type_793 _wrap_IMTPosition_TimeCreateMsc__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTPosition_TimeCreateMsc__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_794 arg2);
+extern swig_type_795 _wrap_IMTPosition_TimeUpdateMsc__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTPosition_TimeUpdateMsc__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_796 arg2);
 extern swig_intgo _wrap_IMTPosition_ActivationMode__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_intgo _wrap_IMTPosition_ActivationTime__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_786 arg2);
+extern swig_intgo _wrap_IMTPosition_ActivationTime__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_797 arg2);
 extern swig_intgo _wrap_IMTPosition_ActivationPrice__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern swig_intgo _wrap_IMTPosition_ActivationFlags__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_787 _wrap_IMTPosition_Dealer__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTPosition_Dealer__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_788 arg2);
-extern swig_intgo _wrap_IMTPosition_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_789 arg5);
-extern swig_intgo _wrap_IMTPosition_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_790 arg5);
+extern swig_type_798 _wrap_IMTPosition_Dealer__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTPosition_Dealer__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_799 arg2);
+extern swig_intgo _wrap_IMTPosition_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_800 arg5);
+extern swig_intgo _wrap_IMTPosition_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_801 arg5);
 extern swig_intgo _wrap_IMTPosition_ApiDataUpdate__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, double arg5);
 extern swig_intgo _wrap_IMTPosition_ApiDataNext__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, swig_voidp arg4, swig_voidp arg5);
 extern swig_intgo _wrap_IMTPosition_ApiDataNext__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, swig_voidp arg4, swig_voidp arg5);
 extern swig_intgo _wrap_IMTPosition_ApiDataNext__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, swig_voidp arg4, swig_voidp arg5);
-extern swig_intgo _wrap_IMTPosition_LoginSet_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_791 arg2);
-extern swig_type_792 _wrap_IMTPosition_Position_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTPosition_LoginSet_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_802 arg2);
+extern swig_type_803 _wrap_IMTPosition_Position_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTPosition_ExternalID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTPosition_ExternalID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTPosition_ModificationFlags_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTPosition_Reason_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_793 _wrap_IMTPosition_VolumeExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTPosition_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_794 arg2);
+extern swig_type_804 _wrap_IMTPosition_VolumeExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTPosition_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_805 arg2);
 extern swig_intgo _wrap_IMTPosition_ReasonSet_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern double _wrap_IMTPosition_PriceGateway__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTPosition_PriceGateway__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_795 _wrap_IMTPosition_VolumeGatewayExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTPosition_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_796 arg2);
+extern swig_type_806 _wrap_IMTPosition_VolumeGatewayExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTPosition_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_807 arg2);
 extern swig_intgo _wrap_IMTPosition_ActionGateway__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTPosition_ActionGateway__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern void _wrap_IMTPositionArray_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -5533,24 +5593,24 @@ extern swig_intgo _wrap_IMTPositionArray_UpdateCopy_mt5api_28337e7f9bb00307(uint
 extern swig_intgo _wrap_IMTPositionArray_Shift_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_intgo arg3);
 extern swig_intgo _wrap_IMTPositionArray_Total_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTPositionArray_Next_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_intgo _wrap_IMTPositionArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_797 arg2);
-extern swig_intgo _wrap_IMTPositionArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_798 arg3);
-extern swig_intgo _wrap_IMTPositionArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_799 arg3);
-extern swig_intgo _wrap_IMTPositionArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_800 arg3);
-extern swig_intgo _wrap_IMTPositionArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_801 arg3);
-extern swig_intgo _wrap_IMTPositionArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_802 arg3);
-extern swig_intgo _wrap_IMTPositionArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_803 arg3);
-extern swig_intgo _wrap_IMTPositionArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_804 arg3);
+extern swig_intgo _wrap_IMTPositionArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_808 arg2);
+extern swig_intgo _wrap_IMTPositionArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_809 arg3);
+extern swig_intgo _wrap_IMTPositionArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_810 arg3);
+extern swig_intgo _wrap_IMTPositionArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_811 arg3);
+extern swig_intgo _wrap_IMTPositionArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_812 arg3);
+extern swig_intgo _wrap_IMTPositionArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_813 arg3);
+extern swig_intgo _wrap_IMTPositionArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_814 arg3);
+extern swig_intgo _wrap_IMTPositionArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_815 arg3);
 extern uintptr_t _wrap__swig_NewDirectorIMTPositionSinkIMTPositionSink_mt5api_28337e7f9bb00307(int);
 extern void _wrap__swig_DirectorIMTPositionSink_upcall_OnPositionAdd_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
 extern void _wrap__swig_DirectorIMTPositionSink_upcall_OnPositionUpdate_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
 extern void _wrap__swig_DirectorIMTPositionSink_upcall_OnPositionDelete_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
-extern void _wrap__swig_DirectorIMTPositionSink_upcall_OnPositionClean_mt5api_28337e7f9bb00307(uintptr_t, swig_type_805 arg0);
+extern void _wrap__swig_DirectorIMTPositionSink_upcall_OnPositionClean_mt5api_28337e7f9bb00307(uintptr_t, swig_type_816 arg0);
 extern void _wrap__swig_DirectorIMTPositionSink_upcall_OnPositionSync_mt5api_28337e7f9bb00307(uintptr_t);
 extern void _wrap_IMTPositionSink_OnPositionAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTPositionSink_OnPositionUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTPositionSink_OnPositionDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern void _wrap_IMTPositionSink_OnPositionClean_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_805 arg2);
+extern void _wrap_IMTPositionSink_OnPositionClean_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_816 arg2);
 extern void _wrap_IMTPositionSink_OnPositionSync_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_new_IMTPositionSink_mt5api_28337e7f9bb00307(void);
 extern void _wrap_delete_IMTPositionSink_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -5644,15 +5704,15 @@ extern void _wrap_IMTDeal_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTDeal_Clear_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTDeal_Print_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_806 _wrap_IMTDeal_Deal_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_817 _wrap_IMTDeal_Deal_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTDeal_ExternalID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_ExternalID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_807 _wrap_IMTDeal_Login__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTDeal_Login__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_808 arg2);
-extern swig_type_809 _wrap_IMTDeal_Dealer__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTDeal_Dealer__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_810 arg2);
-extern swig_type_811 _wrap_IMTDeal_Order__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTDeal_Order__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_812 arg2);
+extern swig_type_818 _wrap_IMTDeal_Login__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTDeal_Login__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_819 arg2);
+extern swig_type_820 _wrap_IMTDeal_Dealer__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTDeal_Dealer__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_821 arg2);
+extern swig_type_822 _wrap_IMTDeal_Order__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTDeal_Order__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_823 arg2);
 extern swig_intgo _wrap_IMTDeal_Action__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_Action__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern swig_intgo _wrap_IMTDeal_Entry__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -5663,14 +5723,14 @@ extern swig_intgo _wrap_IMTDeal_DigitsCurrency__SWIG_0_mt5api_28337e7f9bb00307(u
 extern swig_intgo _wrap_IMTDeal_DigitsCurrency__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern double _wrap_IMTDeal_ContractSize__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_ContractSize__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_813 _wrap_IMTDeal_Time__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTDeal_Time__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_814 arg2);
+extern swig_type_824 _wrap_IMTDeal_Time__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTDeal_Time__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_825 arg2);
 extern uintptr_t _wrap_IMTDeal_Symbol__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_Symbol__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern double _wrap_IMTDeal_Price__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_Price__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_815 _wrap_IMTDeal_Volume__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTDeal_Volume__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_816 arg2);
+extern swig_type_826 _wrap_IMTDeal_Volume__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTDeal_Volume__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_827 arg2);
 extern double _wrap_IMTDeal_Profit__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_Profit__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTDeal_Storage__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -5683,14 +5743,14 @@ extern double _wrap_IMTDeal_RateProfit__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t
 extern swig_intgo _wrap_IMTDeal_RateProfit__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTDeal_RateMargin__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_RateMargin__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_817 _wrap_IMTDeal_ExpertID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTDeal_ExpertID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_818 arg2);
-extern swig_type_819 _wrap_IMTDeal_PositionID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTDeal_PositionID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_820 arg2);
+extern swig_type_828 _wrap_IMTDeal_ExpertID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTDeal_ExpertID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_829 arg2);
+extern swig_type_830 _wrap_IMTDeal_PositionID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTDeal_PositionID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_831 arg2);
 extern uintptr_t _wrap_IMTDeal_Comment__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_Comment__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_intgo _wrap_IMTDeal_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_821 arg4);
-extern swig_intgo _wrap_IMTDeal_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_822 arg4);
+extern swig_intgo _wrap_IMTDeal_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_832 arg4);
+extern swig_intgo _wrap_IMTDeal_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_833 arg4);
 extern swig_intgo _wrap_IMTDeal_ApiDataSet__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, double arg4);
 extern swig_intgo _wrap_IMTDeal_ApiDataGet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
 extern swig_intgo _wrap_IMTDeal_ApiDataGet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
@@ -5701,26 +5761,26 @@ extern double _wrap_IMTDeal_ProfitRaw__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t 
 extern swig_intgo _wrap_IMTDeal_ProfitRaw__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTDeal_PricePosition__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_PricePosition__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_823 _wrap_IMTDeal_VolumeClosed__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTDeal_VolumeClosed__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_824 arg2);
+extern swig_type_834 _wrap_IMTDeal_VolumeClosed__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTDeal_VolumeClosed__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_835 arg2);
 extern double _wrap_IMTDeal_TickValue__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_TickValue__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTDeal_TickSize__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_TickSize__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_825 _wrap_IMTDeal_Flags__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTDeal_Flags__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_826 arg2);
-extern swig_type_827 _wrap_IMTDeal_TimeMsc__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTDeal_TimeMsc__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_828 arg2);
+extern swig_type_836 _wrap_IMTDeal_Flags__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTDeal_Flags__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_837 arg2);
+extern swig_type_838 _wrap_IMTDeal_TimeMsc__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTDeal_TimeMsc__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_839 arg2);
 extern swig_intgo _wrap_IMTDeal_Reason_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTDeal_Gateway_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern double _wrap_IMTDeal_PriceGateway_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTDeal_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_829 arg5);
-extern swig_intgo _wrap_IMTDeal_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_830 arg5);
+extern swig_intgo _wrap_IMTDeal_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_840 arg5);
+extern swig_intgo _wrap_IMTDeal_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_841 arg5);
 extern swig_intgo _wrap_IMTDeal_ApiDataUpdate__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, double arg5);
 extern swig_intgo _wrap_IMTDeal_ApiDataNext__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, swig_voidp arg4, swig_voidp arg5);
 extern swig_intgo _wrap_IMTDeal_ApiDataNext__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, swig_voidp arg4, swig_voidp arg5);
 extern swig_intgo _wrap_IMTDeal_ApiDataNext__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, swig_voidp arg4, swig_voidp arg5);
-extern swig_intgo _wrap_IMTDeal_DealSet_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_831 arg2);
+extern swig_intgo _wrap_IMTDeal_DealSet_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_842 arg2);
 extern swig_intgo _wrap_IMTDeal_ModificationFlags_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_ReasonSet_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern swig_intgo _wrap_IMTDeal_GatewaySet_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
@@ -5729,10 +5789,10 @@ extern double _wrap_IMTDeal_PriceSL__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t ar
 extern swig_intgo _wrap_IMTDeal_PriceSL__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTDeal_PriceTP__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_PriceTP__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_832 _wrap_IMTDeal_VolumeExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTDeal_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_833 arg2);
-extern swig_type_834 _wrap_IMTDeal_VolumeClosedExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTDeal_VolumeClosedExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_835 arg2);
+extern swig_type_843 _wrap_IMTDeal_VolumeExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTDeal_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_844 arg2);
+extern swig_type_845 _wrap_IMTDeal_VolumeClosedExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTDeal_VolumeClosedExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_846 arg2);
 extern double _wrap_IMTDeal_Fee__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_Fee__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTDeal_Value__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -5743,12 +5803,12 @@ extern double _wrap_IMTDeal_MarketLast_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_MarketBidSet_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern swig_intgo _wrap_IMTDeal_MarketAskSet_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern swig_intgo _wrap_IMTDeal_MarketLastSet_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_836 _wrap_IMTDeal_VolumeGatewayExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTDeal_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_837 arg2);
+extern swig_type_847 _wrap_IMTDeal_VolumeGatewayExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTDeal_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_848 arg2);
 extern swig_intgo _wrap_IMTDeal_ActionGateway__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDeal_ActionGateway__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_838 _wrap_IMTDeal_PartyID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTDeal_PartyID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_839 arg2);
+extern swig_type_849 _wrap_IMTDeal_PartyID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTDeal_PartyID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_850 arg2);
 extern void _wrap_IMTDealArray_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTDealArray_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTDealArray_Clear_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -5763,26 +5823,26 @@ extern swig_intgo _wrap_IMTDealArray_UpdateCopy_mt5api_28337e7f9bb00307(uintptr_
 extern swig_intgo _wrap_IMTDealArray_Shift_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_intgo arg3);
 extern swig_intgo _wrap_IMTDealArray_Total_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTDealArray_Next_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_intgo _wrap_IMTDealArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_840 arg2);
-extern swig_intgo _wrap_IMTDealArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_841 arg3);
-extern swig_intgo _wrap_IMTDealArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_842 arg3);
-extern swig_intgo _wrap_IMTDealArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_843 arg3);
-extern swig_intgo _wrap_IMTDealArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_844 arg3);
-extern swig_intgo _wrap_IMTDealArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_845 arg3);
-extern swig_intgo _wrap_IMTDealArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_846 arg3);
-extern swig_intgo _wrap_IMTDealArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_847 arg3);
+extern swig_intgo _wrap_IMTDealArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_851 arg2);
+extern swig_intgo _wrap_IMTDealArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_852 arg3);
+extern swig_intgo _wrap_IMTDealArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_853 arg3);
+extern swig_intgo _wrap_IMTDealArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_854 arg3);
+extern swig_intgo _wrap_IMTDealArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_855 arg3);
+extern swig_intgo _wrap_IMTDealArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_856 arg3);
+extern swig_intgo _wrap_IMTDealArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_857 arg3);
+extern swig_intgo _wrap_IMTDealArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_858 arg3);
 extern uintptr_t _wrap__swig_NewDirectorIMTDealSinkIMTDealSink_mt5api_28337e7f9bb00307(int);
 extern void _wrap__swig_DirectorIMTDealSink_upcall_OnDealAdd_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
 extern void _wrap__swig_DirectorIMTDealSink_upcall_OnDealUpdate_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
 extern void _wrap__swig_DirectorIMTDealSink_upcall_OnDealDelete_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
-extern void _wrap__swig_DirectorIMTDealSink_upcall_OnDealClean_mt5api_28337e7f9bb00307(uintptr_t, swig_type_848 arg0);
+extern void _wrap__swig_DirectorIMTDealSink_upcall_OnDealClean_mt5api_28337e7f9bb00307(uintptr_t, swig_type_859 arg0);
 extern void _wrap__swig_DirectorIMTDealSink_upcall_OnDealSync_mt5api_28337e7f9bb00307(uintptr_t);
 extern void _wrap__swig_DirectorIMTDealSink_upcall_OnDealPerform_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0, uintptr_t arg1, uintptr_t arg2);
 extern void _wrap__swig_DirectorIMTDealSink_upcall_OnDealPerformCloseBy_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3);
 extern void _wrap_IMTDealSink_OnDealAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTDealSink_OnDealUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTDealSink_OnDealDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern void _wrap_IMTDealSink_OnDealClean_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_848 arg2);
+extern void _wrap_IMTDealSink_OnDealClean_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_859 arg2);
 extern void _wrap_IMTDealSink_OnDealSync_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_IMTDealSink_OnDealPerform_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t arg4);
 extern void _wrap_IMTDealSink_OnDealPerformCloseBy_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t arg4, uintptr_t arg5);
@@ -5837,15 +5897,15 @@ extern swig_intgo _wrap_USER_TYPE_LAST_IMTUser_mt5api_28337e7f9bb00307(void);
 extern void _wrap_IMTUser_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTUser_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTUser_Clear_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_849 _wrap_IMTUser_Login__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTUser_Login__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_850 arg2);
+extern swig_type_860 _wrap_IMTUser_Login__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTUser_Login__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_861 arg2);
 extern uintptr_t _wrap_IMTUser_Group__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTUser_Group__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_851 _wrap_IMTUser_CertSerialNumber_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_852 _wrap_IMTUser_Rights__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTUser_Rights__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_853 arg2);
-extern swig_type_854 _wrap_IMTUser_Registration_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_855 _wrap_IMTUser_LastAccess_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_862 _wrap_IMTUser_CertSerialNumber_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_863 _wrap_IMTUser_Rights__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTUser_Rights__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_864 arg2);
+extern swig_type_865 _wrap_IMTUser_Registration_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_866 _wrap_IMTUser_LastAccess_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTUser_LastIP_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern uintptr_t _wrap_IMTUser_Name__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTUser_Name__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
@@ -5881,8 +5941,8 @@ extern uintptr_t _wrap_IMTUser_PhonePassword__SWIG_0_mt5api_28337e7f9bb00307(uin
 extern swig_intgo _wrap_IMTUser_PhonePassword__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTUser_Leverage__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTUser_Leverage__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_856 _wrap_IMTUser_Agent__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTUser_Agent__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_857 arg2);
+extern swig_type_867 _wrap_IMTUser_Agent__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTUser_Agent__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_868 arg2);
 extern double _wrap_IMTUser_Balance_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern double _wrap_IMTUser_Credit_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern double _wrap_IMTUser_InterestRate_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -5894,25 +5954,25 @@ extern double _wrap_IMTUser_BalancePrevDay_mt5api_28337e7f9bb00307(uintptr_t arg
 extern double _wrap_IMTUser_BalancePrevMonth_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern double _wrap_IMTUser_EquityPrevDay_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern double _wrap_IMTUser_EquityPrevMonth_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTUser_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_858 arg4);
-extern swig_intgo _wrap_IMTUser_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_859 arg4);
+extern swig_intgo _wrap_IMTUser_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_869 arg4);
+extern swig_intgo _wrap_IMTUser_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_870 arg4);
 extern swig_intgo _wrap_IMTUser_ApiDataSet__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, double arg4);
 extern swig_intgo _wrap_IMTUser_ApiDataGet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
 extern swig_intgo _wrap_IMTUser_ApiDataGet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
 extern swig_intgo _wrap_IMTUser_ApiDataGet__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
 extern swig_intgo _wrap_IMTUser_ApiDataClear_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2);
 extern swig_intgo _wrap_IMTUser_ApiDataClearAll_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTUser_ExternalAccountAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_860 arg2, uintptr_t arg3);
-extern swig_intgo _wrap_IMTUser_ExternalAccountUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_type_861 arg3, uintptr_t arg4);
+extern swig_intgo _wrap_IMTUser_ExternalAccountAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_871 arg2, uintptr_t arg3);
+extern swig_intgo _wrap_IMTUser_ExternalAccountUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_type_872 arg3, uintptr_t arg4);
 extern swig_intgo _wrap_IMTUser_ExternalAccountDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern swig_intgo _wrap_IMTUser_ExternalAccountClear_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTUser_ExternalAccountTotal_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTUser_ExternalAccountNext_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, uintptr_t arg4);
-extern swig_intgo _wrap_IMTUser_ExternalAccountGet_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_862 arg2, uintptr_t arg3);
-extern swig_type_863 _wrap_IMTUser_LastPassChange_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTUser_ExternalAccountGet_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_873 arg2, uintptr_t arg3);
+extern swig_type_874 _wrap_IMTUser_LastPassChange_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTUser_MQID_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_intgo _wrap_IMTUser_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_864 arg5);
-extern swig_intgo _wrap_IMTUser_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_865 arg5);
+extern swig_intgo _wrap_IMTUser_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_875 arg5);
+extern swig_intgo _wrap_IMTUser_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_876 arg5);
 extern swig_intgo _wrap_IMTUser_ApiDataUpdate__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, double arg5);
 extern swig_intgo _wrap_IMTUser_ApiDataNext__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, swig_voidp arg4, swig_voidp arg5);
 extern swig_intgo _wrap_IMTUser_ApiDataNext__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, swig_voidp arg4, swig_voidp arg5);
@@ -5922,22 +5982,22 @@ extern uintptr_t _wrap_IMTUser_LeadCampaign__SWIG_0_mt5api_28337e7f9bb00307(uint
 extern swig_intgo _wrap_IMTUser_LeadCampaign__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern uintptr_t _wrap_IMTUser_LeadSource__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTUser_LeadSource__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_866 _wrap_IMTUser_ClientID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTUser_ClientID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_867 arg2);
+extern swig_type_877 _wrap_IMTUser_ClientID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTUser_ClientID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_878 arg2);
 extern uintptr_t _wrap_IMTUser_FirstName__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTUser_FirstName__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern uintptr_t _wrap_IMTUser_LastName__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTUser_LastName__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern uintptr_t _wrap_IMTUser_MiddleName__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTUser_MiddleName__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_intgo _wrap_IMTUser_RegistrationSet_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_868 arg2);
+extern swig_intgo _wrap_IMTUser_RegistrationSet_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_879 arg2);
 extern uintptr_t _wrap_IMTUser_OTPSecret__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTUser_OTPSecret__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTUser_LimitOrders__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTUser_LimitOrders__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern double _wrap_IMTUser_LimitPositionsValue__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTUser_LimitPositionsValue__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_869 _wrap_IMTUser_VisitorID_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_880 _wrap_IMTUser_VisitorID_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_IMTUserArray_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTUserArray_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTUserArray_Clear_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -5952,19 +6012,19 @@ extern swig_intgo _wrap_IMTUserArray_UpdateCopy_mt5api_28337e7f9bb00307(uintptr_
 extern swig_intgo _wrap_IMTUserArray_Shift_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_intgo arg3);
 extern swig_intgo _wrap_IMTUserArray_Total_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTUserArray_Next_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_intgo _wrap_IMTUserArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_870 arg2);
-extern swig_intgo _wrap_IMTUserArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_871 arg3);
-extern swig_intgo _wrap_IMTUserArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_872 arg3);
-extern swig_intgo _wrap_IMTUserArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_873 arg3);
-extern swig_intgo _wrap_IMTUserArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_874 arg3);
-extern swig_intgo _wrap_IMTUserArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_875 arg3);
-extern swig_intgo _wrap_IMTUserArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_876 arg3);
-extern swig_intgo _wrap_IMTUserArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_877 arg3);
+extern swig_intgo _wrap_IMTUserArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_881 arg2);
+extern swig_intgo _wrap_IMTUserArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_882 arg3);
+extern swig_intgo _wrap_IMTUserArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_883 arg3);
+extern swig_intgo _wrap_IMTUserArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_884 arg3);
+extern swig_intgo _wrap_IMTUserArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_885 arg3);
+extern swig_intgo _wrap_IMTUserArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_886 arg3);
+extern swig_intgo _wrap_IMTUserArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_887 arg3);
+extern swig_intgo _wrap_IMTUserArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_888 arg3);
 extern uintptr_t _wrap__swig_NewDirectorIMTUserSinkIMTUserSink_mt5api_28337e7f9bb00307(int);
 extern void _wrap__swig_DirectorIMTUserSink_upcall_OnUserAdd_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
 extern void _wrap__swig_DirectorIMTUserSink_upcall_OnUserUpdate_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
 extern void _wrap__swig_DirectorIMTUserSink_upcall_OnUserDelete_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
-extern void _wrap__swig_DirectorIMTUserSink_upcall_OnUserClean_mt5api_28337e7f9bb00307(uintptr_t, swig_type_878 arg0);
+extern void _wrap__swig_DirectorIMTUserSink_upcall_OnUserClean_mt5api_28337e7f9bb00307(uintptr_t, swig_type_889 arg0);
 extern void _wrap__swig_DirectorIMTUserSink_upcall_OnUserLogin_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0, uintptr_t arg1, swig_intgo arg2);
 extern void _wrap__swig_DirectorIMTUserSink_upcall_OnUserSync_mt5api_28337e7f9bb00307(uintptr_t);
 extern swig_intgo _wrap__swig_DirectorIMTUserSink_upcall_HookUserAdd_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
@@ -5985,7 +6045,7 @@ extern swig_intgo _wrap__swig_DirectorIMTUserSink_upcall_HookUserChangePassword_
 extern void _wrap_IMTUserSink_OnUserAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTUserSink_OnUserUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTUserSink_OnUserDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern void _wrap_IMTUserSink_OnUserClean_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_878 arg2);
+extern void _wrap_IMTUserSink_OnUserClean_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_889 arg2);
 extern void _wrap_IMTUserSink_OnUserLogin_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, swig_intgo arg4);
 extern void _wrap_IMTUserSink_OnUserSync_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTUserSink_HookUserAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
@@ -6008,13 +6068,13 @@ extern void _wrap_delete_IMTUserSink_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_IMTOnline_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTOnline_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTOnline_Clear_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_879 _wrap_IMTOnline_SessionID_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_880 _wrap_IMTOnline_Login_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_890 _wrap_IMTOnline_SessionID_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_891 _wrap_IMTOnline_Login_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTOnline_Group_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTOnline_Address_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTOnline_Type_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTOnline_Build_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_881 _wrap_IMTOnline_Time_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_892 _wrap_IMTOnline_Time_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTOnline_ComputerID_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTOnlineArray_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTOnlineArray_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
@@ -6030,14 +6090,14 @@ extern swig_intgo _wrap_IMTOnlineArray_UpdateCopy_mt5api_28337e7f9bb00307(uintpt
 extern swig_intgo _wrap_IMTOnlineArray_Shift_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_intgo arg3);
 extern swig_intgo _wrap_IMTOnlineArray_Total_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTOnlineArray_Next_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_intgo _wrap_IMTOnlineArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_882 arg2);
-extern swig_intgo _wrap_IMTOnlineArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_883 arg3);
-extern swig_intgo _wrap_IMTOnlineArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_884 arg3);
-extern swig_intgo _wrap_IMTOnlineArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_885 arg3);
-extern swig_intgo _wrap_IMTOnlineArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_886 arg3);
-extern swig_intgo _wrap_IMTOnlineArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_887 arg3);
-extern swig_intgo _wrap_IMTOnlineArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_888 arg3);
-extern swig_intgo _wrap_IMTOnlineArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_889 arg3);
+extern swig_intgo _wrap_IMTOnlineArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_893 arg2);
+extern swig_intgo _wrap_IMTOnlineArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_894 arg3);
+extern swig_intgo _wrap_IMTOnlineArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_895 arg3);
+extern swig_intgo _wrap_IMTOnlineArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_896 arg3);
+extern swig_intgo _wrap_IMTOnlineArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_897 arg3);
+extern swig_intgo _wrap_IMTOnlineArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_898 arg3);
+extern swig_intgo _wrap_IMTOnlineArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_899 arg3);
+extern swig_intgo _wrap_IMTOnlineArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_900 arg3);
 extern swig_intgo _wrap_TA_CLIENT_FIRST_IMTRequest_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_TA_PRICE_IMTRequest_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_TA_REQUEST_IMTRequest_mt5api_28337e7f9bb00307(void);
@@ -6092,28 +6152,28 @@ extern swig_intgo _wrap_IMTRequest_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1
 extern swig_intgo _wrap_IMTRequest_Clear_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTRequest_Print_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTRequest_ID_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_890 _wrap_IMTRequest_Login__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTRequest_Login__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_891 arg2);
+extern swig_type_901 _wrap_IMTRequest_Login__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTRequest_Login__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_902 arg2);
 extern uintptr_t _wrap_IMTRequest_Group_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTRequest_Symbol__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_Symbol__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTRequest_Digits_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_Action__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_Action__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_892 _wrap_IMTRequest_TimeExpiration__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTRequest_TimeExpiration__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_893 arg2);
+extern swig_type_903 _wrap_IMTRequest_TimeExpiration__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTRequest_TimeExpiration__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_904 arg2);
 extern swig_intgo _wrap_IMTRequest_Type__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_Type__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern swig_intgo _wrap_IMTRequest_TypeFill__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_TypeFill__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern swig_intgo _wrap_IMTRequest_TypeTime__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_TypeTime__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_894 _wrap_IMTRequest_Flags__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTRequest_Flags__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_895 arg2);
-extern swig_type_896 _wrap_IMTRequest_Volume__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTRequest_Volume__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_897 arg2);
-extern swig_type_898 _wrap_IMTRequest_Order__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTRequest_Order__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_899 arg2);
+extern swig_type_905 _wrap_IMTRequest_Flags__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTRequest_Flags__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_906 arg2);
+extern swig_type_907 _wrap_IMTRequest_Volume__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTRequest_Volume__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_908 arg2);
+extern swig_type_909 _wrap_IMTRequest_Order__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTRequest_Order__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_910 arg2);
 extern uintptr_t _wrap_IMTRequest_OrderExternalID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_OrderExternalID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern double _wrap_IMTRequest_PriceOrder__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -6124,17 +6184,17 @@ extern double _wrap_IMTRequest_PriceSL__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t
 extern swig_intgo _wrap_IMTRequest_PriceSL__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTRequest_PriceTP__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_PriceTP__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_900 _wrap_IMTRequest_PriceDeviation__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTRequest_PriceDeviation__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_901 arg2);
+extern swig_type_911 _wrap_IMTRequest_PriceDeviation__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTRequest_PriceDeviation__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_912 arg2);
 extern double _wrap_IMTRequest_PriceDeviationTop_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern double _wrap_IMTRequest_PriceDeviationBottom_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTRequest_Comment__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_Comment__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTRequest_ResultRetcode_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_902 _wrap_IMTRequest_ResultDealer_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_903 _wrap_IMTRequest_ResultDeal_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_904 _wrap_IMTRequest_ResultOrder_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_905 _wrap_IMTRequest_ResultVolume_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_913 _wrap_IMTRequest_ResultDealer_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_914 _wrap_IMTRequest_ResultDeal_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_915 _wrap_IMTRequest_ResultOrder_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_916 _wrap_IMTRequest_ResultVolume_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern double _wrap_IMTRequest_ResultPrice_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern double _wrap_IMTRequest_ResultDealerBid_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern double _wrap_IMTRequest_ResultDealerAsk_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -6148,28 +6208,28 @@ extern swig_intgo _wrap_IMTRequest_ExternalAccount__SWIG_1_mt5api_28337e7f9bb003
 extern swig_intgo _wrap_IMTRequest_IDClient_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTRequest_IP__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_IP__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_906 _wrap_IMTRequest_SourceLogin__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTRequest_SourceLogin__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_907 arg2);
-extern swig_type_908 _wrap_IMTRequest_Position__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTRequest_Position__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_909 arg2);
-extern swig_type_910 _wrap_IMTRequest_PositionBy__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTRequest_PositionBy__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_911 arg2);
+extern swig_type_917 _wrap_IMTRequest_SourceLogin__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTRequest_SourceLogin__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_918 arg2);
+extern swig_type_919 _wrap_IMTRequest_Position__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTRequest_Position__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_920 arg2);
+extern swig_type_921 _wrap_IMTRequest_PositionBy__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTRequest_PositionBy__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_922 arg2);
 extern uintptr_t _wrap_IMTRequest_PositionExternalID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_PositionExternalID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern uintptr_t _wrap_IMTRequest_PositionByExternalID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_PositionByExternalID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_912 _wrap_IMTRequest_VolumeExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTRequest_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_913 arg2);
-extern swig_type_914 _wrap_IMTRequest_ResultVolumeExt_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_923 _wrap_IMTRequest_VolumeExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTRequest_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_924 arg2);
+extern swig_type_925 _wrap_IMTRequest_ResultVolumeExt_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_DigitsSet_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_intgo _wrap_IMTRequest_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_915 arg4);
-extern swig_intgo _wrap_IMTRequest_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_916 arg4);
+extern swig_intgo _wrap_IMTRequest_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_926 arg4);
+extern swig_intgo _wrap_IMTRequest_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_927 arg4);
 extern swig_intgo _wrap_IMTRequest_ApiDataSet__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, double arg4);
 extern swig_intgo _wrap_IMTRequest_ApiDataGet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
 extern swig_intgo _wrap_IMTRequest_ApiDataGet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
 extern swig_intgo _wrap_IMTRequest_ApiDataGet__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
-extern swig_intgo _wrap_IMTRequest_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_917 arg5);
-extern swig_intgo _wrap_IMTRequest_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_918 arg5);
+extern swig_intgo _wrap_IMTRequest_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_928 arg5);
+extern swig_intgo _wrap_IMTRequest_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_929 arg5);
 extern swig_intgo _wrap_IMTRequest_ApiDataUpdate__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, double arg5);
 extern swig_intgo _wrap_IMTRequest_ApiDataNext__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, swig_voidp arg4, swig_voidp arg5);
 extern swig_intgo _wrap_IMTRequest_ApiDataNext__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, swig_voidp arg4, swig_voidp arg5);
@@ -6178,10 +6238,10 @@ extern uintptr_t _wrap_IMTRequest_ApiDataRaw_mt5api_28337e7f9bb00307(uintptr_t a
 extern swig_intgo _wrap_IMTRequest_ApiDataRawMax_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_ApiDataClear_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2);
 extern swig_intgo _wrap_IMTRequest_ApiDataClearAll_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_919 _wrap_IMTRequest_VolumeCurrent__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTRequest_VolumeCurrent__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_920 arg2);
-extern swig_type_921 _wrap_IMTRequest_VolumeCurrentExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTRequest_VolumeCurrentExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_922 arg2);
+extern swig_type_930 _wrap_IMTRequest_VolumeCurrent__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTRequest_VolumeCurrent__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_931 arg2);
+extern swig_type_932 _wrap_IMTRequest_VolumeCurrentExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTRequest_VolumeCurrentExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_933 arg2);
 extern uintptr_t _wrap_IMTRequest_SymbolOriginal__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_SymbolOriginal__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTRequest_SpreadDiff__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -6190,8 +6250,8 @@ extern swig_intgo _wrap_IMTRequest_SpreadDiffBalance__SWIG_0_mt5api_28337e7f9bb0
 extern swig_intgo _wrap_IMTRequest_SpreadDiffBalance__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern swig_intgo _wrap_IMTRequest_Reason__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequest_Reason__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_923 _wrap_IMTRequest_PartyID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTRequest_PartyID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_924 arg2);
+extern swig_type_934 _wrap_IMTRequest_PartyID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTRequest_PartyID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_935 arg2);
 extern void _wrap_IMTRequestArray_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTRequestArray_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTRequestArray_Clear_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -6206,14 +6266,14 @@ extern swig_intgo _wrap_IMTRequestArray_UpdateCopy_mt5api_28337e7f9bb00307(uintp
 extern swig_intgo _wrap_IMTRequestArray_Shift_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_intgo arg3);
 extern swig_intgo _wrap_IMTRequestArray_Total_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTRequestArray_Next_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_intgo _wrap_IMTRequestArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_925 arg2);
-extern swig_intgo _wrap_IMTRequestArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_926 arg3);
-extern swig_intgo _wrap_IMTRequestArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_927 arg3);
-extern swig_intgo _wrap_IMTRequestArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_928 arg3);
-extern swig_intgo _wrap_IMTRequestArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_929 arg3);
-extern swig_intgo _wrap_IMTRequestArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_930 arg3);
-extern swig_intgo _wrap_IMTRequestArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_931 arg3);
-extern swig_intgo _wrap_IMTRequestArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_932 arg3);
+extern swig_intgo _wrap_IMTRequestArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_936 arg2);
+extern swig_intgo _wrap_IMTRequestArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_937 arg3);
+extern swig_intgo _wrap_IMTRequestArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_938 arg3);
+extern swig_intgo _wrap_IMTRequestArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_939 arg3);
+extern swig_intgo _wrap_IMTRequestArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_940 arg3);
+extern swig_intgo _wrap_IMTRequestArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_941 arg3);
+extern swig_intgo _wrap_IMTRequestArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_942 arg3);
+extern swig_intgo _wrap_IMTRequestArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_943 arg3);
 extern void _wrap_IMTRequestSink_OnRequestAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTRequestSink_OnRequestUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTRequestSink_OnRequestDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
@@ -6309,13 +6369,13 @@ extern void _wrap_IMTOrder_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTOrder_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTOrder_Clear_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTOrder_Print_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_933 _wrap_IMTOrder_Order_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_944 _wrap_IMTOrder_Order_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTOrder_ExternalID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTOrder_ExternalID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_934 _wrap_IMTOrder_Login__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_Login__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_935 arg2);
-extern swig_type_936 _wrap_IMTOrder_Dealer__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_Dealer__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_937 arg2);
+extern swig_type_945 _wrap_IMTOrder_Login__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTOrder_Login__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_946 arg2);
+extern swig_type_947 _wrap_IMTOrder_Dealer__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTOrder_Dealer__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_948 arg2);
 extern uintptr_t _wrap_IMTOrder_Symbol__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTOrder_Symbol__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTOrder_Digits__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -6326,12 +6386,12 @@ extern double _wrap_IMTOrder_ContractSize__SWIG_0_mt5api_28337e7f9bb00307(uintpt
 extern swig_intgo _wrap_IMTOrder_ContractSize__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern swig_intgo _wrap_IMTOrder_State_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTOrder_Reason_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_938 _wrap_IMTOrder_TimeSetup__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_TimeSetup__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_939 arg2);
-extern swig_type_940 _wrap_IMTOrder_TimeExpiration__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_TimeExpiration__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_941 arg2);
-extern swig_type_942 _wrap_IMTOrder_TimeDone__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_TimeDone__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_943 arg2);
+extern swig_type_949 _wrap_IMTOrder_TimeSetup__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTOrder_TimeSetup__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_950 arg2);
+extern swig_type_951 _wrap_IMTOrder_TimeExpiration__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTOrder_TimeExpiration__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_952 arg2);
+extern swig_type_953 _wrap_IMTOrder_TimeDone__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTOrder_TimeDone__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_954 arg2);
 extern swig_intgo _wrap_IMTOrder_Type__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTOrder_Type__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern swig_intgo _wrap_IMTOrder_TypeFill__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -6348,56 +6408,56 @@ extern double _wrap_IMTOrder_PriceSL__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t a
 extern swig_intgo _wrap_IMTOrder_PriceSL__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTOrder_PriceTP__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTOrder_PriceTP__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_944 _wrap_IMTOrder_VolumeInitial__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_VolumeInitial__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_945 arg2);
-extern swig_type_946 _wrap_IMTOrder_VolumeCurrent__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_VolumeCurrent__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_947 arg2);
-extern swig_type_948 _wrap_IMTOrder_ExpertID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_ExpertID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_949 arg2);
-extern swig_type_950 _wrap_IMTOrder_PositionID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_PositionID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_951 arg2);
+extern swig_type_955 _wrap_IMTOrder_VolumeInitial__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTOrder_VolumeInitial__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_956 arg2);
+extern swig_type_957 _wrap_IMTOrder_VolumeCurrent__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTOrder_VolumeCurrent__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_958 arg2);
+extern swig_type_959 _wrap_IMTOrder_ExpertID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTOrder_ExpertID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_960 arg2);
+extern swig_type_961 _wrap_IMTOrder_PositionID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTOrder_PositionID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_962 arg2);
 extern uintptr_t _wrap_IMTOrder_Comment__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTOrder_Comment__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTOrder_ActivationMode__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_952 _wrap_IMTOrder_ActivationTime__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_type_963 _wrap_IMTOrder_ActivationTime__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern double _wrap_IMTOrder_ActivationPrice__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTOrder_ActivationFlags__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_953 arg4);
-extern swig_intgo _wrap_IMTOrder_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_954 arg4);
+extern swig_intgo _wrap_IMTOrder_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_964 arg4);
+extern swig_intgo _wrap_IMTOrder_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_965 arg4);
 extern swig_intgo _wrap_IMTOrder_ApiDataSet__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, double arg4);
 extern swig_intgo _wrap_IMTOrder_ApiDataGet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
 extern swig_intgo _wrap_IMTOrder_ApiDataGet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
 extern swig_intgo _wrap_IMTOrder_ApiDataGet__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
 extern swig_intgo _wrap_IMTOrder_ApiDataClear_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2);
 extern swig_intgo _wrap_IMTOrder_ApiDataClearAll_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_955 _wrap_IMTOrder_TimeSetupMsc__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_TimeSetupMsc__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_956 arg2);
-extern swig_type_957 _wrap_IMTOrder_TimeDoneMsc__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_TimeDoneMsc__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_958 arg2);
+extern swig_type_966 _wrap_IMTOrder_TimeSetupMsc__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTOrder_TimeSetupMsc__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_967 arg2);
+extern swig_type_968 _wrap_IMTOrder_TimeDoneMsc__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTOrder_TimeDoneMsc__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_969 arg2);
 extern swig_intgo _wrap_IMTOrder_ActivationMode__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_intgo _wrap_IMTOrder_ActivationTime__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_959 arg2);
+extern swig_intgo _wrap_IMTOrder_ActivationTime__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_970 arg2);
 extern swig_intgo _wrap_IMTOrder_ActivationPrice__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern swig_intgo _wrap_IMTOrder_ActivationFlags__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern double _wrap_IMTOrder_RateMargin__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTOrder_RateMargin__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_intgo _wrap_IMTOrder_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_960 arg5);
-extern swig_intgo _wrap_IMTOrder_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_961 arg5);
+extern swig_intgo _wrap_IMTOrder_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_971 arg5);
+extern swig_intgo _wrap_IMTOrder_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_972 arg5);
 extern swig_intgo _wrap_IMTOrder_ApiDataUpdate__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, double arg5);
 extern swig_intgo _wrap_IMTOrder_ApiDataNext__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, swig_voidp arg4, swig_voidp arg5);
 extern swig_intgo _wrap_IMTOrder_ApiDataNext__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, swig_voidp arg4, swig_voidp arg5);
 extern swig_intgo _wrap_IMTOrder_ApiDataNext__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, swig_voidp arg4, swig_voidp arg5);
-extern swig_intgo _wrap_IMTOrder_OrderSet_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_962 arg2);
-extern swig_type_963 _wrap_IMTOrder_PositionByID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_PositionByID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_964 arg2);
+extern swig_intgo _wrap_IMTOrder_OrderSet_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_973 arg2);
+extern swig_type_974 _wrap_IMTOrder_PositionByID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTOrder_PositionByID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_975 arg2);
 extern swig_intgo _wrap_IMTOrder_ModificationFlags_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTOrder_StateSet_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern swig_intgo _wrap_IMTOrder_ReasonSet_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_965 _wrap_IMTOrder_VolumeInitialExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_VolumeInitialExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_966 arg2);
-extern swig_type_967 _wrap_IMTOrder_VolumeCurrentExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_VolumeCurrentExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_968 arg2);
-extern swig_type_969 _wrap_IMTOrder_PartyID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTOrder_PartyID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_970 arg2);
+extern swig_type_976 _wrap_IMTOrder_VolumeInitialExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTOrder_VolumeInitialExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_977 arg2);
+extern swig_type_978 _wrap_IMTOrder_VolumeCurrentExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTOrder_VolumeCurrentExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_979 arg2);
+extern swig_type_980 _wrap_IMTOrder_PartyID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTOrder_PartyID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_981 arg2);
 extern void _wrap_IMTOrderArray_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTOrderArray_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTOrderArray_Clear_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -6412,31 +6472,31 @@ extern swig_intgo _wrap_IMTOrderArray_UpdateCopy_mt5api_28337e7f9bb00307(uintptr
 extern swig_intgo _wrap_IMTOrderArray_Shift_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_intgo arg3);
 extern swig_intgo _wrap_IMTOrderArray_Total_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTOrderArray_Next_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_intgo _wrap_IMTOrderArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_971 arg2);
-extern swig_intgo _wrap_IMTOrderArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_972 arg3);
-extern swig_intgo _wrap_IMTOrderArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_973 arg3);
-extern swig_intgo _wrap_IMTOrderArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_974 arg3);
-extern swig_intgo _wrap_IMTOrderArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_975 arg3);
-extern swig_intgo _wrap_IMTOrderArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_976 arg3);
-extern swig_intgo _wrap_IMTOrderArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_977 arg3);
-extern swig_intgo _wrap_IMTOrderArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_978 arg3);
+extern swig_intgo _wrap_IMTOrderArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_982 arg2);
+extern swig_intgo _wrap_IMTOrderArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_983 arg3);
+extern swig_intgo _wrap_IMTOrderArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_984 arg3);
+extern swig_intgo _wrap_IMTOrderArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_985 arg3);
+extern swig_intgo _wrap_IMTOrderArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_986 arg3);
+extern swig_intgo _wrap_IMTOrderArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_987 arg3);
+extern swig_intgo _wrap_IMTOrderArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_988 arg3);
+extern swig_intgo _wrap_IMTOrderArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_989 arg3);
 extern uintptr_t _wrap__swig_NewDirectorIMTOrderSinkIMTOrderSink_mt5api_28337e7f9bb00307(int);
 extern void _wrap__swig_DirectorIMTOrderSink_upcall_OnOrderAdd_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
 extern void _wrap__swig_DirectorIMTOrderSink_upcall_OnOrderUpdate_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
 extern void _wrap__swig_DirectorIMTOrderSink_upcall_OnOrderDelete_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0);
-extern void _wrap__swig_DirectorIMTOrderSink_upcall_OnOrderClean_mt5api_28337e7f9bb00307(uintptr_t, swig_type_979 arg0);
+extern void _wrap__swig_DirectorIMTOrderSink_upcall_OnOrderClean_mt5api_28337e7f9bb00307(uintptr_t, swig_type_990 arg0);
 extern void _wrap__swig_DirectorIMTOrderSink_upcall_OnOrderSync_mt5api_28337e7f9bb00307(uintptr_t);
 extern void _wrap_IMTOrderSink_OnOrderAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTOrderSink_OnOrderUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTOrderSink_OnOrderDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern void _wrap_IMTOrderSink_OnOrderClean_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_979 arg2);
+extern void _wrap_IMTOrderSink_OnOrderClean_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_990 arg2);
 extern void _wrap_IMTOrderSink_OnOrderSync_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_new_IMTOrderSink_mt5api_28337e7f9bb00307(void);
 extern void _wrap_delete_IMTOrderSink_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_IMTHistorySink_OnHistoryAdd_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTHistorySink_OnHistoryUpdate_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern void _wrap_IMTHistorySink_OnHistoryDelete_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern void _wrap_IMTHistorySink_OnHistoryClean_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_980 arg2);
+extern void _wrap_IMTHistorySink_OnHistoryClean_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_991 arg2);
 extern void _wrap_IMTHistorySink_OnHistorySync_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_new_IMTHistorySink_mt5api_28337e7f9bb00307(void);
 extern void _wrap_delete_IMTHistorySink_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -6445,8 +6505,8 @@ extern swig_intgo _wrap_SPLIT_ROUNDING_DOWN_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_SPLIT_ROUNDING_UP_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_SPLIT_ROUNDING_FIRST_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_SPLIT_ROUNDING_LAST_mt5api_28337e7f9bb00307(void);
-extern void _wrap_MTChartBar_datetime_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_981 arg2);
-extern swig_type_982 _wrap_MTChartBar_datetime_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTChartBar_datetime_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_992 arg2);
+extern swig_type_993 _wrap_MTChartBar_datetime_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTChartBar_open_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_MTChartBar_open_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTChartBar_high_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
@@ -6455,16 +6515,16 @@ extern void _wrap_MTChartBar_low_set_mt5api_28337e7f9bb00307(uintptr_t arg1, dou
 extern double _wrap_MTChartBar_low_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTChartBar_close_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_MTChartBar_close_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTChartBar_tick_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_983 arg2);
-extern swig_type_984 _wrap_MTChartBar_tick_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTChartBar_tick_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_994 arg2);
+extern swig_type_995 _wrap_MTChartBar_tick_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTChartBar_spread_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern swig_intgo _wrap_MTChartBar_spread_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTChartBar_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_985 arg2);
-extern swig_type_986 _wrap_MTChartBar_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTChartBar_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_996 arg2);
+extern swig_type_997 _wrap_MTChartBar_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_new_MTChartBar_mt5api_28337e7f9bb00307(void);
 extern void _wrap_delete_MTChartBar_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_IMTChartSink_OnChartSplit_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, double arg3, double arg4, swig_intgo arg5, swig_type_987 arg6, swig_type_988 arg7);
-extern swig_intgo _wrap_IMTChartSink_HookChartSplit_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, double arg3, double arg4, swig_intgo arg5, swig_type_989 arg6, swig_type_990 arg7);
+extern void _wrap_IMTChartSink_OnChartSplit_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, double arg3, double arg4, swig_intgo arg5, swig_type_998 arg6, swig_type_999 arg7);
+extern swig_intgo _wrap_IMTChartSink_HookChartSplit_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, double arg3, double arg4, swig_intgo arg5, swig_type_1000 arg6, swig_type_1001 arg7);
 extern uintptr_t _wrap_new_IMTChartSink_mt5api_28337e7f9bb00307(void);
 extern void _wrap_delete_IMTChartSink_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_ACTIVATION_NONE_IMTAccount_mt5api_28337e7f9bb00307(void);
@@ -6475,8 +6535,8 @@ extern swig_intgo _wrap_ACTIVATION_LAST_IMTAccount_mt5api_28337e7f9bb00307(void)
 extern void _wrap_IMTAccount_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTAccount_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTAccount_Clear_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_type_991 _wrap_IMTAccount_Login__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTAccount_Login__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_992 arg2);
+extern swig_type_1002 _wrap_IMTAccount_Login__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTAccount_Login__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1003 arg2);
 extern swig_intgo _wrap_IMTAccount_CurrencyDigits__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTAccount_CurrencyDigits__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern double _wrap_IMTAccount_Balance__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -6503,8 +6563,8 @@ extern double _wrap_IMTAccount_Equity__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t 
 extern swig_intgo _wrap_IMTAccount_Equity__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern swig_intgo _wrap_IMTAccount_SOActivation__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTAccount_SOActivation__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_993 _wrap_IMTAccount_SOTime__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTAccount_SOTime__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_994 arg2);
+extern swig_type_1004 _wrap_IMTAccount_SOTime__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTAccount_SOTime__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1005 arg2);
 extern double _wrap_IMTAccount_SOLevel__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTAccount_SOLevel__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTAccount_SOEquity__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -6537,14 +6597,14 @@ extern swig_intgo _wrap_IMTAccountArray_UpdateCopy_mt5api_28337e7f9bb00307(uintp
 extern swig_intgo _wrap_IMTAccountArray_Shift_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_intgo arg3);
 extern swig_intgo _wrap_IMTAccountArray_Total_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTAccountArray_Next_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_intgo _wrap_IMTAccountArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_995 arg2);
-extern swig_intgo _wrap_IMTAccountArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_996 arg3);
-extern swig_intgo _wrap_IMTAccountArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_997 arg3);
-extern swig_intgo _wrap_IMTAccountArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_998 arg3);
-extern swig_intgo _wrap_IMTAccountArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_999 arg3);
-extern swig_intgo _wrap_IMTAccountArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_1000 arg3);
-extern swig_intgo _wrap_IMTAccountArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_1001 arg3);
-extern swig_intgo _wrap_IMTAccountArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_1002 arg3);
+extern swig_intgo _wrap_IMTAccountArray_Sort_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1006 arg2);
+extern swig_intgo _wrap_IMTAccountArray_Search_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_1007 arg3);
+extern swig_intgo _wrap_IMTAccountArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_1008 arg3);
+extern swig_intgo _wrap_IMTAccountArray_SearchGreater_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_1009 arg3);
+extern swig_intgo _wrap_IMTAccountArray_SearchLessOrEq_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_1010 arg3);
+extern swig_intgo _wrap_IMTAccountArray_SearchLess_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_1011 arg3);
+extern swig_intgo _wrap_IMTAccountArray_SearchLeft_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_1012 arg3);
+extern swig_intgo _wrap_IMTAccountArray_SearchRight_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2, swig_type_1013 arg3);
 extern uintptr_t _wrap__swig_NewDirectorIMTAccountSinkIMTAccountSink_mt5api_28337e7f9bb00307(int);
 extern void _wrap__swig_DirectorIMTAccountSink_upcall_OnAccountMarginCallEnter_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0, uintptr_t arg1);
 extern void _wrap__swig_DirectorIMTAccountSink_upcall_OnAccountMarginCallLeave_mt5api_28337e7f9bb00307(uintptr_t, uintptr_t arg0, uintptr_t arg1);
@@ -6558,6 +6618,7 @@ extern uintptr_t _wrap_new_IMTAccountSink_mt5api_28337e7f9bb00307(void);
 extern void _wrap_delete_IMTAccountSink_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_CONFIRM_FLAG_NONE_IMTConfirm_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_CONFIRM_FLAG_TICK_IMTConfirm_mt5api_28337e7f9bb00307(void);
+extern swig_intgo _wrap_CONFIRM_FLAG_COMMENT_IMTConfirm_mt5api_28337e7f9bb00307(void);
 extern swig_intgo _wrap_CONFIRM_FLAG_ALL_IMTConfirm_mt5api_28337e7f9bb00307(void);
 extern void _wrap_IMTConfirm_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConfirm_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
@@ -6567,8 +6628,8 @@ extern swig_intgo _wrap_IMTConfirm_ID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t 
 extern swig_intgo _wrap_IMTConfirm_ID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern swig_intgo _wrap_IMTConfirm_Retcode__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConfirm_Retcode__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_1003 _wrap_IMTConfirm_Volume__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTConfirm_Volume__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1004 arg2);
+extern swig_type_1014 _wrap_IMTConfirm_Volume__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTConfirm_Volume__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1015 arg2);
 extern double _wrap_IMTConfirm_Price__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConfirm_Price__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTConfirm_TickBid__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -6591,10 +6652,10 @@ extern uintptr_t _wrap_IMTConfirm_PositionExternalID__SWIG_0_mt5api_28337e7f9bb0
 extern swig_intgo _wrap_IMTConfirm_PositionExternalID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTConfirm_ExternalRetcode__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConfirm_ExternalRetcode__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_1005 _wrap_IMTConfirm_VolumeExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTConfirm_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1006 arg2);
-extern swig_type_1007 _wrap_IMTConfirm_VolumeGatewayExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTConfirm_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1008 arg2);
+extern swig_type_1016 _wrap_IMTConfirm_VolumeExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTConfirm_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1017 arg2);
+extern swig_type_1018 _wrap_IMTConfirm_VolumeGatewayExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTConfirm_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1019 arg2);
 extern swig_intgo _wrap_IMTConfirm_ActionGateway__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTConfirm_ActionGateway__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern swig_intgo _wrap_TE_ORDER_FIRST_IMTExecution_mt5api_28337e7f9bb00307(void);
@@ -6649,33 +6710,33 @@ extern void _wrap_IMTExecution_Release_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_Assign_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTExecution_Clear_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTExecution_Print_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_1009 _wrap_IMTExecution_ID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_ID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1010 arg2);
+extern swig_type_1020 _wrap_IMTExecution_ID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_ID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1021 arg2);
 extern uintptr_t _wrap_IMTExecution_ExternalID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_ExternalID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTExecution_Action__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_Action__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_1011 _wrap_IMTExecution_Datetime__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_Datetime__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1012 arg2);
-extern swig_type_1013 _wrap_IMTExecution_Login__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_Login__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1014 arg2);
+extern swig_type_1022 _wrap_IMTExecution_Datetime__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_Datetime__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1023 arg2);
+extern swig_type_1024 _wrap_IMTExecution_Login__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_Login__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1025 arg2);
 extern uintptr_t _wrap_IMTExecution_Group__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_Group__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_1015 _wrap_IMTExecution_Flags__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_Flags__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1016 arg2);
+extern swig_type_1026 _wrap_IMTExecution_Flags__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_Flags__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1027 arg2);
 extern uintptr_t _wrap_IMTExecution_Symbol__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_Symbol__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTExecution_Digits__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_IMTExecution_Comment__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_Comment__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_type_1017 _wrap_IMTExecution_Order__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_Order__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1018 arg2);
+extern swig_type_1028 _wrap_IMTExecution_Order__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_Order__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1029 arg2);
 extern uintptr_t _wrap_IMTExecution_OrderExternalID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_OrderExternalID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTExecution_OrderType__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_OrderType__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_1019 _wrap_IMTExecution_OrderVolume__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_OrderVolume__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1020 arg2);
+extern swig_type_1030 _wrap_IMTExecution_OrderVolume__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_OrderVolume__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1031 arg2);
 extern double _wrap_IMTExecution_OrderPrice__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_OrderPrice__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern swig_intgo _wrap_IMTExecution_OrderActivationFlags__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -6684,10 +6745,10 @@ extern uintptr_t _wrap_IMTExecution_DealExternalID__SWIG_0_mt5api_28337e7f9bb003
 extern swig_intgo _wrap_IMTExecution_DealExternalID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTExecution_DealAction__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_DealAction__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_1021 _wrap_IMTExecution_DealVolume__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_DealVolume__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1022 arg2);
-extern swig_type_1023 _wrap_IMTExecution_DealVolumeRemaind__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_DealVolumeRemaind__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1024 arg2);
+extern swig_type_1032 _wrap_IMTExecution_DealVolume__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_DealVolume__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1033 arg2);
+extern swig_type_1034 _wrap_IMTExecution_DealVolumeRemaind__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_DealVolumeRemaind__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1035 arg2);
 extern double _wrap_IMTExecution_DealPrice__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_DealPrice__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern swig_intgo _wrap_IMTExecution_Digits__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
@@ -6697,14 +6758,14 @@ extern double _wrap_IMTExecution_OrderPriceTrigger__SWIG_0_mt5api_28337e7f9bb003
 extern swig_intgo _wrap_IMTExecution_OrderPriceTrigger__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern swig_intgo _wrap_IMTExecution_OrderTypeTime__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_OrderTypeTime__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_1025 _wrap_IMTExecution_OrderTimeExpiration__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_OrderTimeExpiration__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1026 arg2);
+extern swig_type_1036 _wrap_IMTExecution_OrderTimeExpiration__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_OrderTimeExpiration__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1037 arg2);
 extern swig_intgo _wrap_IMTExecution_OrderTypeFill__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_OrderTypeFill__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_1027 _wrap_IMTExecution_EOSSessionStart__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_EOSSessionStart__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1028 arg2);
-extern swig_type_1029 _wrap_IMTExecution_EOSSessionEnd__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_EOSSessionEnd__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1030 arg2);
+extern swig_type_1038 _wrap_IMTExecution_EOSSessionStart__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_EOSSessionStart__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1039 arg2);
+extern swig_type_1040 _wrap_IMTExecution_EOSSessionEnd__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_EOSSessionEnd__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1041 arg2);
 extern double _wrap_IMTExecution_EOSPriceSettlement__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_EOSPriceSettlement__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTExecution_EOSProfitRateBuy_mt5api_28337e7f9bb00307(uintptr_t arg1);
@@ -6722,12 +6783,12 @@ extern swig_intgo _wrap_IMTExecution_OrderActivationMode__SWIG_0_mt5api_28337e7f
 extern swig_intgo _wrap_IMTExecution_OrderActivationMode__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern double _wrap_IMTExecution_DealCommission__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_DealCommission__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_1031 _wrap_IMTExecution_DatetimeMsc__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_DatetimeMsc__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1032 arg2);
+extern swig_type_1042 _wrap_IMTExecution_DatetimeMsc__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_DatetimeMsc__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1043 arg2);
 extern uintptr_t _wrap_IMTExecution_SymbolNew__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_SymbolNew__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
-extern swig_intgo _wrap_IMTExecution_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_1033 arg5);
-extern swig_intgo _wrap_IMTExecution_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_1034 arg5);
+extern swig_intgo _wrap_IMTExecution_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_1044 arg5);
+extern swig_intgo _wrap_IMTExecution_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, swig_type_1045 arg5);
 extern swig_intgo _wrap_IMTExecution_ApiDataUpdate__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, short arg3, char arg4, double arg5);
 extern swig_intgo _wrap_IMTExecution_ApiDataNext__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, swig_voidp arg4, swig_voidp arg5);
 extern swig_intgo _wrap_IMTExecution_ApiDataNext__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, swig_voidp arg3, swig_voidp arg4, swig_voidp arg5);
@@ -6739,26 +6800,26 @@ extern double _wrap_IMTExecution_EOSRolloverValueShort_mt5api_28337e7f9bb00307(u
 extern swig_intgo _wrap_IMTExecution_EOSRolloverValue_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2, double arg3);
 extern swig_intgo _wrap_IMTExecution_DealReason__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_DealReason__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_1035 _wrap_IMTExecution_GatewayID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_GatewayID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1036 arg2);
-extern swig_type_1037 _wrap_IMTExecution_Position__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_Position__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1038 arg2);
-extern swig_type_1039 _wrap_IMTExecution_PositionBy__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_PositionBy__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1040 arg2);
+extern swig_type_1046 _wrap_IMTExecution_GatewayID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_GatewayID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1047 arg2);
+extern swig_type_1048 _wrap_IMTExecution_Position__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_Position__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1049 arg2);
+extern swig_type_1050 _wrap_IMTExecution_PositionBy__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_PositionBy__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1051 arg2);
 extern uintptr_t _wrap_IMTExecution_PositionExternalID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_PositionExternalID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern uintptr_t _wrap_IMTExecution_PositionByExternalID__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_PositionByExternalID__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, uintptr_t arg2);
 extern swig_intgo _wrap_IMTExecution_ExternalRetcode__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_ExternalRetcode__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
-extern swig_type_1041 _wrap_IMTExecution_OrderVolumeExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_OrderVolumeExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1042 arg2);
-extern swig_type_1043 _wrap_IMTExecution_DealVolumeExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_DealVolumeExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1044 arg2);
-extern swig_type_1045 _wrap_IMTExecution_DealVolumeRemaindExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_DealVolumeRemaindExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1046 arg2);
-extern swig_intgo _wrap_IMTExecution_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_1047 arg4);
-extern swig_intgo _wrap_IMTExecution_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_1048 arg4);
+extern swig_type_1052 _wrap_IMTExecution_OrderVolumeExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_OrderVolumeExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1053 arg2);
+extern swig_type_1054 _wrap_IMTExecution_DealVolumeExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_DealVolumeExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1055 arg2);
+extern swig_type_1056 _wrap_IMTExecution_DealVolumeRemaindExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_DealVolumeRemaindExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1057 arg2);
+extern swig_intgo _wrap_IMTExecution_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_1058 arg4);
+extern swig_intgo _wrap_IMTExecution_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_type_1059 arg4);
 extern swig_intgo _wrap_IMTExecution_ApiDataSet__SWIG_2_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, double arg4);
 extern swig_intgo _wrap_IMTExecution_ApiDataGet__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
 extern swig_intgo _wrap_IMTExecution_ApiDataGet__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, short arg2, char arg3, swig_voidp arg4);
@@ -6772,8 +6833,8 @@ extern double _wrap_IMTExecution_PositionPriceSL__SWIG_0_mt5api_28337e7f9bb00307
 extern swig_intgo _wrap_IMTExecution_PositionPriceSL__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_IMTExecution_PositionPriceTP__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_PositionPriceTP__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
-extern swig_type_1049 _wrap_IMTExecution_VolumeGatewayExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern swig_intgo _wrap_IMTExecution_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1050 arg2);
+extern swig_type_1060 _wrap_IMTExecution_VolumeGatewayExt__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern swig_intgo _wrap_IMTExecution_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1061 arg2);
 extern swig_intgo _wrap_IMTExecution_ActionGateway__SWIG_0_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern swig_intgo _wrap_IMTExecution_ActionGateway__SWIG_1_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern swig_intgo _wrap_ItemReset_MTBookItem_mt5api_28337e7f9bb00307(void);
@@ -6785,10 +6846,10 @@ extern void _wrap_MTBookItem_Xtype_set_mt5api_28337e7f9bb00307(uintptr_t arg1, s
 extern swig_intgo _wrap_MTBookItem_Xtype_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTBookItem_price_set_mt5api_28337e7f9bb00307(uintptr_t arg1, double arg2);
 extern double _wrap_MTBookItem_price_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTBookItem_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1051 arg2);
-extern swig_type_1052 _wrap_MTBookItem_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTBookItem_volume_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1053 arg2);
-extern swig_type_1054 _wrap_MTBookItem_volume_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTBookItem_volume_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1062 arg2);
+extern swig_type_1063 _wrap_MTBookItem_volume_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTBookItem_volume_ext_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1064 arg2);
+extern swig_type_1065 _wrap_MTBookItem_volume_ext_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTBookItem_reserved_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_voidp arg2);
 extern swig_voidp _wrap_MTBookItem_reserved_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern uintptr_t _wrap_new_MTBookItem_mt5api_28337e7f9bb00307(void);
@@ -6803,12 +6864,12 @@ extern void _wrap_MTBook_items_set_mt5api_28337e7f9bb00307(uintptr_t arg1, uintp
 extern uintptr_t _wrap_MTBook_items_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTBook_items_total_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2);
 extern swig_intgo _wrap_MTBook_items_total_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTBook_flags_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1055 arg2);
-extern swig_type_1056 _wrap_MTBook_flags_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTBook_datetime_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1057 arg2);
-extern swig_type_1058 _wrap_MTBook_datetime_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
-extern void _wrap_MTBook_datetime_msc_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1059 arg2);
-extern swig_type_1060 _wrap_MTBook_datetime_msc_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTBook_flags_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1066 arg2);
+extern swig_type_1067 _wrap_MTBook_flags_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTBook_datetime_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1068 arg2);
+extern swig_type_1069 _wrap_MTBook_datetime_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
+extern void _wrap_MTBook_datetime_msc_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_type_1070 arg2);
+extern swig_type_1071 _wrap_MTBook_datetime_msc_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTBook_reserved_set_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_voidp arg2);
 extern swig_voidp _wrap_MTBook_reserved_get_mt5api_28337e7f9bb00307(uintptr_t arg1);
 extern void _wrap_MTBook_SetItem_mt5api_28337e7f9bb00307(uintptr_t arg1, swig_intgo arg2, uintptr_t arg3);
@@ -7201,7 +7262,7 @@ func LPWSTRArray_setitem(arg1 LPWSTR, arg2 int64, arg3 LPWSTR) {
 	C._wrap_LPWSTRArray_setitem_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_22(_swig_i_1), C.uintptr_t(_swig_i_2))
 }
 
-const MTGatewayAPIVersion int = 6230
+const MTGatewayAPIVersion int = 6410
 func _swig_getMTGatewayAPIDate() (_swig_ret Wchar_t) {
 	var swig_r Wchar_t
 	swig_r = (Wchar_t)(SwigcptrWchar_t(C._wrap_MTGatewayAPIDate_mt5api_28337e7f9bb00307()))
@@ -10921,7 +10982,7 @@ type CMTGatewayAPIFactory interface {
 	VersionAVX() (_swig_ret int)
 }
 
-const MTManagerAPIVersion int = 6230
+const MTManagerAPIVersion int = 6410
 func _swig_getMTManagerAPIDate() (_swig_ret Wchar_t) {
 	var swig_r Wchar_t
 	swig_r = (Wchar_t)(SwigcptrWchar_t(C._wrap_MTManagerAPIDate_mt5api_28337e7f9bb00307()))
@@ -26772,6 +26833,13 @@ func _swig_getMT_RET_CFG_INVALID_COMPANY() (_swig_ret EnMTAPIRetcode) {
 }
 
 var MT_RET_CFG_INVALID_COMPANY EnMTAPIRetcode = _swig_getMT_RET_CFG_INVALID_COMPANY()
+func _swig_getMT_RET_CFG_HOSTED_PLATFORM() (_swig_ret EnMTAPIRetcode) {
+	var swig_r EnMTAPIRetcode
+	swig_r = (EnMTAPIRetcode)(C._wrap_MT_RET_CFG_HOSTED_PLATFORM_mt5api_28337e7f9bb00307())
+	return swig_r
+}
+
+var MT_RET_CFG_HOSTED_PLATFORM EnMTAPIRetcode = _swig_getMT_RET_CFG_HOSTED_PLATFORM()
 func _swig_getMT_RET_USR_LAST_ADMIN() (_swig_ret EnMTAPIRetcode) {
 	var swig_r EnMTAPIRetcode
 	swig_r = (EnMTAPIRetcode)(C._wrap_MT_RET_USR_LAST_ADMIN_mt5api_28337e7f9bb00307())
@@ -36733,6 +36801,32 @@ func Swig_DirectorIMTConGroupSink_callback_HookGroupDelete_mt5api_28337e7f9bb003
 	return swig_r
 }
 
+type _swig_DirectorInterfaceIMTConGroupSinkOnGroupShift interface {
+	OnGroupShift(uint, int)
+}
+
+func (swig_p *_swig_DirectorIMTConGroupSink) OnGroupShift(arg0 uint, arg1 int) {
+	if swig_g, swig_ok := swig_p.v.(_swig_DirectorInterfaceIMTConGroupSinkOnGroupShift); swig_ok {
+		swig_g.OnGroupShift(arg0, arg1)
+		return
+	}
+	_swig_i_0 := arg0
+	_swig_i_1 := arg1
+	C._wrap__swig_DirectorIMTConGroupSink_upcall_OnGroupShift_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTConGroupSink), C.swig_intgo(_swig_i_0), C.swig_intgo(_swig_i_1))
+}
+
+func DirectorIMTConGroupSinkOnGroupShift(swig_p IMTConGroupSink, arg0 uint, arg1 int) {
+	_swig_i_0 := arg0
+	_swig_i_1 := arg1
+	C._wrap__swig_DirectorIMTConGroupSink_upcall_OnGroupShift_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTConGroupSink).SwigcptrIMTConGroupSink), C.swig_intgo(_swig_i_0), C.swig_intgo(_swig_i_1))
+}
+
+//export Swig_DirectorIMTConGroupSink_callback_OnGroupShift_mt5api_28337e7f9bb00307
+func Swig_DirectorIMTConGroupSink_callback_OnGroupShift_mt5api_28337e7f9bb00307(swig_c int, arg2 uint, arg3 int) {
+	swig_p := swigDirectorLookup(swig_c).(*_swig_DirectorIMTConGroupSink)
+	swig_p.OnGroupShift(arg2, arg3)
+}
+
 type SwigcptrIMTConGroupSink uintptr
 
 func (p SwigcptrIMTConGroupSink) Swigcptr() uintptr {
@@ -36797,6 +36891,13 @@ func (arg1 SwigcptrIMTConGroupSink) HookGroupDelete(arg2 uint64, arg3 IMTConGrou
 	return swig_r
 }
 
+func (arg1 SwigcptrIMTConGroupSink) OnGroupShift(arg2 uint, arg3 int) {
+	_swig_i_0 := arg1
+	_swig_i_1 := arg2
+	_swig_i_2 := arg3
+	C._wrap_IMTConGroupSink_OnGroupShift_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.swig_intgo(_swig_i_2))
+}
+
 func NewIMTConGroupSink() (_swig_ret IMTConGroupSink) {
 	var swig_r IMTConGroupSink
 	swig_r = (IMTConGroupSink)(SwigcptrIMTConGroupSink(C._wrap_new_IMTConGroupSink_mt5api_28337e7f9bb00307()))
@@ -36819,6 +36920,7 @@ type IMTConGroupSink interface {
 	HookGroupAdd(arg2 uint64, arg3 IMTConGroup) (_swig_ret uint)
 	HookGroupUpdate(arg2 uint64, arg3 IMTConGroup, arg4 IMTConGroup) (_swig_ret uint)
 	HookGroupDelete(arg2 uint64, arg3 IMTConGroup) (_swig_ret uint)
+	OnGroupShift(arg2 uint, arg3 int)
 }
 
 type SwigcptrIMTConHoliday uintptr
@@ -37287,6 +37389,32 @@ func Swig_DirectorIMTConHolidaySink_callback_OnHolidaySync_mt5api_28337e7f9bb003
 	swig_p.OnHolidaySync()
 }
 
+type _swig_DirectorInterfaceIMTConHolidaySinkOnHolidayShift interface {
+	OnHolidayShift(uint, int)
+}
+
+func (swig_p *_swig_DirectorIMTConHolidaySink) OnHolidayShift(arg0 uint, arg1 int) {
+	if swig_g, swig_ok := swig_p.v.(_swig_DirectorInterfaceIMTConHolidaySinkOnHolidayShift); swig_ok {
+		swig_g.OnHolidayShift(arg0, arg1)
+		return
+	}
+	_swig_i_0 := arg0
+	_swig_i_1 := arg1
+	C._wrap__swig_DirectorIMTConHolidaySink_upcall_OnHolidayShift_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTConHolidaySink), C.swig_intgo(_swig_i_0), C.swig_intgo(_swig_i_1))
+}
+
+func DirectorIMTConHolidaySinkOnHolidayShift(swig_p IMTConHolidaySink, arg0 uint, arg1 int) {
+	_swig_i_0 := arg0
+	_swig_i_1 := arg1
+	C._wrap__swig_DirectorIMTConHolidaySink_upcall_OnHolidayShift_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTConHolidaySink).SwigcptrIMTConHolidaySink), C.swig_intgo(_swig_i_0), C.swig_intgo(_swig_i_1))
+}
+
+//export Swig_DirectorIMTConHolidaySink_callback_OnHolidayShift_mt5api_28337e7f9bb00307
+func Swig_DirectorIMTConHolidaySink_callback_OnHolidayShift_mt5api_28337e7f9bb00307(swig_c int, arg2 uint, arg3 int) {
+	swig_p := swigDirectorLookup(swig_c).(*_swig_DirectorIMTConHolidaySink)
+	swig_p.OnHolidayShift(arg2, arg3)
+}
+
 type SwigcptrIMTConHolidaySink uintptr
 
 func (p SwigcptrIMTConHolidaySink) Swigcptr() uintptr {
@@ -37323,6 +37451,13 @@ func (arg1 SwigcptrIMTConHolidaySink) OnHolidaySync() {
 	C._wrap_IMTConHolidaySink_OnHolidaySync_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0))
 }
 
+func (arg1 SwigcptrIMTConHolidaySink) OnHolidayShift(arg2 uint, arg3 int) {
+	_swig_i_0 := arg1
+	_swig_i_1 := arg2
+	_swig_i_2 := arg3
+	C._wrap_IMTConHolidaySink_OnHolidayShift_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.swig_intgo(_swig_i_2))
+}
+
 func NewIMTConHolidaySink() (_swig_ret IMTConHolidaySink) {
 	var swig_r IMTConHolidaySink
 	swig_r = (IMTConHolidaySink)(SwigcptrIMTConHolidaySink(C._wrap_new_IMTConHolidaySink_mt5api_28337e7f9bb00307()))
@@ -37342,6 +37477,7 @@ type IMTConHolidaySink interface {
 	OnHolidayUpdate(arg2 IMTConHoliday)
 	OnHolidayDelete(arg2 IMTConHoliday)
 	OnHolidaySync()
+	OnHolidayShift(arg2 uint, arg3 int)
 }
 
 type SwigcptrIMTConSymbolSession uintptr
@@ -43613,6 +43749,32 @@ func Swig_DirectorIMTConSymbolSink_callback_HookSymbolDelete_mt5api_28337e7f9bb0
 	return swig_r
 }
 
+type _swig_DirectorInterfaceIMTConSymbolSinkOnSymbolShift interface {
+	OnSymbolShift(uint, int)
+}
+
+func (swig_p *_swig_DirectorIMTConSymbolSink) OnSymbolShift(arg0 uint, arg1 int) {
+	if swig_g, swig_ok := swig_p.v.(_swig_DirectorInterfaceIMTConSymbolSinkOnSymbolShift); swig_ok {
+		swig_g.OnSymbolShift(arg0, arg1)
+		return
+	}
+	_swig_i_0 := arg0
+	_swig_i_1 := arg1
+	C._wrap__swig_DirectorIMTConSymbolSink_upcall_OnSymbolShift_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTConSymbolSink), C.swig_intgo(_swig_i_0), C.swig_intgo(_swig_i_1))
+}
+
+func DirectorIMTConSymbolSinkOnSymbolShift(swig_p IMTConSymbolSink, arg0 uint, arg1 int) {
+	_swig_i_0 := arg0
+	_swig_i_1 := arg1
+	C._wrap__swig_DirectorIMTConSymbolSink_upcall_OnSymbolShift_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTConSymbolSink).SwigcptrIMTConSymbolSink), C.swig_intgo(_swig_i_0), C.swig_intgo(_swig_i_1))
+}
+
+//export Swig_DirectorIMTConSymbolSink_callback_OnSymbolShift_mt5api_28337e7f9bb00307
+func Swig_DirectorIMTConSymbolSink_callback_OnSymbolShift_mt5api_28337e7f9bb00307(swig_c int, arg2 uint, arg3 int) {
+	swig_p := swigDirectorLookup(swig_c).(*_swig_DirectorIMTConSymbolSink)
+	swig_p.OnSymbolShift(arg2, arg3)
+}
+
 type SwigcptrIMTConSymbolSink uintptr
 
 func (p SwigcptrIMTConSymbolSink) Swigcptr() uintptr {
@@ -43677,6 +43839,13 @@ func (arg1 SwigcptrIMTConSymbolSink) HookSymbolDelete(arg2 uint64, arg3 IMTConSy
 	return swig_r
 }
 
+func (arg1 SwigcptrIMTConSymbolSink) OnSymbolShift(arg2 uint, arg3 int) {
+	_swig_i_0 := arg1
+	_swig_i_1 := arg2
+	_swig_i_2 := arg3
+	C._wrap_IMTConSymbolSink_OnSymbolShift_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.swig_intgo(_swig_i_2))
+}
+
 func NewIMTConSymbolSink() (_swig_ret IMTConSymbolSink) {
 	var swig_r IMTConSymbolSink
 	swig_r = (IMTConSymbolSink)(SwigcptrIMTConSymbolSink(C._wrap_new_IMTConSymbolSink_mt5api_28337e7f9bb00307()))
@@ -43699,6 +43868,124 @@ type IMTConSymbolSink interface {
 	HookSymbolAdd(arg2 uint64, arg3 IMTConSymbol) (_swig_ret uint)
 	HookSymbolUpdate(arg2 uint64, arg3 IMTConSymbol, arg4 IMTConSymbol) (_swig_ret uint)
 	HookSymbolDelete(arg2 uint64, arg3 IMTConSymbol) (_swig_ret uint)
+	OnSymbolShift(arg2 uint, arg3 int)
+}
+
+type SwigcptrIMTCountryArray uintptr
+
+func (p SwigcptrIMTCountryArray) Swigcptr() uintptr {
+	return (uintptr)(p)
+}
+
+func (p SwigcptrIMTCountryArray) SwigIsIMTCountryArray() {
+}
+
+func _swig_getIMTCountryArray_IMTCountryArray_MAX_TEXT_LENGTH_IMTCountryArray() (_swig_ret uint) {
+	var swig_r uint
+	swig_r = (uint)(C._wrap_IMTCountryArray_MAX_TEXT_LENGTH_IMTCountryArray_mt5api_28337e7f9bb00307())
+	return swig_r
+}
+
+var IMTCountryArrayMAX_TEXT_LENGTH uint = _swig_getIMTCountryArray_IMTCountryArray_MAX_TEXT_LENGTH_IMTCountryArray()
+func (arg1 SwigcptrIMTCountryArray) Release() {
+	_swig_i_0 := arg1
+	C._wrap_IMTCountryArray_Release_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0))
+}
+
+func (arg1 SwigcptrIMTCountryArray) Assign(arg2 IMTCountryArray) (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	_swig_i_1 := getSwigcptr(arg2)
+	swig_r = (uint)(C._wrap_IMTCountryArray_Assign_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTCountryArray) Clear() (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	swig_r = (uint)(C._wrap_IMTCountryArray_Clear_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTCountryArray) Add(arg2 LPCWSTR) (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	_swig_i_1 := getSwigcptr(arg2)
+	swig_r = (uint)(C._wrap_IMTCountryArray_Add_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTCountryArray) Delete(arg2 LPCWSTR) (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	_swig_i_1 := getSwigcptr(arg2)
+	swig_r = (uint)(C._wrap_IMTCountryArray_Delete_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTCountryArray) Contains(arg2 LPCWSTR) (_swig_ret bool) {
+	var swig_r bool
+	_swig_i_0 := arg1
+	_swig_i_1 := getSwigcptr(arg2)
+	swig_r = (bool)(C._wrap_IMTCountryArray_Contains_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTCountryArray) Empty() (_swig_ret bool) {
+	var swig_r bool
+	_swig_i_0 := arg1
+	swig_r = (bool)(C._wrap_IMTCountryArray_Empty_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTCountryArray) Total() (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	swig_r = (uint)(C._wrap_IMTCountryArray_Total_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTCountryArray) Next(arg2 uint, arg3 LPCWSTR, arg4 *uint64) (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	_swig_i_1 := arg2
+	_swig_i_2 := getSwigcptr(arg3)
+	_swig_i_3 := arg4
+	swig_r = (uint)(C._wrap_IMTCountryArray_Next_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.uintptr_t(_swig_i_2), C.swig_voidp(_swig_i_3)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTCountryArray) Format(arg2 LPWSTR, arg3 uint64) (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	_swig_i_1 := getSwigcptr(arg2)
+	_swig_i_2 := arg3
+	swig_r = (uint)(C._wrap_IMTCountryArray_Format_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_671(_swig_i_2)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTCountryArray) Parse(arg2 LPCWSTR) (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	_swig_i_1 := getSwigcptr(arg2)
+	swig_r = (uint)(C._wrap_IMTCountryArray_Parse_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1)))
+	return swig_r
+}
+
+type IMTCountryArray interface {
+	Swigcptr() uintptr
+	SwigIsIMTCountryArray()
+	Release()
+	Assign(arg2 IMTCountryArray) (_swig_ret uint)
+	Clear() (_swig_ret uint)
+	Add(arg2 LPCWSTR) (_swig_ret uint)
+	Delete(arg2 LPCWSTR) (_swig_ret uint)
+	Contains(arg2 LPCWSTR) (_swig_ret bool)
+	Empty() (_swig_ret bool)
+	Total() (_swig_ret uint)
+	Next(arg2 uint, arg3 LPCWSTR, arg4 *uint64) (_swig_ret uint)
+	Format(arg2 LPWSTR, arg3 uint64) (_swig_ret uint)
+	Parse(arg2 LPCWSTR) (_swig_ret uint)
 }
 
 type SwigcptrIMTConParam uintptr
@@ -43816,6 +44103,27 @@ func _swig_getIMTConParam_TYPE_PERIOD_IMTConParam() (_swig_ret IMTConParamEnPara
 }
 
 var IMTConParamTYPE_PERIOD IMTConParamEnParamType = _swig_getIMTConParam_TYPE_PERIOD_IMTConParam()
+func _swig_getIMTConParam_TYPE_ENUM_IMTConParam() (_swig_ret IMTConParamEnParamType) {
+	var swig_r IMTConParamEnParamType
+	swig_r = (IMTConParamEnParamType)(C._wrap_TYPE_ENUM_IMTConParam_mt5api_28337e7f9bb00307())
+	return swig_r
+}
+
+var IMTConParamTYPE_ENUM IMTConParamEnParamType = _swig_getIMTConParam_TYPE_ENUM_IMTConParam()
+func _swig_getIMTConParam_TYPE_ENUM_SET_IMTConParam() (_swig_ret IMTConParamEnParamType) {
+	var swig_r IMTConParamEnParamType
+	swig_r = (IMTConParamEnParamType)(C._wrap_TYPE_ENUM_SET_IMTConParam_mt5api_28337e7f9bb00307())
+	return swig_r
+}
+
+var IMTConParamTYPE_ENUM_SET IMTConParamEnParamType = _swig_getIMTConParam_TYPE_ENUM_SET_IMTConParam()
+func _swig_getIMTConParam_TYPE_COUNTRIES_IMTConParam() (_swig_ret IMTConParamEnParamType) {
+	var swig_r IMTConParamEnParamType
+	swig_r = (IMTConParamEnParamType)(C._wrap_TYPE_COUNTRIES_IMTConParam_mt5api_28337e7f9bb00307())
+	return swig_r
+}
+
+var IMTConParamTYPE_COUNTRIES IMTConParamEnParamType = _swig_getIMTConParam_TYPE_COUNTRIES_IMTConParam()
 func _swig_getIMTConParam_TYPE_FIRST_IMTConParam() (_swig_ret IMTConParamEnParamType) {
 	var swig_r IMTConParamEnParamType
 	swig_r = (IMTConParamEnParamType)(C._wrap_TYPE_FIRST_IMTConParam_mt5api_28337e7f9bb00307())
@@ -43965,7 +44273,7 @@ func (arg1 SwigcptrIMTConParam) ValueInt__SWIG_1(arg2 int64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTConParam_ValueInt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_672(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTConParam_ValueInt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_673(_swig_i_1)))
 	return swig_r
 }
 
@@ -44017,7 +44325,7 @@ func (arg1 SwigcptrIMTConParam) ValueTime__SWIG_1(arg2 int64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTConParam_ValueTime__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_674(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTConParam_ValueTime__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_675(_swig_i_1)))
 	return swig_r
 }
 
@@ -44043,7 +44351,7 @@ func (arg1 SwigcptrIMTConParam) ValueDatetime__SWIG_1(arg2 int64) (_swig_ret uin
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTConParam_ValueDatetime__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_676(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTConParam_ValueDatetime__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_677(_swig_i_1)))
 	return swig_r
 }
 
@@ -44173,7 +44481,7 @@ func (arg1 SwigcptrIMTConParam) ValueGateway__SWIG_1(arg2 uint64) (_swig_ret uin
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTConParam_ValueGateway__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_678(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTConParam_ValueGateway__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_679(_swig_i_1)))
 	return swig_r
 }
 
@@ -44199,7 +44507,7 @@ func (arg1 SwigcptrIMTConParam) ValueUltencyMatchingEngine__SWIG_1(arg2 uint64) 
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTConParam_ValueUltencyMatchingEngine__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_680(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTConParam_ValueUltencyMatchingEngine__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_681(_swig_i_1)))
 	return swig_r
 }
 
@@ -44225,7 +44533,7 @@ func (arg1 SwigcptrIMTConParam) ValueUltencyProvider__SWIG_1(arg2 uint64) (_swig
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTConParam_ValueUltencyProvider__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_682(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTConParam_ValueUltencyProvider__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_683(_swig_i_1)))
 	return swig_r
 }
 
@@ -44292,6 +44600,122 @@ func (p SwigcptrIMTConParam) ValuePeriod(a ...interface{}) interface{} {
 	panic("No match for overloaded function call")
 }
 
+func (arg1 SwigcptrIMTConParam) ValueEnum__SWIG_0(arg2 LPCWSTR, arg3 *uint64) (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	_swig_i_1 := getSwigcptr(arg2)
+	_swig_i_2 := arg3
+	swig_r = (uint)(C._wrap_IMTConParam_ValueEnum__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_voidp(_swig_i_2)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConParam) ValueEnum__SWIG_1(arg2 LPCWSTR) (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	_swig_i_1 := getSwigcptr(arg2)
+	swig_r = (uint)(C._wrap_IMTConParam_ValueEnum__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1)))
+	return swig_r
+}
+
+func (p SwigcptrIMTConParam) ValueEnum(a ...interface{}) uint {
+	argc := len(a)
+	if argc == 1 {
+		return p.ValueEnum__SWIG_1(a[0].(LPCWSTR))
+	}
+	if argc == 2 {
+		return p.ValueEnum__SWIG_0(a[0].(LPCWSTR), a[1].(*uint64))
+	}
+	panic("No match for overloaded function call")
+}
+
+func (arg1 SwigcptrIMTConParam) ValueEnumPossibleTotal() (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	swig_r = (uint)(C._wrap_IMTConParam_ValueEnumPossibleTotal_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConParam) ValueEnumPossibleNext(arg2 uint, arg3 LPCWSTR, arg4 *uint64) (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	_swig_i_1 := arg2
+	_swig_i_2 := getSwigcptr(arg3)
+	_swig_i_3 := arg4
+	swig_r = (uint)(C._wrap_IMTConParam_ValueEnumPossibleNext_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.uintptr_t(_swig_i_2), C.swig_voidp(_swig_i_3)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConParam) ValueEnumSetAdd(arg2 LPCWSTR) (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	_swig_i_1 := getSwigcptr(arg2)
+	swig_r = (uint)(C._wrap_IMTConParam_ValueEnumSetAdd_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConParam) ValueEnumSetDelete(arg2 LPCWSTR) (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	_swig_i_1 := getSwigcptr(arg2)
+	swig_r = (uint)(C._wrap_IMTConParam_ValueEnumSetDelete_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConParam) ValueEnumSetContains(arg2 LPCWSTR) (_swig_ret bool) {
+	var swig_r bool
+	_swig_i_0 := arg1
+	_swig_i_1 := getSwigcptr(arg2)
+	swig_r = (bool)(C._wrap_IMTConParam_ValueEnumSetContains_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConParam) ValueEnumSetTotal() (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	swig_r = (uint)(C._wrap_IMTConParam_ValueEnumSetTotal_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConParam) ValueEnumSetNext(arg2 uint, arg3 LPCWSTR, arg4 *uint64) (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	_swig_i_1 := arg2
+	_swig_i_2 := getSwigcptr(arg3)
+	_swig_i_3 := arg4
+	swig_r = (uint)(C._wrap_IMTConParam_ValueEnumSetNext_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.uintptr_t(_swig_i_2), C.swig_voidp(_swig_i_3)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConParam) ValueEnumSetClear() (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	swig_r = (uint)(C._wrap_IMTConParam_ValueEnumSetClear_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConParam) ValueCountriesCreate() (_swig_ret IMTCountryArray) {
+	var swig_r IMTCountryArray
+	_swig_i_0 := arg1
+	swig_r = (IMTCountryArray)(SwigcptrIMTCountryArray(C._wrap_IMTConParam_ValueCountriesCreate_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0))))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConParam) ValueCountriesGet(arg2 IMTCountryArray) (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	_swig_i_1 := getSwigcptr(arg2)
+	swig_r = (uint)(C._wrap_IMTConParam_ValueCountriesGet_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConParam) ValueCountriesSet(arg2 IMTCountryArray) (_swig_ret uint) {
+	var swig_r uint
+	_swig_i_0 := arg1
+	_swig_i_1 := getSwigcptr(arg2)
+	swig_r = (uint)(C._wrap_IMTConParam_ValueCountriesSet_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1)))
+	return swig_r
+}
+
 type IMTConParam interface {
 	Swigcptr() uintptr
 	SwigIsIMTConParam()
@@ -44315,6 +44739,18 @@ type IMTConParam interface {
 	ValueUltencyProvider(a ...interface{}) interface{}
 	ValueUltencySymbols(a ...interface{}) interface{}
 	ValuePeriod(a ...interface{}) interface{}
+	ValueEnum(a ...interface{}) uint
+	ValueEnumPossibleTotal() (_swig_ret uint)
+	ValueEnumPossibleNext(arg2 uint, arg3 LPCWSTR, arg4 *uint64) (_swig_ret uint)
+	ValueEnumSetAdd(arg2 LPCWSTR) (_swig_ret uint)
+	ValueEnumSetDelete(arg2 LPCWSTR) (_swig_ret uint)
+	ValueEnumSetContains(arg2 LPCWSTR) (_swig_ret bool)
+	ValueEnumSetTotal() (_swig_ret uint)
+	ValueEnumSetNext(arg2 uint, arg3 LPCWSTR, arg4 *uint64) (_swig_ret uint)
+	ValueEnumSetClear() (_swig_ret uint)
+	ValueCountriesCreate() (_swig_ret IMTCountryArray)
+	ValueCountriesGet(arg2 IMTCountryArray) (_swig_ret uint)
+	ValueCountriesSet(arg2 IMTCountryArray) (_swig_ret uint)
 }
 
 type SwigcptrIMTConParamArray uintptr
@@ -44470,7 +44906,7 @@ func (arg1 SwigcptrIMTConParamArray) Sort(arg2 _swig_fnptr) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTConParamArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_683(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTConParamArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_684(_swig_i_1)))
 	return swig_r
 }
 
@@ -44479,7 +44915,7 @@ func (arg1 SwigcptrIMTConParamArray) Search(arg2 uintptr, arg3 _swig_fnptr) (_sw
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTConParamArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_684(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTConParamArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_685(_swig_i_2)))
 	return swig_r
 }
 
@@ -44488,7 +44924,7 @@ func (arg1 SwigcptrIMTConParamArray) SearchGreatOrEq(arg2 uintptr, arg3 _swig_fn
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTConParamArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_685(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTConParamArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_686(_swig_i_2)))
 	return swig_r
 }
 
@@ -44497,7 +44933,7 @@ func (arg1 SwigcptrIMTConParamArray) SearchGreater(arg2 uintptr, arg3 _swig_fnpt
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTConParamArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_686(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTConParamArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_687(_swig_i_2)))
 	return swig_r
 }
 
@@ -44506,7 +44942,7 @@ func (arg1 SwigcptrIMTConParamArray) SearchLessOrEq(arg2 uintptr, arg3 _swig_fnp
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTConParamArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_687(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTConParamArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_688(_swig_i_2)))
 	return swig_r
 }
 
@@ -44515,7 +44951,7 @@ func (arg1 SwigcptrIMTConParamArray) SearchLess(arg2 uintptr, arg3 _swig_fnptr) 
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTConParamArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_688(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTConParamArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_689(_swig_i_2)))
 	return swig_r
 }
 
@@ -44524,7 +44960,7 @@ func (arg1 SwigcptrIMTConParamArray) SearchLeft(arg2 uintptr, arg3 _swig_fnptr) 
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTConParamArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_689(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTConParamArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_690(_swig_i_2)))
 	return swig_r
 }
 
@@ -44533,7 +44969,7 @@ func (arg1 SwigcptrIMTConParamArray) SearchRight(arg2 uintptr, arg3 _swig_fnptr)
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTConParamArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_690(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTConParamArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_691(_swig_i_2)))
 	return swig_r
 }
 
@@ -45581,7 +46017,7 @@ func (arg1 SwigcptrIMTConFeeder) GatewayLogin__SWIG_1(arg2 uint64) (_swig_ret ui
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTConFeeder_GatewayLogin__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_692(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTConFeeder_GatewayLogin__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_693(_swig_i_1)))
 	return swig_r
 }
 
@@ -45664,6 +46100,41 @@ func (arg1 SwigcptrIMTConFeeder) StateTrafficOut() (_swig_ret uint) {
 	return swig_r
 }
 
+func (arg1 SwigcptrIMTConFeeder) StateReceivedTicks64() (_swig_ret uint64) {
+	var swig_r uint64
+	_swig_i_0 := arg1
+	swig_r = (uint64)(C._wrap_IMTConFeeder_StateReceivedTicks64_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConFeeder) StateReceivedBooks64() (_swig_ret uint64) {
+	var swig_r uint64
+	_swig_i_0 := arg1
+	swig_r = (uint64)(C._wrap_IMTConFeeder_StateReceivedBooks64_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConFeeder) StateReceivedNews64() (_swig_ret uint64) {
+	var swig_r uint64
+	_swig_i_0 := arg1
+	swig_r = (uint64)(C._wrap_IMTConFeeder_StateReceivedNews64_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConFeeder) StateTrafficIn64() (_swig_ret uint64) {
+	var swig_r uint64
+	_swig_i_0 := arg1
+	swig_r = (uint64)(C._wrap_IMTConFeeder_StateTrafficIn64_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConFeeder) StateTrafficOut64() (_swig_ret uint64) {
+	var swig_r uint64
+	_swig_i_0 := arg1
+	swig_r = (uint64)(C._wrap_IMTConFeeder_StateTrafficOut64_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
 type IMTConFeeder interface {
 	Swigcptr() uintptr
 	SwigIsIMTConFeeder()
@@ -45715,6 +46186,11 @@ type IMTConFeeder interface {
 	StateReceivedNews() (_swig_ret uint)
 	StateTrafficIn() (_swig_ret uint)
 	StateTrafficOut() (_swig_ret uint)
+	StateReceivedTicks64() (_swig_ret uint64)
+	StateReceivedBooks64() (_swig_ret uint64)
+	StateReceivedNews64() (_swig_ret uint64)
+	StateTrafficIn64() (_swig_ret uint64)
+	StateTrafficOut64() (_swig_ret uint64)
 }
 
 type SwigcptrIMTConFeederSink uintptr
@@ -45749,6 +46225,13 @@ func (arg1 SwigcptrIMTConFeederSink) OnFeederSync() {
 	C._wrap_IMTConFeederSink_OnFeederSync_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0))
 }
 
+func (arg1 SwigcptrIMTConFeederSink) OnFeederShift(arg2 uint, arg3 int) {
+	_swig_i_0 := arg1
+	_swig_i_1 := arg2
+	_swig_i_2 := arg3
+	C._wrap_IMTConFeederSink_OnFeederShift_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.swig_intgo(_swig_i_2))
+}
+
 func NewIMTConFeederSink() (_swig_ret IMTConFeederSink) {
 	var swig_r IMTConFeederSink
 	swig_r = (IMTConFeederSink)(SwigcptrIMTConFeederSink(C._wrap_new_IMTConFeederSink_mt5api_28337e7f9bb00307()))
@@ -45767,6 +46250,7 @@ type IMTConFeederSink interface {
 	OnFeederUpdate(arg2 IMTConFeeder)
 	OnFeederDelete(arg2 IMTConFeeder)
 	OnFeederSync()
+	OnFeederShift(arg2 uint, arg3 int)
 }
 
 type SwigcptrIMTConGatewayModule uintptr
@@ -46291,7 +46775,7 @@ func (arg1 SwigcptrIMTConGateway) ID__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTConGateway_ID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_694(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTConGateway_ID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_700(_swig_i_1)))
 	return swig_r
 }
 
@@ -46847,7 +47331,7 @@ func (arg1 SwigcptrIMTConGateway) GatewayLogin__SWIG_1(arg2 uint64) (_swig_ret u
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTConGateway_GatewayLogin__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_696(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTConGateway_GatewayLogin__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_702(_swig_i_1)))
 	return swig_r
 }
 
@@ -46953,6 +47437,41 @@ func (arg1 SwigcptrIMTConGateway) StateTradesAverageTime() (_swig_ret uint) {
 	return swig_r
 }
 
+func (arg1 SwigcptrIMTConGateway) StateReceivedTicks64() (_swig_ret uint64) {
+	var swig_r uint64
+	_swig_i_0 := arg1
+	swig_r = (uint64)(C._wrap_IMTConGateway_StateReceivedTicks64_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConGateway) StateReceivedBooks64() (_swig_ret uint64) {
+	var swig_r uint64
+	_swig_i_0 := arg1
+	swig_r = (uint64)(C._wrap_IMTConGateway_StateReceivedBooks64_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConGateway) StateTrafficIn64() (_swig_ret uint64) {
+	var swig_r uint64
+	_swig_i_0 := arg1
+	swig_r = (uint64)(C._wrap_IMTConGateway_StateTrafficIn64_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConGateway) StateTrafficOut64() (_swig_ret uint64) {
+	var swig_r uint64
+	_swig_i_0 := arg1
+	swig_r = (uint64)(C._wrap_IMTConGateway_StateTrafficOut64_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
+func (arg1 SwigcptrIMTConGateway) StateTradesTotal64() (_swig_ret uint64) {
+	var swig_r uint64
+	_swig_i_0 := arg1
+	swig_r = (uint64)(C._wrap_IMTConGateway_StateTradesTotal64_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0)))
+	return swig_r
+}
+
 type IMTConGateway interface {
 	Swigcptr() uintptr
 	SwigIsIMTConGateway()
@@ -47013,6 +47532,11 @@ type IMTConGateway interface {
 	StateTrafficOut() (_swig_ret uint)
 	StateTradesTotal() (_swig_ret uint)
 	StateTradesAverageTime() (_swig_ret uint)
+	StateReceivedTicks64() (_swig_ret uint64)
+	StateReceivedBooks64() (_swig_ret uint64)
+	StateTrafficIn64() (_swig_ret uint64)
+	StateTrafficOut64() (_swig_ret uint64)
+	StateTradesTotal64() (_swig_ret uint64)
 }
 
 type SwigcptrIMTConGatewaySink uintptr
@@ -47047,6 +47571,13 @@ func (arg1 SwigcptrIMTConGatewaySink) OnGatewaySync() {
 	C._wrap_IMTConGatewaySink_OnGatewaySync_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0))
 }
 
+func (arg1 SwigcptrIMTConGatewaySink) OnGatewayShift(arg2 uint, arg3 int) {
+	_swig_i_0 := arg1
+	_swig_i_1 := arg2
+	_swig_i_2 := arg3
+	C._wrap_IMTConGatewaySink_OnGatewayShift_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.swig_intgo(_swig_i_2))
+}
+
 func NewIMTConGatewaySink() (_swig_ret IMTConGatewaySink) {
 	var swig_r IMTConGatewaySink
 	swig_r = (IMTConGatewaySink)(SwigcptrIMTConGatewaySink(C._wrap_new_IMTConGatewaySink_mt5api_28337e7f9bb00307()))
@@ -47065,6 +47596,7 @@ type IMTConGatewaySink interface {
 	OnGatewayUpdate(arg2 IMTConGateway)
 	OnGatewayDelete(arg2 IMTConGateway)
 	OnGatewaySync()
+	OnGatewayShift(arg2 uint, arg3 int)
 }
 
 type SwigcptrIMTConLeverageTier uintptr
@@ -47782,7 +48314,7 @@ func (arg1 SwigcptrIMTConLeverageArray) Sort(arg2 _swig_fnptr) (_swig_ret uint) 
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTConLeverageArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_697(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTConLeverageArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_708(_swig_i_1)))
 	return swig_r
 }
 
@@ -47791,7 +48323,7 @@ func (arg1 SwigcptrIMTConLeverageArray) Search(arg2 uintptr, arg3 _swig_fnptr) (
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTConLeverageArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_698(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTConLeverageArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_709(_swig_i_2)))
 	return swig_r
 }
 
@@ -47800,7 +48332,7 @@ func (arg1 SwigcptrIMTConLeverageArray) SearchGreatOrEq(arg2 uintptr, arg3 _swig
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTConLeverageArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_699(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTConLeverageArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_710(_swig_i_2)))
 	return swig_r
 }
 
@@ -47809,7 +48341,7 @@ func (arg1 SwigcptrIMTConLeverageArray) SearchGreater(arg2 uintptr, arg3 _swig_f
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTConLeverageArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_700(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTConLeverageArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_711(_swig_i_2)))
 	return swig_r
 }
 
@@ -47818,7 +48350,7 @@ func (arg1 SwigcptrIMTConLeverageArray) SearchLessOrEq(arg2 uintptr, arg3 _swig_
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTConLeverageArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_701(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTConLeverageArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_712(_swig_i_2)))
 	return swig_r
 }
 
@@ -47827,7 +48359,7 @@ func (arg1 SwigcptrIMTConLeverageArray) SearchLess(arg2 uintptr, arg3 _swig_fnpt
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTConLeverageArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_702(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTConLeverageArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_713(_swig_i_2)))
 	return swig_r
 }
 
@@ -47836,7 +48368,7 @@ func (arg1 SwigcptrIMTConLeverageArray) SearchLeft(arg2 uintptr, arg3 _swig_fnpt
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTConLeverageArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_703(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTConLeverageArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_714(_swig_i_2)))
 	return swig_r
 }
 
@@ -47845,7 +48377,7 @@ func (arg1 SwigcptrIMTConLeverageArray) SearchRight(arg2 uintptr, arg3 _swig_fnp
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTConLeverageArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_704(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTConLeverageArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_715(_swig_i_2)))
 	return swig_r
 }
 
@@ -48001,7 +48533,7 @@ func (swig_p *_swig_DirectorIMTConLeverageSink) HookLeverageAdd(arg0 uint64, arg
 	var swig_r uint
 	_swig_i_0 := arg0
 	_swig_i_1 := getSwigcptr(arg1)
-	swig_r = (uint)(C._wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageAdd_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTConLeverageSink), C.swig_type_705(_swig_i_0), C.uintptr_t(_swig_i_1)))
+	swig_r = (uint)(C._wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageAdd_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTConLeverageSink), C.swig_type_716(_swig_i_0), C.uintptr_t(_swig_i_1)))
 	return swig_r
 }
 
@@ -48009,7 +48541,7 @@ func DirectorIMTConLeverageSinkHookLeverageAdd(swig_p IMTConLeverageSink, arg0 u
 	var swig_r uint
 	_swig_i_0 := arg0
 	_swig_i_1 := getSwigcptr(arg1)
-	swig_r = (uint)(C._wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageAdd_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTConLeverageSink).SwigcptrIMTConLeverageSink), C.swig_type_705(_swig_i_0), C.uintptr_t(_swig_i_1)))
+	swig_r = (uint)(C._wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageAdd_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTConLeverageSink).SwigcptrIMTConLeverageSink), C.swig_type_716(_swig_i_0), C.uintptr_t(_swig_i_1)))
 	return swig_r
 }
 
@@ -48033,7 +48565,7 @@ func (swig_p *_swig_DirectorIMTConLeverageSink) HookLeverageUpdate(arg0 uint64, 
 	_swig_i_0 := arg0
 	_swig_i_1 := getSwigcptr(arg1)
 	_swig_i_2 := getSwigcptr(arg2)
-	swig_r = (uint)(C._wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageUpdate_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTConLeverageSink), C.swig_type_706(_swig_i_0), C.uintptr_t(_swig_i_1), C.uintptr_t(_swig_i_2)))
+	swig_r = (uint)(C._wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageUpdate_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTConLeverageSink), C.swig_type_717(_swig_i_0), C.uintptr_t(_swig_i_1), C.uintptr_t(_swig_i_2)))
 	return swig_r
 }
 
@@ -48042,7 +48574,7 @@ func DirectorIMTConLeverageSinkHookLeverageUpdate(swig_p IMTConLeverageSink, arg
 	_swig_i_0 := arg0
 	_swig_i_1 := getSwigcptr(arg1)
 	_swig_i_2 := getSwigcptr(arg2)
-	swig_r = (uint)(C._wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageUpdate_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTConLeverageSink).SwigcptrIMTConLeverageSink), C.swig_type_706(_swig_i_0), C.uintptr_t(_swig_i_1), C.uintptr_t(_swig_i_2)))
+	swig_r = (uint)(C._wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageUpdate_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTConLeverageSink).SwigcptrIMTConLeverageSink), C.swig_type_717(_swig_i_0), C.uintptr_t(_swig_i_1), C.uintptr_t(_swig_i_2)))
 	return swig_r
 }
 
@@ -48065,7 +48597,7 @@ func (swig_p *_swig_DirectorIMTConLeverageSink) HookLeverageDelete(arg0 uint64, 
 	var swig_r uint
 	_swig_i_0 := arg0
 	_swig_i_1 := getSwigcptr(arg1)
-	swig_r = (uint)(C._wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageDelete_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTConLeverageSink), C.swig_type_707(_swig_i_0), C.uintptr_t(_swig_i_1)))
+	swig_r = (uint)(C._wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageDelete_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTConLeverageSink), C.swig_type_718(_swig_i_0), C.uintptr_t(_swig_i_1)))
 	return swig_r
 }
 
@@ -48073,7 +48605,7 @@ func DirectorIMTConLeverageSinkHookLeverageDelete(swig_p IMTConLeverageSink, arg
 	var swig_r uint
 	_swig_i_0 := arg0
 	_swig_i_1 := getSwigcptr(arg1)
-	swig_r = (uint)(C._wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageDelete_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTConLeverageSink).SwigcptrIMTConLeverageSink), C.swig_type_707(_swig_i_0), C.uintptr_t(_swig_i_1)))
+	swig_r = (uint)(C._wrap__swig_DirectorIMTConLeverageSink_upcall_HookLeverageDelete_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTConLeverageSink).SwigcptrIMTConLeverageSink), C.swig_type_718(_swig_i_0), C.uintptr_t(_swig_i_1)))
 	return swig_r
 }
 
@@ -48083,6 +48615,32 @@ func Swig_DirectorIMTConLeverageSink_callback_HookLeverageDelete_mt5api_28337e7f
 	swig_p := swigDirectorLookup(swig_c).(*_swig_DirectorIMTConLeverageSink)
 	swig_r = swig_p.HookLeverageDelete(arg2, SwigcptrIMTConLeverage(arg3))
 	return swig_r
+}
+
+type _swig_DirectorInterfaceIMTConLeverageSinkOnLeverageShift interface {
+	OnLeverageShift(uint, int)
+}
+
+func (swig_p *_swig_DirectorIMTConLeverageSink) OnLeverageShift(arg0 uint, arg1 int) {
+	if swig_g, swig_ok := swig_p.v.(_swig_DirectorInterfaceIMTConLeverageSinkOnLeverageShift); swig_ok {
+		swig_g.OnLeverageShift(arg0, arg1)
+		return
+	}
+	_swig_i_0 := arg0
+	_swig_i_1 := arg1
+	C._wrap__swig_DirectorIMTConLeverageSink_upcall_OnLeverageShift_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTConLeverageSink), C.swig_intgo(_swig_i_0), C.swig_intgo(_swig_i_1))
+}
+
+func DirectorIMTConLeverageSinkOnLeverageShift(swig_p IMTConLeverageSink, arg0 uint, arg1 int) {
+	_swig_i_0 := arg0
+	_swig_i_1 := arg1
+	C._wrap__swig_DirectorIMTConLeverageSink_upcall_OnLeverageShift_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTConLeverageSink).SwigcptrIMTConLeverageSink), C.swig_intgo(_swig_i_0), C.swig_intgo(_swig_i_1))
+}
+
+//export Swig_DirectorIMTConLeverageSink_callback_OnLeverageShift_mt5api_28337e7f9bb00307
+func Swig_DirectorIMTConLeverageSink_callback_OnLeverageShift_mt5api_28337e7f9bb00307(swig_c int, arg2 uint, arg3 int) {
+	swig_p := swigDirectorLookup(swig_c).(*_swig_DirectorIMTConLeverageSink)
+	swig_p.OnLeverageShift(arg2, arg3)
 }
 
 type SwigcptrIMTConLeverageSink uintptr
@@ -48126,7 +48684,7 @@ func (arg1 SwigcptrIMTConLeverageSink) HookLeverageAdd(arg2 uint64, arg3 IMTConL
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := getSwigcptr(arg3)
-	swig_r = (uint)(C._wrap_IMTConLeverageSink_HookLeverageAdd_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_705(_swig_i_1), C.uintptr_t(_swig_i_2)))
+	swig_r = (uint)(C._wrap_IMTConLeverageSink_HookLeverageAdd_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_716(_swig_i_1), C.uintptr_t(_swig_i_2)))
 	return swig_r
 }
 
@@ -48136,7 +48694,7 @@ func (arg1 SwigcptrIMTConLeverageSink) HookLeverageUpdate(arg2 uint64, arg3 IMTC
 	_swig_i_1 := arg2
 	_swig_i_2 := getSwigcptr(arg3)
 	_swig_i_3 := getSwigcptr(arg4)
-	swig_r = (uint)(C._wrap_IMTConLeverageSink_HookLeverageUpdate_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_706(_swig_i_1), C.uintptr_t(_swig_i_2), C.uintptr_t(_swig_i_3)))
+	swig_r = (uint)(C._wrap_IMTConLeverageSink_HookLeverageUpdate_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_717(_swig_i_1), C.uintptr_t(_swig_i_2), C.uintptr_t(_swig_i_3)))
 	return swig_r
 }
 
@@ -48145,8 +48703,15 @@ func (arg1 SwigcptrIMTConLeverageSink) HookLeverageDelete(arg2 uint64, arg3 IMTC
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := getSwigcptr(arg3)
-	swig_r = (uint)(C._wrap_IMTConLeverageSink_HookLeverageDelete_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_707(_swig_i_1), C.uintptr_t(_swig_i_2)))
+	swig_r = (uint)(C._wrap_IMTConLeverageSink_HookLeverageDelete_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_718(_swig_i_1), C.uintptr_t(_swig_i_2)))
 	return swig_r
+}
+
+func (arg1 SwigcptrIMTConLeverageSink) OnLeverageShift(arg2 uint, arg3 int) {
+	_swig_i_0 := arg1
+	_swig_i_1 := arg2
+	_swig_i_2 := arg3
+	C._wrap_IMTConLeverageSink_OnLeverageShift_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.swig_intgo(_swig_i_2))
 }
 
 func NewIMTConLeverageSink() (_swig_ret IMTConLeverageSink) {
@@ -48171,6 +48736,7 @@ type IMTConLeverageSink interface {
 	HookLeverageAdd(arg2 uint64, arg3 IMTConLeverage) (_swig_ret uint)
 	HookLeverageUpdate(arg2 uint64, arg3 IMTConLeverage, arg4 IMTConLeverage) (_swig_ret uint)
 	HookLeverageDelete(arg2 uint64, arg3 IMTConLeverage) (_swig_ret uint)
+	OnLeverageShift(arg2 uint, arg3 int)
 }
 
 type EnMTFeederConstants int
@@ -48255,7 +48821,7 @@ func (arg1 SwigcptrMTTick) GetBank() (_swig_ret Wchar_t) {
 func (arg1 SwigcptrMTTick) SetDatetime(arg2 int64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTick_datetime_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_708(_swig_i_1))
+	C._wrap_MTTick_datetime_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_719(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTick) GetDatetime() (_swig_ret int64) {
@@ -48307,7 +48873,7 @@ func (arg1 SwigcptrMTTick) GetLast() (_swig_ret float64) {
 func (arg1 SwigcptrMTTick) SetVolume(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTick_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_710(_swig_i_1))
+	C._wrap_MTTick_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_721(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTick) GetVolume() (_swig_ret uint64) {
@@ -48320,7 +48886,7 @@ func (arg1 SwigcptrMTTick) GetVolume() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTick) SetDatetime_msc(arg2 int64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTick_datetime_msc_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_712(_swig_i_1))
+	C._wrap_MTTick_datetime_msc_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_723(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTick) GetDatetime_msc() (_swig_ret int64) {
@@ -48333,7 +48899,7 @@ func (arg1 SwigcptrMTTick) GetDatetime_msc() (_swig_ret int64) {
 func (arg1 SwigcptrMTTick) SetFlags(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTick_flags_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_714(_swig_i_1))
+	C._wrap_MTTick_flags_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_725(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTick) GetFlags() (_swig_ret uint64) {
@@ -48346,7 +48912,7 @@ func (arg1 SwigcptrMTTick) GetFlags() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTick) SetVolume_ext(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTick_volume_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_716(_swig_i_1))
+	C._wrap_MTTick_volume_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_727(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTick) GetVolume_ext() (_swig_ret uint64) {
@@ -48476,7 +49042,7 @@ var MTTickShortTICK_SHORT_FLAG_NONE MTTickShortEnTickShortFlags = _swig_getMTTic
 func (arg1 SwigcptrMTTickShort) SetDatetime(arg2 int64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickShort_datetime_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_718(_swig_i_1))
+	C._wrap_MTTickShort_datetime_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_729(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickShort) GetDatetime() (_swig_ret int64) {
@@ -48528,7 +49094,7 @@ func (arg1 SwigcptrMTTickShort) GetLast() (_swig_ret float64) {
 func (arg1 SwigcptrMTTickShort) SetVolume(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickShort_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_720(_swig_i_1))
+	C._wrap_MTTickShort_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_731(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickShort) GetVolume() (_swig_ret uint64) {
@@ -48541,7 +49107,7 @@ func (arg1 SwigcptrMTTickShort) GetVolume() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickShort) SetDatetime_msc(arg2 int64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickShort_datetime_msc_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_722(_swig_i_1))
+	C._wrap_MTTickShort_datetime_msc_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_733(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickShort) GetDatetime_msc() (_swig_ret int64) {
@@ -48554,7 +49120,7 @@ func (arg1 SwigcptrMTTickShort) GetDatetime_msc() (_swig_ret int64) {
 func (arg1 SwigcptrMTTickShort) SetFlags(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickShort_flags_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_724(_swig_i_1))
+	C._wrap_MTTickShort_flags_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_735(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickShort) GetFlags() (_swig_ret uint64) {
@@ -48567,7 +49133,7 @@ func (arg1 SwigcptrMTTickShort) GetFlags() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickShort) SetVolume_ext(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickShort_volume_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_726(_swig_i_1))
+	C._wrap_MTTickShort_volume_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_737(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickShort) GetVolume_ext() (_swig_ret uint64) {
@@ -48693,7 +49259,7 @@ var MTTickRateTICK_SHORT_FLAG_NONE MTTickRateEnTickShortFlags = _swig_getMTTickR
 func (arg1 SwigcptrMTTickRate) SetDatetime_msc(arg2 int64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickRate_datetime_msc_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_728(_swig_i_1))
+	C._wrap_MTTickRate_datetime_msc_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_739(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickRate) GetDatetime_msc() (_swig_ret int64) {
@@ -48745,7 +49311,7 @@ func (arg1 SwigcptrMTTickRate) GetLast() (_swig_ret float64) {
 func (arg1 SwigcptrMTTickRate) SetFlags(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickRate_flags_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_730(_swig_i_1))
+	C._wrap_MTTickRate_flags_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_741(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickRate) GetFlags() (_swig_ret uint64) {
@@ -48758,7 +49324,7 @@ func (arg1 SwigcptrMTTickRate) GetFlags() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickRate) SetVolume_ext(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickRate_volume_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_732(_swig_i_1))
+	C._wrap_MTTickRate_volume_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_743(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickRate) GetVolume_ext() (_swig_ret uint64) {
@@ -48836,7 +49402,7 @@ func (arg1 SwigcptrMTTickStat) GetSymbol() (_swig_ret Wchar_t) {
 func (arg1 SwigcptrMTTickStat) SetDatetime(arg2 int64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_datetime_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_734(_swig_i_1))
+	C._wrap_MTTickStat_datetime_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_745(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetDatetime() (_swig_ret int64) {
@@ -48927,7 +49493,7 @@ func (arg1 SwigcptrMTTickStat) GetLast_low() (_swig_ret float64) {
 func (arg1 SwigcptrMTTickStat) SetVol_high(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_vol_high_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_736(_swig_i_1))
+	C._wrap_MTTickStat_vol_high_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_747(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetVol_high() (_swig_ret uint64) {
@@ -48940,7 +49506,7 @@ func (arg1 SwigcptrMTTickStat) GetVol_high() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickStat) SetVol_low(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_vol_low_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_738(_swig_i_1))
+	C._wrap_MTTickStat_vol_low_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_749(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetVol_low() (_swig_ret uint64) {
@@ -48953,7 +49519,7 @@ func (arg1 SwigcptrMTTickStat) GetVol_low() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickStat) SetTrade_deals(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_trade_deals_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_740(_swig_i_1))
+	C._wrap_MTTickStat_trade_deals_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_751(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetTrade_deals() (_swig_ret uint64) {
@@ -48966,7 +49532,7 @@ func (arg1 SwigcptrMTTickStat) GetTrade_deals() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickStat) SetTrade_volume(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_trade_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_742(_swig_i_1))
+	C._wrap_MTTickStat_trade_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_753(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetTrade_volume() (_swig_ret uint64) {
@@ -48979,7 +49545,7 @@ func (arg1 SwigcptrMTTickStat) GetTrade_volume() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickStat) SetTrade_turnover(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_trade_turnover_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_744(_swig_i_1))
+	C._wrap_MTTickStat_trade_turnover_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_755(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetTrade_turnover() (_swig_ret uint64) {
@@ -48992,7 +49558,7 @@ func (arg1 SwigcptrMTTickStat) GetTrade_turnover() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickStat) SetTrade_interest(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_trade_interest_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_746(_swig_i_1))
+	C._wrap_MTTickStat_trade_interest_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_757(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetTrade_interest() (_swig_ret uint64) {
@@ -49005,7 +49571,7 @@ func (arg1 SwigcptrMTTickStat) GetTrade_interest() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickStat) SetTrade_buy_orders(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_trade_buy_orders_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_748(_swig_i_1))
+	C._wrap_MTTickStat_trade_buy_orders_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_759(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetTrade_buy_orders() (_swig_ret uint64) {
@@ -49018,7 +49584,7 @@ func (arg1 SwigcptrMTTickStat) GetTrade_buy_orders() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickStat) SetTrade_buy_volume(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_trade_buy_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_750(_swig_i_1))
+	C._wrap_MTTickStat_trade_buy_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_761(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetTrade_buy_volume() (_swig_ret uint64) {
@@ -49031,7 +49597,7 @@ func (arg1 SwigcptrMTTickStat) GetTrade_buy_volume() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickStat) SetTrade_sell_orders(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_trade_sell_orders_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_752(_swig_i_1))
+	C._wrap_MTTickStat_trade_sell_orders_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_763(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetTrade_sell_orders() (_swig_ret uint64) {
@@ -49044,7 +49610,7 @@ func (arg1 SwigcptrMTTickStat) GetTrade_sell_orders() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickStat) SetTrade_sell_volume(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_trade_sell_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_754(_swig_i_1))
+	C._wrap_MTTickStat_trade_sell_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_765(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetTrade_sell_volume() (_swig_ret uint64) {
@@ -49057,7 +49623,7 @@ func (arg1 SwigcptrMTTickStat) GetTrade_sell_volume() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickStat) SetTrade_volume_ext(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_trade_volume_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_756(_swig_i_1))
+	C._wrap_MTTickStat_trade_volume_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_767(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetTrade_volume_ext() (_swig_ret uint64) {
@@ -49070,7 +49636,7 @@ func (arg1 SwigcptrMTTickStat) GetTrade_volume_ext() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickStat) SetTrade_buy_volume_ext(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_trade_buy_volume_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_758(_swig_i_1))
+	C._wrap_MTTickStat_trade_buy_volume_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_769(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetTrade_buy_volume_ext() (_swig_ret uint64) {
@@ -49083,7 +49649,7 @@ func (arg1 SwigcptrMTTickStat) GetTrade_buy_volume_ext() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickStat) SetTrade_sell_volume_ext(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_trade_sell_volume_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_760(_swig_i_1))
+	C._wrap_MTTickStat_trade_sell_volume_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_771(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetTrade_sell_volume_ext() (_swig_ret uint64) {
@@ -49096,7 +49662,7 @@ func (arg1 SwigcptrMTTickStat) GetTrade_sell_volume_ext() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickStat) SetVol_high_ext(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_vol_high_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_762(_swig_i_1))
+	C._wrap_MTTickStat_vol_high_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_773(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetVol_high_ext() (_swig_ret uint64) {
@@ -49109,7 +49675,7 @@ func (arg1 SwigcptrMTTickStat) GetVol_high_ext() (_swig_ret uint64) {
 func (arg1 SwigcptrMTTickStat) SetVol_low_ext(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_vol_low_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_764(_swig_i_1))
+	C._wrap_MTTickStat_vol_low_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_775(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetVol_low_ext() (_swig_ret uint64) {
@@ -49135,7 +49701,7 @@ func (arg1 SwigcptrMTTickStat) GetTrade_reserved() (_swig_ret *int) {
 func (arg1 SwigcptrMTTickStat) SetDatetime_msc(arg2 int64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTTickStat_datetime_msc_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_766(_swig_i_1))
+	C._wrap_MTTickStat_datetime_msc_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_777(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTTickStat) GetDatetime_msc() (_swig_ret int64) {
@@ -50249,7 +50815,7 @@ func (arg1 SwigcptrIMTPosition) TimeCreate__SWIG_1(arg2 int64) (_swig_ret uint) 
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTPosition_TimeCreate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_770(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTPosition_TimeCreate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_781(_swig_i_1)))
 	return swig_r
 }
 
@@ -50275,7 +50841,7 @@ func (arg1 SwigcptrIMTPosition) TimeUpdate__SWIG_1(arg2 int64) (_swig_ret uint) 
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTPosition_TimeUpdate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_772(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTPosition_TimeUpdate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_783(_swig_i_1)))
 	return swig_r
 }
 
@@ -50405,7 +50971,7 @@ func (arg1 SwigcptrIMTPosition) Volume__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTPosition_Volume__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_774(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTPosition_Volume__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_785(_swig_i_1)))
 	return swig_r
 }
 
@@ -50561,7 +51127,7 @@ func (arg1 SwigcptrIMTPosition) ExpertID__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTPosition_ExpertID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_776(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTPosition_ExpertID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_787(_swig_i_1)))
 	return swig_r
 }
 
@@ -50587,7 +51153,7 @@ func (arg1 SwigcptrIMTPosition) ExpertPositionID__SWIG_1(arg2 uint64) (_swig_ret
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTPosition_ExpertPositionID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_778(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTPosition_ExpertPositionID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_789(_swig_i_1)))
 	return swig_r
 }
 
@@ -50662,7 +51228,7 @@ func (arg1 SwigcptrIMTPosition) ApiDataSet__SWIG_0(arg2 uint16, arg3 byte, arg4 
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
-	swig_r = (uint)(C._wrap_IMTPosition_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_780(_swig_i_3)))
+	swig_r = (uint)(C._wrap_IMTPosition_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_791(_swig_i_3)))
 	return swig_r
 }
 
@@ -50672,7 +51238,7 @@ func (arg1 SwigcptrIMTPosition) ApiDataSet__SWIG_1(arg2 uint16, arg3 byte, arg4 
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
-	swig_r = (uint)(C._wrap_IMTPosition_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_781(_swig_i_3)))
+	swig_r = (uint)(C._wrap_IMTPosition_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_792(_swig_i_3)))
 	return swig_r
 }
 
@@ -50786,7 +51352,7 @@ func (arg1 SwigcptrIMTPosition) TimeCreateMsc__SWIG_1(arg2 int64) (_swig_ret uin
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTPosition_TimeCreateMsc__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_783(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTPosition_TimeCreateMsc__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_794(_swig_i_1)))
 	return swig_r
 }
 
@@ -50812,7 +51378,7 @@ func (arg1 SwigcptrIMTPosition) TimeUpdateMsc__SWIG_1(arg2 int64) (_swig_ret uin
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTPosition_TimeUpdateMsc__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_785(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTPosition_TimeUpdateMsc__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_796(_swig_i_1)))
 	return swig_r
 }
 
@@ -50850,7 +51416,7 @@ func (arg1 SwigcptrIMTPosition) ActivationTime__SWIG_1(arg2 int64) (_swig_ret ui
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTPosition_ActivationTime__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_786(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTPosition_ActivationTime__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_797(_swig_i_1)))
 	return swig_r
 }
 
@@ -50914,7 +51480,7 @@ func (arg1 SwigcptrIMTPosition) Dealer__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTPosition_Dealer__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_788(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTPosition_Dealer__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_799(_swig_i_1)))
 	return swig_r
 }
 
@@ -50936,7 +51502,7 @@ func (arg1 SwigcptrIMTPosition) ApiDataUpdate__SWIG_0(arg2 uint, arg3 uint16, ar
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
 	_swig_i_4 := arg5
-	swig_r = (uint)(C._wrap_IMTPosition_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_789(_swig_i_4)))
+	swig_r = (uint)(C._wrap_IMTPosition_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_800(_swig_i_4)))
 	return swig_r
 }
 
@@ -50947,7 +51513,7 @@ func (arg1 SwigcptrIMTPosition) ApiDataUpdate__SWIG_1(arg2 uint, arg3 uint16, ar
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
 	_swig_i_4 := arg5
-	swig_r = (uint)(C._wrap_IMTPosition_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_790(_swig_i_4)))
+	swig_r = (uint)(C._wrap_IMTPosition_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_801(_swig_i_4)))
 	return swig_r
 }
 
@@ -51043,7 +51609,7 @@ func (arg1 SwigcptrIMTPosition) LoginSet(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTPosition_LoginSet_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_791(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTPosition_LoginSet_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_802(_swig_i_1)))
 	return swig_r
 }
 
@@ -51105,7 +51671,7 @@ func (arg1 SwigcptrIMTPosition) VolumeExt__SWIG_1(arg2 uint64) (_swig_ret uint) 
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTPosition_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_794(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTPosition_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_805(_swig_i_1)))
 	return swig_r
 }
 
@@ -51165,7 +51731,7 @@ func (arg1 SwigcptrIMTPosition) VolumeGatewayExt__SWIG_1(arg2 uint64) (_swig_ret
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTPosition_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_796(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTPosition_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_807(_swig_i_1)))
 	return swig_r
 }
 
@@ -51412,7 +51978,7 @@ func (arg1 SwigcptrIMTPositionArray) Sort(arg2 _swig_fnptr) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTPositionArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_797(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTPositionArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_808(_swig_i_1)))
 	return swig_r
 }
 
@@ -51421,7 +51987,7 @@ func (arg1 SwigcptrIMTPositionArray) Search(arg2 uintptr, arg3 _swig_fnptr) (_sw
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTPositionArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_798(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTPositionArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_809(_swig_i_2)))
 	return swig_r
 }
 
@@ -51430,7 +51996,7 @@ func (arg1 SwigcptrIMTPositionArray) SearchGreatOrEq(arg2 uintptr, arg3 _swig_fn
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTPositionArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_799(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTPositionArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_810(_swig_i_2)))
 	return swig_r
 }
 
@@ -51439,7 +52005,7 @@ func (arg1 SwigcptrIMTPositionArray) SearchGreater(arg2 uintptr, arg3 _swig_fnpt
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTPositionArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_800(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTPositionArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_811(_swig_i_2)))
 	return swig_r
 }
 
@@ -51448,7 +52014,7 @@ func (arg1 SwigcptrIMTPositionArray) SearchLessOrEq(arg2 uintptr, arg3 _swig_fnp
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTPositionArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_801(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTPositionArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_812(_swig_i_2)))
 	return swig_r
 }
 
@@ -51457,7 +52023,7 @@ func (arg1 SwigcptrIMTPositionArray) SearchLess(arg2 uintptr, arg3 _swig_fnptr) 
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTPositionArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_802(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTPositionArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_813(_swig_i_2)))
 	return swig_r
 }
 
@@ -51466,7 +52032,7 @@ func (arg1 SwigcptrIMTPositionArray) SearchLeft(arg2 uintptr, arg3 _swig_fnptr) 
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTPositionArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_803(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTPositionArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_814(_swig_i_2)))
 	return swig_r
 }
 
@@ -51475,7 +52041,7 @@ func (arg1 SwigcptrIMTPositionArray) SearchRight(arg2 uintptr, arg3 _swig_fnptr)
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTPositionArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_804(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTPositionArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_815(_swig_i_2)))
 	return swig_r
 }
 
@@ -51608,12 +52174,12 @@ func (swig_p *_swig_DirectorIMTPositionSink) OnPositionClean(arg0 uint64) {
 		return
 	}
 	_swig_i_0 := arg0
-	C._wrap__swig_DirectorIMTPositionSink_upcall_OnPositionClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTPositionSink), C.swig_type_805(_swig_i_0))
+	C._wrap__swig_DirectorIMTPositionSink_upcall_OnPositionClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTPositionSink), C.swig_type_816(_swig_i_0))
 }
 
 func DirectorIMTPositionSinkOnPositionClean(swig_p IMTPositionSink, arg0 uint64) {
 	_swig_i_0 := arg0
-	C._wrap__swig_DirectorIMTPositionSink_upcall_OnPositionClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTPositionSink).SwigcptrIMTPositionSink), C.swig_type_805(_swig_i_0))
+	C._wrap__swig_DirectorIMTPositionSink_upcall_OnPositionClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTPositionSink).SwigcptrIMTPositionSink), C.swig_type_816(_swig_i_0))
 }
 
 //export Swig_DirectorIMTPositionSink_callback_OnPositionClean_mt5api_28337e7f9bb00307
@@ -51678,7 +52244,7 @@ func (arg1 SwigcptrIMTPositionSink) OnPositionDelete(arg2 IMTPosition) {
 func (arg1 SwigcptrIMTPositionSink) OnPositionClean(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_IMTPositionSink_OnPositionClean_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_805(_swig_i_1))
+	C._wrap_IMTPositionSink_OnPositionClean_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_816(_swig_i_1))
 }
 
 func (arg1 SwigcptrIMTPositionSink) OnPositionSync() {
@@ -52522,7 +53088,7 @@ func (arg1 SwigcptrIMTDeal) Login__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDeal_Login__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_808(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDeal_Login__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_819(_swig_i_1)))
 	return swig_r
 }
 
@@ -52548,7 +53114,7 @@ func (arg1 SwigcptrIMTDeal) Dealer__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDeal_Dealer__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_810(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDeal_Dealer__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_821(_swig_i_1)))
 	return swig_r
 }
 
@@ -52574,7 +53140,7 @@ func (arg1 SwigcptrIMTDeal) Order__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDeal_Order__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_812(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDeal_Order__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_823(_swig_i_1)))
 	return swig_r
 }
 
@@ -52730,7 +53296,7 @@ func (arg1 SwigcptrIMTDeal) Time__SWIG_1(arg2 int64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDeal_Time__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_814(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDeal_Time__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_825(_swig_i_1)))
 	return swig_r
 }
 
@@ -52808,7 +53374,7 @@ func (arg1 SwigcptrIMTDeal) Volume__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDeal_Volume__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_816(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDeal_Volume__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_827(_swig_i_1)))
 	return swig_r
 }
 
@@ -52990,7 +53556,7 @@ func (arg1 SwigcptrIMTDeal) ExpertID__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDeal_ExpertID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_818(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDeal_ExpertID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_829(_swig_i_1)))
 	return swig_r
 }
 
@@ -53016,7 +53582,7 @@ func (arg1 SwigcptrIMTDeal) PositionID__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDeal_PositionID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_820(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDeal_PositionID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_831(_swig_i_1)))
 	return swig_r
 }
 
@@ -53063,7 +53629,7 @@ func (arg1 SwigcptrIMTDeal) ApiDataSet__SWIG_0(arg2 uint16, arg3 byte, arg4 int6
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
-	swig_r = (uint)(C._wrap_IMTDeal_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_821(_swig_i_3)))
+	swig_r = (uint)(C._wrap_IMTDeal_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_832(_swig_i_3)))
 	return swig_r
 }
 
@@ -53073,7 +53639,7 @@ func (arg1 SwigcptrIMTDeal) ApiDataSet__SWIG_1(arg2 uint16, arg3 byte, arg4 uint
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
-	swig_r = (uint)(C._wrap_IMTDeal_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_822(_swig_i_3)))
+	swig_r = (uint)(C._wrap_IMTDeal_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_833(_swig_i_3)))
 	return swig_r
 }
 
@@ -53239,7 +53805,7 @@ func (arg1 SwigcptrIMTDeal) VolumeClosed__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDeal_VolumeClosed__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_824(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDeal_VolumeClosed__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_835(_swig_i_1)))
 	return swig_r
 }
 
@@ -53317,7 +53883,7 @@ func (arg1 SwigcptrIMTDeal) Flags__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDeal_Flags__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_826(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDeal_Flags__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_837(_swig_i_1)))
 	return swig_r
 }
 
@@ -53343,7 +53909,7 @@ func (arg1 SwigcptrIMTDeal) TimeMsc__SWIG_1(arg2 int64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDeal_TimeMsc__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_828(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDeal_TimeMsc__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_839(_swig_i_1)))
 	return swig_r
 }
 
@@ -53386,7 +53952,7 @@ func (arg1 SwigcptrIMTDeal) ApiDataUpdate__SWIG_0(arg2 uint, arg3 uint16, arg4 b
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
 	_swig_i_4 := arg5
-	swig_r = (uint)(C._wrap_IMTDeal_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_829(_swig_i_4)))
+	swig_r = (uint)(C._wrap_IMTDeal_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_840(_swig_i_4)))
 	return swig_r
 }
 
@@ -53397,7 +53963,7 @@ func (arg1 SwigcptrIMTDeal) ApiDataUpdate__SWIG_1(arg2 uint, arg3 uint16, arg4 b
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
 	_swig_i_4 := arg5
-	swig_r = (uint)(C._wrap_IMTDeal_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_830(_swig_i_4)))
+	swig_r = (uint)(C._wrap_IMTDeal_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_841(_swig_i_4)))
 	return swig_r
 }
 
@@ -53493,7 +54059,7 @@ func (arg1 SwigcptrIMTDeal) DealSet(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDeal_DealSet_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_831(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDeal_DealSet_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_842(_swig_i_1)))
 	return swig_r
 }
 
@@ -53591,7 +54157,7 @@ func (arg1 SwigcptrIMTDeal) VolumeExt__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDeal_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_833(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDeal_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_844(_swig_i_1)))
 	return swig_r
 }
 
@@ -53617,7 +54183,7 @@ func (arg1 SwigcptrIMTDeal) VolumeClosedExt__SWIG_1(arg2 uint64) (_swig_ret uint
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDeal_VolumeClosedExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_835(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDeal_VolumeClosedExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_846(_swig_i_1)))
 	return swig_r
 }
 
@@ -53740,7 +54306,7 @@ func (arg1 SwigcptrIMTDeal) VolumeGatewayExt__SWIG_1(arg2 uint64) (_swig_ret uin
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDeal_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_837(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDeal_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_848(_swig_i_1)))
 	return swig_r
 }
 
@@ -53792,7 +54358,7 @@ func (arg1 SwigcptrIMTDeal) PartyID__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDeal_PartyID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_839(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDeal_PartyID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_850(_swig_i_1)))
 	return swig_r
 }
 
@@ -54028,7 +54594,7 @@ func (arg1 SwigcptrIMTDealArray) Sort(arg2 _swig_fnptr) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTDealArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_840(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTDealArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_851(_swig_i_1)))
 	return swig_r
 }
 
@@ -54037,7 +54603,7 @@ func (arg1 SwigcptrIMTDealArray) Search(arg2 uintptr, arg3 _swig_fnptr) (_swig_r
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTDealArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_841(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTDealArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_852(_swig_i_2)))
 	return swig_r
 }
 
@@ -54046,7 +54612,7 @@ func (arg1 SwigcptrIMTDealArray) SearchGreatOrEq(arg2 uintptr, arg3 _swig_fnptr)
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTDealArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_842(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTDealArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_853(_swig_i_2)))
 	return swig_r
 }
 
@@ -54055,7 +54621,7 @@ func (arg1 SwigcptrIMTDealArray) SearchGreater(arg2 uintptr, arg3 _swig_fnptr) (
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTDealArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_843(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTDealArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_854(_swig_i_2)))
 	return swig_r
 }
 
@@ -54064,7 +54630,7 @@ func (arg1 SwigcptrIMTDealArray) SearchLessOrEq(arg2 uintptr, arg3 _swig_fnptr) 
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTDealArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_844(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTDealArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_855(_swig_i_2)))
 	return swig_r
 }
 
@@ -54073,7 +54639,7 @@ func (arg1 SwigcptrIMTDealArray) SearchLess(arg2 uintptr, arg3 _swig_fnptr) (_sw
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTDealArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_845(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTDealArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_856(_swig_i_2)))
 	return swig_r
 }
 
@@ -54082,7 +54648,7 @@ func (arg1 SwigcptrIMTDealArray) SearchLeft(arg2 uintptr, arg3 _swig_fnptr) (_sw
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTDealArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_846(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTDealArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_857(_swig_i_2)))
 	return swig_r
 }
 
@@ -54091,7 +54657,7 @@ func (arg1 SwigcptrIMTDealArray) SearchRight(arg2 uintptr, arg3 _swig_fnptr) (_s
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTDealArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_847(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTDealArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_858(_swig_i_2)))
 	return swig_r
 }
 
@@ -54224,12 +54790,12 @@ func (swig_p *_swig_DirectorIMTDealSink) OnDealClean(arg0 uint64) {
 		return
 	}
 	_swig_i_0 := arg0
-	C._wrap__swig_DirectorIMTDealSink_upcall_OnDealClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTDealSink), C.swig_type_848(_swig_i_0))
+	C._wrap__swig_DirectorIMTDealSink_upcall_OnDealClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTDealSink), C.swig_type_859(_swig_i_0))
 }
 
 func DirectorIMTDealSinkOnDealClean(swig_p IMTDealSink, arg0 uint64) {
 	_swig_i_0 := arg0
-	C._wrap__swig_DirectorIMTDealSink_upcall_OnDealClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTDealSink).SwigcptrIMTDealSink), C.swig_type_848(_swig_i_0))
+	C._wrap__swig_DirectorIMTDealSink_upcall_OnDealClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTDealSink).SwigcptrIMTDealSink), C.swig_type_859(_swig_i_0))
 }
 
 //export Swig_DirectorIMTDealSink_callback_OnDealClean_mt5api_28337e7f9bb00307
@@ -54352,7 +54918,7 @@ func (arg1 SwigcptrIMTDealSink) OnDealDelete(arg2 IMTDeal) {
 func (arg1 SwigcptrIMTDealSink) OnDealClean(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_IMTDealSink_OnDealClean_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_848(_swig_i_1))
+	C._wrap_IMTDealSink_OnDealClean_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_859(_swig_i_1))
 }
 
 func (arg1 SwigcptrIMTDealSink) OnDealSync() {
@@ -54766,7 +55332,7 @@ func (arg1 SwigcptrIMTUser) Login__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTUser_Login__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_850(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTUser_Login__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_861(_swig_i_1)))
 	return swig_r
 }
 
@@ -54825,7 +55391,7 @@ func (arg1 SwigcptrIMTUser) Rights__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTUser_Rights__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_853(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTUser_Rights__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_864(_swig_i_1)))
 	return swig_r
 }
 
@@ -55315,7 +55881,7 @@ func (arg1 SwigcptrIMTUser) Agent__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTUser_Agent__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_857(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTUser_Agent__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_868(_swig_i_1)))
 	return swig_r
 }
 
@@ -55413,7 +55979,7 @@ func (arg1 SwigcptrIMTUser) ApiDataSet__SWIG_0(arg2 uint16, arg3 byte, arg4 int6
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
-	swig_r = (uint)(C._wrap_IMTUser_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_858(_swig_i_3)))
+	swig_r = (uint)(C._wrap_IMTUser_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_869(_swig_i_3)))
 	return swig_r
 }
 
@@ -55423,7 +55989,7 @@ func (arg1 SwigcptrIMTUser) ApiDataSet__SWIG_1(arg2 uint16, arg3 byte, arg4 uint
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
-	swig_r = (uint)(C._wrap_IMTUser_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_859(_swig_i_3)))
+	swig_r = (uint)(C._wrap_IMTUser_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_870(_swig_i_3)))
 	return swig_r
 }
 
@@ -55531,7 +56097,7 @@ func (arg1 SwigcptrIMTUser) ExternalAccountAdd(arg2 uint64, arg3 LPCWSTR) (_swig
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := getSwigcptr(arg3)
-	swig_r = (uint)(C._wrap_IMTUser_ExternalAccountAdd_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_860(_swig_i_1), C.uintptr_t(_swig_i_2)))
+	swig_r = (uint)(C._wrap_IMTUser_ExternalAccountAdd_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_871(_swig_i_1), C.uintptr_t(_swig_i_2)))
 	return swig_r
 }
 
@@ -55541,7 +56107,7 @@ func (arg1 SwigcptrIMTUser) ExternalAccountUpdate(arg2 uint, arg3 uint64, arg4 L
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
 	_swig_i_3 := getSwigcptr(arg4)
-	swig_r = (uint)(C._wrap_IMTUser_ExternalAccountUpdate_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.swig_type_861(_swig_i_2), C.uintptr_t(_swig_i_3)))
+	swig_r = (uint)(C._wrap_IMTUser_ExternalAccountUpdate_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.swig_type_872(_swig_i_2), C.uintptr_t(_swig_i_3)))
 	return swig_r
 }
 
@@ -55582,7 +56148,7 @@ func (arg1 SwigcptrIMTUser) ExternalAccountGet(arg2 uint64, arg3 Wchar_t) (_swig
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := getSwigcptr(arg3)
-	swig_r = (uint)(C._wrap_IMTUser_ExternalAccountGet_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_862(_swig_i_1), C.uintptr_t(_swig_i_2)))
+	swig_r = (uint)(C._wrap_IMTUser_ExternalAccountGet_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_873(_swig_i_1), C.uintptr_t(_swig_i_2)))
 	return swig_r
 }
 
@@ -55608,7 +56174,7 @@ func (arg1 SwigcptrIMTUser) ApiDataUpdate__SWIG_0(arg2 uint, arg3 uint16, arg4 b
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
 	_swig_i_4 := arg5
-	swig_r = (uint)(C._wrap_IMTUser_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_864(_swig_i_4)))
+	swig_r = (uint)(C._wrap_IMTUser_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_875(_swig_i_4)))
 	return swig_r
 }
 
@@ -55619,7 +56185,7 @@ func (arg1 SwigcptrIMTUser) ApiDataUpdate__SWIG_1(arg2 uint, arg3 uint16, arg4 b
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
 	_swig_i_4 := arg5
-	swig_r = (uint)(C._wrap_IMTUser_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_865(_swig_i_4)))
+	swig_r = (uint)(C._wrap_IMTUser_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_876(_swig_i_4)))
 	return swig_r
 }
 
@@ -55783,7 +56349,7 @@ func (arg1 SwigcptrIMTUser) ClientID__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTUser_ClientID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_867(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTUser_ClientID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_878(_swig_i_1)))
 	return swig_r
 }
 
@@ -55880,7 +56446,7 @@ func (arg1 SwigcptrIMTUser) RegistrationSet(arg2 int64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTUser_RegistrationSet_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_868(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTUser_RegistrationSet_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_879(_swig_i_1)))
 	return swig_r
 }
 
@@ -56193,7 +56759,7 @@ func (arg1 SwigcptrIMTUserArray) Sort(arg2 _swig_fnptr) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTUserArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_870(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTUserArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_881(_swig_i_1)))
 	return swig_r
 }
 
@@ -56202,7 +56768,7 @@ func (arg1 SwigcptrIMTUserArray) Search(arg2 uintptr, arg3 _swig_fnptr) (_swig_r
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTUserArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_871(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTUserArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_882(_swig_i_2)))
 	return swig_r
 }
 
@@ -56211,7 +56777,7 @@ func (arg1 SwigcptrIMTUserArray) SearchGreatOrEq(arg2 uintptr, arg3 _swig_fnptr)
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTUserArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_872(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTUserArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_883(_swig_i_2)))
 	return swig_r
 }
 
@@ -56220,7 +56786,7 @@ func (arg1 SwigcptrIMTUserArray) SearchGreater(arg2 uintptr, arg3 _swig_fnptr) (
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTUserArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_873(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTUserArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_884(_swig_i_2)))
 	return swig_r
 }
 
@@ -56229,7 +56795,7 @@ func (arg1 SwigcptrIMTUserArray) SearchLessOrEq(arg2 uintptr, arg3 _swig_fnptr) 
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTUserArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_874(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTUserArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_885(_swig_i_2)))
 	return swig_r
 }
 
@@ -56238,7 +56804,7 @@ func (arg1 SwigcptrIMTUserArray) SearchLess(arg2 uintptr, arg3 _swig_fnptr) (_sw
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTUserArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_875(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTUserArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_886(_swig_i_2)))
 	return swig_r
 }
 
@@ -56247,7 +56813,7 @@ func (arg1 SwigcptrIMTUserArray) SearchLeft(arg2 uintptr, arg3 _swig_fnptr) (_sw
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTUserArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_876(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTUserArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_887(_swig_i_2)))
 	return swig_r
 }
 
@@ -56256,7 +56822,7 @@ func (arg1 SwigcptrIMTUserArray) SearchRight(arg2 uintptr, arg3 _swig_fnptr) (_s
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTUserArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_877(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTUserArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_888(_swig_i_2)))
 	return swig_r
 }
 
@@ -56389,12 +56955,12 @@ func (swig_p *_swig_DirectorIMTUserSink) OnUserClean(arg0 uint64) {
 		return
 	}
 	_swig_i_0 := arg0
-	C._wrap__swig_DirectorIMTUserSink_upcall_OnUserClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTUserSink), C.swig_type_878(_swig_i_0))
+	C._wrap__swig_DirectorIMTUserSink_upcall_OnUserClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTUserSink), C.swig_type_889(_swig_i_0))
 }
 
 func DirectorIMTUserSinkOnUserClean(swig_p IMTUserSink, arg0 uint64) {
 	_swig_i_0 := arg0
-	C._wrap__swig_DirectorIMTUserSink_upcall_OnUserClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTUserSink).SwigcptrIMTUserSink), C.swig_type_878(_swig_i_0))
+	C._wrap__swig_DirectorIMTUserSink_upcall_OnUserClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTUserSink).SwigcptrIMTUserSink), C.swig_type_889(_swig_i_0))
 }
 
 //export Swig_DirectorIMTUserSink_callback_OnUserClean_mt5api_28337e7f9bb00307
@@ -56919,7 +57485,7 @@ func (arg1 SwigcptrIMTUserSink) OnUserDelete(arg2 IMTUser) {
 func (arg1 SwigcptrIMTUserSink) OnUserClean(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_IMTUserSink_OnUserClean_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_878(_swig_i_1))
+	C._wrap_IMTUserSink_OnUserClean_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_889(_swig_i_1))
 }
 
 func (arg1 SwigcptrIMTUserSink) OnUserLogin(arg2 LPCWSTR, arg3 IMTUser, arg4 uint) {
@@ -57351,7 +57917,7 @@ func (arg1 SwigcptrIMTOnlineArray) Sort(arg2 _swig_fnptr) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOnlineArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_882(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOnlineArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_893(_swig_i_1)))
 	return swig_r
 }
 
@@ -57360,7 +57926,7 @@ func (arg1 SwigcptrIMTOnlineArray) Search(arg2 uintptr, arg3 _swig_fnptr) (_swig
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTOnlineArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_883(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTOnlineArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_894(_swig_i_2)))
 	return swig_r
 }
 
@@ -57369,7 +57935,7 @@ func (arg1 SwigcptrIMTOnlineArray) SearchGreatOrEq(arg2 uintptr, arg3 _swig_fnpt
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTOnlineArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_884(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTOnlineArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_895(_swig_i_2)))
 	return swig_r
 }
 
@@ -57378,7 +57944,7 @@ func (arg1 SwigcptrIMTOnlineArray) SearchGreater(arg2 uintptr, arg3 _swig_fnptr)
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTOnlineArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_885(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTOnlineArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_896(_swig_i_2)))
 	return swig_r
 }
 
@@ -57387,7 +57953,7 @@ func (arg1 SwigcptrIMTOnlineArray) SearchLessOrEq(arg2 uintptr, arg3 _swig_fnptr
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTOnlineArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_886(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTOnlineArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_897(_swig_i_2)))
 	return swig_r
 }
 
@@ -57396,7 +57962,7 @@ func (arg1 SwigcptrIMTOnlineArray) SearchLess(arg2 uintptr, arg3 _swig_fnptr) (_
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTOnlineArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_887(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTOnlineArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_898(_swig_i_2)))
 	return swig_r
 }
 
@@ -57405,7 +57971,7 @@ func (arg1 SwigcptrIMTOnlineArray) SearchLeft(arg2 uintptr, arg3 _swig_fnptr) (_
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTOnlineArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_888(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTOnlineArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_899(_swig_i_2)))
 	return swig_r
 }
 
@@ -57414,7 +57980,7 @@ func (arg1 SwigcptrIMTOnlineArray) SearchRight(arg2 uintptr, arg3 _swig_fnptr) (
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTOnlineArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_889(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTOnlineArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_900(_swig_i_2)))
 	return swig_r
 }
 
@@ -57843,7 +58409,7 @@ func (arg1 SwigcptrIMTRequest) Login__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTRequest_Login__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_891(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTRequest_Login__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_902(_swig_i_1)))
 	return swig_r
 }
 
@@ -57935,7 +58501,7 @@ func (arg1 SwigcptrIMTRequest) TimeExpiration__SWIG_1(arg2 int64) (_swig_ret uin
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTRequest_TimeExpiration__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_893(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTRequest_TimeExpiration__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_904(_swig_i_1)))
 	return swig_r
 }
 
@@ -58039,7 +58605,7 @@ func (arg1 SwigcptrIMTRequest) Flags__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTRequest_Flags__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_895(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTRequest_Flags__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_906(_swig_i_1)))
 	return swig_r
 }
 
@@ -58065,7 +58631,7 @@ func (arg1 SwigcptrIMTRequest) Volume__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTRequest_Volume__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_897(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTRequest_Volume__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_908(_swig_i_1)))
 	return swig_r
 }
 
@@ -58091,7 +58657,7 @@ func (arg1 SwigcptrIMTRequest) Order__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTRequest_Order__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_899(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTRequest_Order__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_910(_swig_i_1)))
 	return swig_r
 }
 
@@ -58247,7 +58813,7 @@ func (arg1 SwigcptrIMTRequest) PriceDeviation__SWIG_1(arg2 uint64) (_swig_ret ui
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTRequest_PriceDeviation__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_901(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTRequest_PriceDeviation__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_912(_swig_i_1)))
 	return swig_r
 }
 
@@ -58463,7 +59029,7 @@ func (arg1 SwigcptrIMTRequest) SourceLogin__SWIG_1(arg2 uint64) (_swig_ret uint)
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTRequest_SourceLogin__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_907(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTRequest_SourceLogin__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_918(_swig_i_1)))
 	return swig_r
 }
 
@@ -58489,7 +59055,7 @@ func (arg1 SwigcptrIMTRequest) Position__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTRequest_Position__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_909(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTRequest_Position__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_920(_swig_i_1)))
 	return swig_r
 }
 
@@ -58515,7 +59081,7 @@ func (arg1 SwigcptrIMTRequest) PositionBy__SWIG_1(arg2 uint64) (_swig_ret uint) 
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTRequest_PositionBy__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_911(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTRequest_PositionBy__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_922(_swig_i_1)))
 	return swig_r
 }
 
@@ -58593,7 +59159,7 @@ func (arg1 SwigcptrIMTRequest) VolumeExt__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTRequest_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_913(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTRequest_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_924(_swig_i_1)))
 	return swig_r
 }
 
@@ -58629,7 +59195,7 @@ func (arg1 SwigcptrIMTRequest) ApiDataSet__SWIG_0(arg2 uint16, arg3 byte, arg4 i
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
-	swig_r = (uint)(C._wrap_IMTRequest_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_915(_swig_i_3)))
+	swig_r = (uint)(C._wrap_IMTRequest_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_926(_swig_i_3)))
 	return swig_r
 }
 
@@ -58639,7 +59205,7 @@ func (arg1 SwigcptrIMTRequest) ApiDataSet__SWIG_1(arg2 uint16, arg3 byte, arg4 u
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
-	swig_r = (uint)(C._wrap_IMTRequest_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_916(_swig_i_3)))
+	swig_r = (uint)(C._wrap_IMTRequest_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_927(_swig_i_3)))
 	return swig_r
 }
 
@@ -58734,7 +59300,7 @@ func (arg1 SwigcptrIMTRequest) ApiDataUpdate__SWIG_0(arg2 uint, arg3 uint16, arg
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
 	_swig_i_4 := arg5
-	swig_r = (uint)(C._wrap_IMTRequest_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_917(_swig_i_4)))
+	swig_r = (uint)(C._wrap_IMTRequest_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_928(_swig_i_4)))
 	return swig_r
 }
 
@@ -58745,7 +59311,7 @@ func (arg1 SwigcptrIMTRequest) ApiDataUpdate__SWIG_1(arg2 uint, arg3 uint16, arg
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
 	_swig_i_4 := arg5
-	swig_r = (uint)(C._wrap_IMTRequest_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_918(_swig_i_4)))
+	swig_r = (uint)(C._wrap_IMTRequest_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_929(_swig_i_4)))
 	return swig_r
 }
 
@@ -58877,7 +59443,7 @@ func (arg1 SwigcptrIMTRequest) VolumeCurrent__SWIG_1(arg2 uint64) (_swig_ret uin
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTRequest_VolumeCurrent__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_920(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTRequest_VolumeCurrent__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_931(_swig_i_1)))
 	return swig_r
 }
 
@@ -58903,7 +59469,7 @@ func (arg1 SwigcptrIMTRequest) VolumeCurrentExt__SWIG_1(arg2 uint64) (_swig_ret 
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTRequest_VolumeCurrentExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_922(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTRequest_VolumeCurrentExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_933(_swig_i_1)))
 	return swig_r
 }
 
@@ -59033,7 +59599,7 @@ func (arg1 SwigcptrIMTRequest) PartyID__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTRequest_PartyID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_924(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTRequest_PartyID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_935(_swig_i_1)))
 	return swig_r
 }
 
@@ -59271,7 +59837,7 @@ func (arg1 SwigcptrIMTRequestArray) Sort(arg2 _swig_fnptr) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTRequestArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_925(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTRequestArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_936(_swig_i_1)))
 	return swig_r
 }
 
@@ -59280,7 +59846,7 @@ func (arg1 SwigcptrIMTRequestArray) Search(arg2 uintptr, arg3 _swig_fnptr) (_swi
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTRequestArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_926(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTRequestArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_937(_swig_i_2)))
 	return swig_r
 }
 
@@ -59289,7 +59855,7 @@ func (arg1 SwigcptrIMTRequestArray) SearchGreatOrEq(arg2 uintptr, arg3 _swig_fnp
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTRequestArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_927(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTRequestArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_938(_swig_i_2)))
 	return swig_r
 }
 
@@ -59298,7 +59864,7 @@ func (arg1 SwigcptrIMTRequestArray) SearchGreater(arg2 uintptr, arg3 _swig_fnptr
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTRequestArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_928(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTRequestArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_939(_swig_i_2)))
 	return swig_r
 }
 
@@ -59307,7 +59873,7 @@ func (arg1 SwigcptrIMTRequestArray) SearchLessOrEq(arg2 uintptr, arg3 _swig_fnpt
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTRequestArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_929(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTRequestArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_940(_swig_i_2)))
 	return swig_r
 }
 
@@ -59316,7 +59882,7 @@ func (arg1 SwigcptrIMTRequestArray) SearchLess(arg2 uintptr, arg3 _swig_fnptr) (
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTRequestArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_930(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTRequestArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_941(_swig_i_2)))
 	return swig_r
 }
 
@@ -59325,7 +59891,7 @@ func (arg1 SwigcptrIMTRequestArray) SearchLeft(arg2 uintptr, arg3 _swig_fnptr) (
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTRequestArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_931(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTRequestArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_942(_swig_i_2)))
 	return swig_r
 }
 
@@ -59334,7 +59900,7 @@ func (arg1 SwigcptrIMTRequestArray) SearchRight(arg2 uintptr, arg3 _swig_fnptr) 
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTRequestArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_932(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTRequestArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_943(_swig_i_2)))
 	return swig_r
 }
 
@@ -60099,7 +60665,7 @@ func (arg1 SwigcptrIMTOrder) Login__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_Login__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_935(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_Login__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_946(_swig_i_1)))
 	return swig_r
 }
 
@@ -60125,7 +60691,7 @@ func (arg1 SwigcptrIMTOrder) Dealer__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_Dealer__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_937(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_Dealer__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_948(_swig_i_1)))
 	return swig_r
 }
 
@@ -60269,7 +60835,7 @@ func (arg1 SwigcptrIMTOrder) TimeSetup__SWIG_1(arg2 int64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_TimeSetup__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_939(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_TimeSetup__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_950(_swig_i_1)))
 	return swig_r
 }
 
@@ -60295,7 +60861,7 @@ func (arg1 SwigcptrIMTOrder) TimeExpiration__SWIG_1(arg2 int64) (_swig_ret uint)
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_TimeExpiration__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_941(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_TimeExpiration__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_952(_swig_i_1)))
 	return swig_r
 }
 
@@ -60321,7 +60887,7 @@ func (arg1 SwigcptrIMTOrder) TimeDone__SWIG_1(arg2 int64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_TimeDone__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_943(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_TimeDone__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_954(_swig_i_1)))
 	return swig_r
 }
 
@@ -60555,7 +61121,7 @@ func (arg1 SwigcptrIMTOrder) VolumeInitial__SWIG_1(arg2 uint64) (_swig_ret uint)
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_VolumeInitial__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_945(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_VolumeInitial__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_956(_swig_i_1)))
 	return swig_r
 }
 
@@ -60581,7 +61147,7 @@ func (arg1 SwigcptrIMTOrder) VolumeCurrent__SWIG_1(arg2 uint64) (_swig_ret uint)
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_VolumeCurrent__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_947(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_VolumeCurrent__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_958(_swig_i_1)))
 	return swig_r
 }
 
@@ -60607,7 +61173,7 @@ func (arg1 SwigcptrIMTOrder) ExpertID__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_ExpertID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_949(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_ExpertID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_960(_swig_i_1)))
 	return swig_r
 }
 
@@ -60633,7 +61199,7 @@ func (arg1 SwigcptrIMTOrder) PositionID__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_PositionID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_951(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_PositionID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_962(_swig_i_1)))
 	return swig_r
 }
 
@@ -60708,7 +61274,7 @@ func (arg1 SwigcptrIMTOrder) ApiDataSet__SWIG_0(arg2 uint16, arg3 byte, arg4 int
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
-	swig_r = (uint)(C._wrap_IMTOrder_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_953(_swig_i_3)))
+	swig_r = (uint)(C._wrap_IMTOrder_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_964(_swig_i_3)))
 	return swig_r
 }
 
@@ -60718,7 +61284,7 @@ func (arg1 SwigcptrIMTOrder) ApiDataSet__SWIG_1(arg2 uint16, arg3 byte, arg4 uin
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
-	swig_r = (uint)(C._wrap_IMTOrder_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_954(_swig_i_3)))
+	swig_r = (uint)(C._wrap_IMTOrder_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_965(_swig_i_3)))
 	return swig_r
 }
 
@@ -60832,7 +61398,7 @@ func (arg1 SwigcptrIMTOrder) TimeSetupMsc__SWIG_1(arg2 int64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_TimeSetupMsc__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_956(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_TimeSetupMsc__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_967(_swig_i_1)))
 	return swig_r
 }
 
@@ -60858,7 +61424,7 @@ func (arg1 SwigcptrIMTOrder) TimeDoneMsc__SWIG_1(arg2 int64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_TimeDoneMsc__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_958(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_TimeDoneMsc__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_969(_swig_i_1)))
 	return swig_r
 }
 
@@ -60896,7 +61462,7 @@ func (arg1 SwigcptrIMTOrder) ActivationTime__SWIG_1(arg2 int64) (_swig_ret uint)
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_ActivationTime__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_959(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_ActivationTime__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_970(_swig_i_1)))
 	return swig_r
 }
 
@@ -60982,7 +61548,7 @@ func (arg1 SwigcptrIMTOrder) ApiDataUpdate__SWIG_0(arg2 uint, arg3 uint16, arg4 
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
 	_swig_i_4 := arg5
-	swig_r = (uint)(C._wrap_IMTOrder_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_960(_swig_i_4)))
+	swig_r = (uint)(C._wrap_IMTOrder_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_971(_swig_i_4)))
 	return swig_r
 }
 
@@ -60993,7 +61559,7 @@ func (arg1 SwigcptrIMTOrder) ApiDataUpdate__SWIG_1(arg2 uint, arg3 uint16, arg4 
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
 	_swig_i_4 := arg5
-	swig_r = (uint)(C._wrap_IMTOrder_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_961(_swig_i_4)))
+	swig_r = (uint)(C._wrap_IMTOrder_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_972(_swig_i_4)))
 	return swig_r
 }
 
@@ -61089,7 +61655,7 @@ func (arg1 SwigcptrIMTOrder) OrderSet(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_OrderSet_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_962(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_OrderSet_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_973(_swig_i_1)))
 	return swig_r
 }
 
@@ -61104,7 +61670,7 @@ func (arg1 SwigcptrIMTOrder) PositionByID__SWIG_1(arg2 uint64) (_swig_ret uint) 
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_PositionByID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_964(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_PositionByID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_975(_swig_i_1)))
 	return swig_r
 }
 
@@ -61153,7 +61719,7 @@ func (arg1 SwigcptrIMTOrder) VolumeInitialExt__SWIG_1(arg2 uint64) (_swig_ret ui
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_VolumeInitialExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_966(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_VolumeInitialExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_977(_swig_i_1)))
 	return swig_r
 }
 
@@ -61179,7 +61745,7 @@ func (arg1 SwigcptrIMTOrder) VolumeCurrentExt__SWIG_1(arg2 uint64) (_swig_ret ui
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_VolumeCurrentExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_968(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_VolumeCurrentExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_979(_swig_i_1)))
 	return swig_r
 }
 
@@ -61205,7 +61771,7 @@ func (arg1 SwigcptrIMTOrder) PartyID__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrder_PartyID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_970(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrder_PartyID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_981(_swig_i_1)))
 	return swig_r
 }
 
@@ -61429,7 +61995,7 @@ func (arg1 SwigcptrIMTOrderArray) Sort(arg2 _swig_fnptr) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTOrderArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_971(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTOrderArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_982(_swig_i_1)))
 	return swig_r
 }
 
@@ -61438,7 +62004,7 @@ func (arg1 SwigcptrIMTOrderArray) Search(arg2 uintptr, arg3 _swig_fnptr) (_swig_
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTOrderArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_972(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTOrderArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_983(_swig_i_2)))
 	return swig_r
 }
 
@@ -61447,7 +62013,7 @@ func (arg1 SwigcptrIMTOrderArray) SearchGreatOrEq(arg2 uintptr, arg3 _swig_fnptr
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTOrderArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_973(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTOrderArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_984(_swig_i_2)))
 	return swig_r
 }
 
@@ -61456,7 +62022,7 @@ func (arg1 SwigcptrIMTOrderArray) SearchGreater(arg2 uintptr, arg3 _swig_fnptr) 
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTOrderArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_974(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTOrderArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_985(_swig_i_2)))
 	return swig_r
 }
 
@@ -61465,7 +62031,7 @@ func (arg1 SwigcptrIMTOrderArray) SearchLessOrEq(arg2 uintptr, arg3 _swig_fnptr)
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTOrderArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_975(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTOrderArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_986(_swig_i_2)))
 	return swig_r
 }
 
@@ -61474,7 +62040,7 @@ func (arg1 SwigcptrIMTOrderArray) SearchLess(arg2 uintptr, arg3 _swig_fnptr) (_s
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTOrderArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_976(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTOrderArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_987(_swig_i_2)))
 	return swig_r
 }
 
@@ -61483,7 +62049,7 @@ func (arg1 SwigcptrIMTOrderArray) SearchLeft(arg2 uintptr, arg3 _swig_fnptr) (_s
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTOrderArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_977(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTOrderArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_988(_swig_i_2)))
 	return swig_r
 }
 
@@ -61492,7 +62058,7 @@ func (arg1 SwigcptrIMTOrderArray) SearchRight(arg2 uintptr, arg3 _swig_fnptr) (_
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTOrderArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_978(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTOrderArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_989(_swig_i_2)))
 	return swig_r
 }
 
@@ -61625,12 +62191,12 @@ func (swig_p *_swig_DirectorIMTOrderSink) OnOrderClean(arg0 uint64) {
 		return
 	}
 	_swig_i_0 := arg0
-	C._wrap__swig_DirectorIMTOrderSink_upcall_OnOrderClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTOrderSink), C.swig_type_979(_swig_i_0))
+	C._wrap__swig_DirectorIMTOrderSink_upcall_OnOrderClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.SwigcptrIMTOrderSink), C.swig_type_990(_swig_i_0))
 }
 
 func DirectorIMTOrderSinkOnOrderClean(swig_p IMTOrderSink, arg0 uint64) {
 	_swig_i_0 := arg0
-	C._wrap__swig_DirectorIMTOrderSink_upcall_OnOrderClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTOrderSink).SwigcptrIMTOrderSink), C.swig_type_979(_swig_i_0))
+	C._wrap__swig_DirectorIMTOrderSink_upcall_OnOrderClean_mt5api_28337e7f9bb00307(C.uintptr_t(swig_p.(*_swig_DirectorIMTOrderSink).SwigcptrIMTOrderSink), C.swig_type_990(_swig_i_0))
 }
 
 //export Swig_DirectorIMTOrderSink_callback_OnOrderClean_mt5api_28337e7f9bb00307
@@ -61695,7 +62261,7 @@ func (arg1 SwigcptrIMTOrderSink) OnOrderDelete(arg2 IMTOrder) {
 func (arg1 SwigcptrIMTOrderSink) OnOrderClean(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_IMTOrderSink_OnOrderClean_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_979(_swig_i_1))
+	C._wrap_IMTOrderSink_OnOrderClean_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_990(_swig_i_1))
 }
 
 func (arg1 SwigcptrIMTOrderSink) OnOrderSync() {
@@ -61755,7 +62321,7 @@ func (arg1 SwigcptrIMTHistorySink) OnHistoryDelete(arg2 IMTOrder) {
 func (arg1 SwigcptrIMTHistorySink) OnHistoryClean(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_IMTHistorySink_OnHistoryClean_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_980(_swig_i_1))
+	C._wrap_IMTHistorySink_OnHistoryClean_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_991(_swig_i_1))
 }
 
 func (arg1 SwigcptrIMTHistorySink) OnHistorySync() {
@@ -61832,7 +62398,7 @@ func (p SwigcptrMTChartBar) SwigIsMTChartBar() {
 func (arg1 SwigcptrMTChartBar) SetDatetime(arg2 int64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTChartBar_datetime_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_981(_swig_i_1))
+	C._wrap_MTChartBar_datetime_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_992(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTChartBar) GetDatetime() (_swig_ret int64) {
@@ -61897,7 +62463,7 @@ func (arg1 SwigcptrMTChartBar) GetClose() (_swig_ret float64) {
 func (arg1 SwigcptrMTChartBar) SetTick_volume(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTChartBar_tick_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_983(_swig_i_1))
+	C._wrap_MTChartBar_tick_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_994(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTChartBar) GetTick_volume() (_swig_ret uint64) {
@@ -61923,7 +62489,7 @@ func (arg1 SwigcptrMTChartBar) GetSpread() (_swig_ret int) {
 func (arg1 SwigcptrMTChartBar) SetVolume(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTChartBar_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_985(_swig_i_1))
+	C._wrap_MTChartBar_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_996(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTChartBar) GetVolume() (_swig_ret uint64) {
@@ -61982,7 +62548,7 @@ func (arg1 SwigcptrIMTChartSink) OnChartSplit(arg2 LPCWSTR, arg3 float64, arg4 f
 	_swig_i_4 := arg5
 	_swig_i_5 := arg6
 	_swig_i_6 := arg7
-	C._wrap_IMTChartSink_OnChartSplit_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.double(_swig_i_2), C.double(_swig_i_3), C.swig_intgo(_swig_i_4), C.swig_type_987(_swig_i_5), C.swig_type_988(_swig_i_6))
+	C._wrap_IMTChartSink_OnChartSplit_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.double(_swig_i_2), C.double(_swig_i_3), C.swig_intgo(_swig_i_4), C.swig_type_998(_swig_i_5), C.swig_type_999(_swig_i_6))
 }
 
 func (arg1 SwigcptrIMTChartSink) HookChartSplit(arg2 LPCWSTR, arg3 float64, arg4 float64, arg5 uint, arg6 int64, arg7 int64) (_swig_ret uint) {
@@ -61994,7 +62560,7 @@ func (arg1 SwigcptrIMTChartSink) HookChartSplit(arg2 LPCWSTR, arg3 float64, arg4
 	_swig_i_4 := arg5
 	_swig_i_5 := arg6
 	_swig_i_6 := arg7
-	swig_r = (uint)(C._wrap_IMTChartSink_HookChartSplit_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.double(_swig_i_2), C.double(_swig_i_3), C.swig_intgo(_swig_i_4), C.swig_type_989(_swig_i_5), C.swig_type_990(_swig_i_6)))
+	swig_r = (uint)(C._wrap_IMTChartSink_HookChartSplit_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.double(_swig_i_2), C.double(_swig_i_3), C.swig_intgo(_swig_i_4), C.swig_type_1000(_swig_i_5), C.swig_type_1001(_swig_i_6)))
 	return swig_r
 }
 
@@ -62092,7 +62658,7 @@ func (arg1 SwigcptrIMTAccount) Login__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTAccount_Login__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_992(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTAccount_Login__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1003(_swig_i_1)))
 	return swig_r
 }
 
@@ -62456,7 +63022,7 @@ func (arg1 SwigcptrIMTAccount) SOTime__SWIG_1(arg2 int64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTAccount_SOTime__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_994(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTAccount_SOTime__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1005(_swig_i_1)))
 	return swig_r
 }
 
@@ -62890,7 +63456,7 @@ func (arg1 SwigcptrIMTAccountArray) Sort(arg2 _swig_fnptr) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTAccountArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_995(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTAccountArray_Sort_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1006(_swig_i_1)))
 	return swig_r
 }
 
@@ -62899,7 +63465,7 @@ func (arg1 SwigcptrIMTAccountArray) Search(arg2 uintptr, arg3 _swig_fnptr) (_swi
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTAccountArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_996(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTAccountArray_Search_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_1007(_swig_i_2)))
 	return swig_r
 }
 
@@ -62908,7 +63474,7 @@ func (arg1 SwigcptrIMTAccountArray) SearchGreatOrEq(arg2 uintptr, arg3 _swig_fnp
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTAccountArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_997(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTAccountArray_SearchGreatOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_1008(_swig_i_2)))
 	return swig_r
 }
 
@@ -62917,7 +63483,7 @@ func (arg1 SwigcptrIMTAccountArray) SearchGreater(arg2 uintptr, arg3 _swig_fnptr
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTAccountArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_998(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTAccountArray_SearchGreater_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_1009(_swig_i_2)))
 	return swig_r
 }
 
@@ -62926,7 +63492,7 @@ func (arg1 SwigcptrIMTAccountArray) SearchLessOrEq(arg2 uintptr, arg3 _swig_fnpt
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTAccountArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_999(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTAccountArray_SearchLessOrEq_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_1010(_swig_i_2)))
 	return swig_r
 }
 
@@ -62935,7 +63501,7 @@ func (arg1 SwigcptrIMTAccountArray) SearchLess(arg2 uintptr, arg3 _swig_fnptr) (
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTAccountArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_1000(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTAccountArray_SearchLess_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_1011(_swig_i_2)))
 	return swig_r
 }
 
@@ -62944,7 +63510,7 @@ func (arg1 SwigcptrIMTAccountArray) SearchLeft(arg2 uintptr, arg3 _swig_fnptr) (
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTAccountArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_1001(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTAccountArray_SearchLeft_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_1012(_swig_i_2)))
 	return swig_r
 }
 
@@ -62953,7 +63519,7 @@ func (arg1 SwigcptrIMTAccountArray) SearchRight(arg2 uintptr, arg3 _swig_fnptr) 
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
-	swig_r = (int)(C._wrap_IMTAccountArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_1002(_swig_i_2)))
+	swig_r = (int)(C._wrap_IMTAccountArray_SearchRight_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.uintptr_t(_swig_i_1), C.swig_type_1013(_swig_i_2)))
 	return swig_r
 }
 
@@ -63194,6 +63760,13 @@ func _swig_getIMTConfirm_CONFIRM_FLAG_TICK_IMTConfirm() (_swig_ret IMTConfirmEnC
 }
 
 var IMTConfirmCONFIRM_FLAG_TICK IMTConfirmEnConfirmFlags = _swig_getIMTConfirm_CONFIRM_FLAG_TICK_IMTConfirm()
+func _swig_getIMTConfirm_CONFIRM_FLAG_COMMENT_IMTConfirm() (_swig_ret IMTConfirmEnConfirmFlags) {
+	var swig_r IMTConfirmEnConfirmFlags
+	swig_r = (IMTConfirmEnConfirmFlags)(C._wrap_CONFIRM_FLAG_COMMENT_IMTConfirm_mt5api_28337e7f9bb00307())
+	return swig_r
+}
+
+var IMTConfirmCONFIRM_FLAG_COMMENT IMTConfirmEnConfirmFlags = _swig_getIMTConfirm_CONFIRM_FLAG_COMMENT_IMTConfirm()
 func _swig_getIMTConfirm_CONFIRM_FLAG_ALL_IMTConfirm() (_swig_ret IMTConfirmEnConfirmFlags) {
 	var swig_r IMTConfirmEnConfirmFlags
 	swig_r = (IMTConfirmEnConfirmFlags)(C._wrap_CONFIRM_FLAG_ALL_IMTConfirm_mt5api_28337e7f9bb00307())
@@ -63292,7 +63865,7 @@ func (arg1 SwigcptrIMTConfirm) Volume__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTConfirm_Volume__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1004(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTConfirm_Volume__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1015(_swig_i_1)))
 	return swig_r
 }
 
@@ -63604,7 +64177,7 @@ func (arg1 SwigcptrIMTConfirm) VolumeExt__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTConfirm_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1006(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTConfirm_VolumeExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1017(_swig_i_1)))
 	return swig_r
 }
 
@@ -63630,7 +64203,7 @@ func (arg1 SwigcptrIMTConfirm) VolumeGatewayExt__SWIG_1(arg2 uint64) (_swig_ret 
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTConfirm_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1008(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTConfirm_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1019(_swig_i_1)))
 	return swig_r
 }
 
@@ -64083,7 +64656,7 @@ func (arg1 SwigcptrIMTExecution) ID__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_ID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1010(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_ID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1021(_swig_i_1)))
 	return swig_r
 }
 
@@ -64161,7 +64734,7 @@ func (arg1 SwigcptrIMTExecution) Datetime__SWIG_1(arg2 int64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_Datetime__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1012(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_Datetime__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1023(_swig_i_1)))
 	return swig_r
 }
 
@@ -64187,7 +64760,7 @@ func (arg1 SwigcptrIMTExecution) Login__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_Login__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1014(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_Login__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1025(_swig_i_1)))
 	return swig_r
 }
 
@@ -64239,7 +64812,7 @@ func (arg1 SwigcptrIMTExecution) Flags__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_Flags__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1016(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_Flags__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1027(_swig_i_1)))
 	return swig_r
 }
 
@@ -64324,7 +64897,7 @@ func (arg1 SwigcptrIMTExecution) Order__SWIG_1(arg2 uint64) (_swig_ret uint) {
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_Order__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1018(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_Order__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1029(_swig_i_1)))
 	return swig_r
 }
 
@@ -64402,7 +64975,7 @@ func (arg1 SwigcptrIMTExecution) OrderVolume__SWIG_1(arg2 uint64) (_swig_ret uin
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_OrderVolume__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1020(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_OrderVolume__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1031(_swig_i_1)))
 	return swig_r
 }
 
@@ -64532,7 +65105,7 @@ func (arg1 SwigcptrIMTExecution) DealVolume__SWIG_1(arg2 uint64) (_swig_ret uint
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_DealVolume__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1022(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_DealVolume__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1033(_swig_i_1)))
 	return swig_r
 }
 
@@ -64558,7 +65131,7 @@ func (arg1 SwigcptrIMTExecution) DealVolumeRemaind__SWIG_1(arg2 uint64) (_swig_r
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_DealVolumeRemaind__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1024(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_DealVolumeRemaind__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1035(_swig_i_1)))
 	return swig_r
 }
 
@@ -64707,7 +65280,7 @@ func (arg1 SwigcptrIMTExecution) OrderTimeExpiration__SWIG_1(arg2 int64) (_swig_
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_OrderTimeExpiration__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1026(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_OrderTimeExpiration__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1037(_swig_i_1)))
 	return swig_r
 }
 
@@ -64759,7 +65332,7 @@ func (arg1 SwigcptrIMTExecution) EOSSessionStart__SWIG_1(arg2 int64) (_swig_ret 
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_EOSSessionStart__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1028(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_EOSSessionStart__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1039(_swig_i_1)))
 	return swig_r
 }
 
@@ -64785,7 +65358,7 @@ func (arg1 SwigcptrIMTExecution) EOSSessionEnd__SWIG_1(arg2 int64) (_swig_ret ui
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_EOSSessionEnd__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1030(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_EOSSessionEnd__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1041(_swig_i_1)))
 	return swig_r
 }
 
@@ -65016,7 +65589,7 @@ func (arg1 SwigcptrIMTExecution) DatetimeMsc__SWIG_1(arg2 int64) (_swig_ret uint
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_DatetimeMsc__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1032(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_DatetimeMsc__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1043(_swig_i_1)))
 	return swig_r
 }
 
@@ -65064,7 +65637,7 @@ func (arg1 SwigcptrIMTExecution) ApiDataUpdate__SWIG_0(arg2 uint, arg3 uint16, a
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
 	_swig_i_4 := arg5
-	swig_r = (uint)(C._wrap_IMTExecution_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_1033(_swig_i_4)))
+	swig_r = (uint)(C._wrap_IMTExecution_ApiDataUpdate__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_1044(_swig_i_4)))
 	return swig_r
 }
 
@@ -65075,7 +65648,7 @@ func (arg1 SwigcptrIMTExecution) ApiDataUpdate__SWIG_1(arg2 uint, arg3 uint16, a
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
 	_swig_i_4 := arg5
-	swig_r = (uint)(C._wrap_IMTExecution_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_1034(_swig_i_4)))
+	swig_r = (uint)(C._wrap_IMTExecution_ApiDataUpdate__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_intgo(_swig_i_1), C.short(_swig_i_2), C.char(_swig_i_3), C.swig_type_1045(_swig_i_4)))
 	return swig_r
 }
 
@@ -65253,7 +65826,7 @@ func (arg1 SwigcptrIMTExecution) GatewayID__SWIG_1(arg2 uint64) (_swig_ret uint)
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_GatewayID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1036(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_GatewayID__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1047(_swig_i_1)))
 	return swig_r
 }
 
@@ -65279,7 +65852,7 @@ func (arg1 SwigcptrIMTExecution) Position__SWIG_1(arg2 uint64) (_swig_ret uint) 
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_Position__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1038(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_Position__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1049(_swig_i_1)))
 	return swig_r
 }
 
@@ -65305,7 +65878,7 @@ func (arg1 SwigcptrIMTExecution) PositionBy__SWIG_1(arg2 uint64) (_swig_ret uint
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_PositionBy__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1040(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_PositionBy__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1051(_swig_i_1)))
 	return swig_r
 }
 
@@ -65409,7 +65982,7 @@ func (arg1 SwigcptrIMTExecution) OrderVolumeExt__SWIG_1(arg2 uint64) (_swig_ret 
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_OrderVolumeExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1042(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_OrderVolumeExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1053(_swig_i_1)))
 	return swig_r
 }
 
@@ -65435,7 +66008,7 @@ func (arg1 SwigcptrIMTExecution) DealVolumeExt__SWIG_1(arg2 uint64) (_swig_ret u
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_DealVolumeExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1044(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_DealVolumeExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1055(_swig_i_1)))
 	return swig_r
 }
 
@@ -65461,7 +66034,7 @@ func (arg1 SwigcptrIMTExecution) DealVolumeRemaindExt__SWIG_1(arg2 uint64) (_swi
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_DealVolumeRemaindExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1046(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_DealVolumeRemaindExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1057(_swig_i_1)))
 	return swig_r
 }
 
@@ -65482,7 +66055,7 @@ func (arg1 SwigcptrIMTExecution) ApiDataSet__SWIG_0(arg2 uint16, arg3 byte, arg4
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
-	swig_r = (uint)(C._wrap_IMTExecution_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_1047(_swig_i_3)))
+	swig_r = (uint)(C._wrap_IMTExecution_ApiDataSet__SWIG_0_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_1058(_swig_i_3)))
 	return swig_r
 }
 
@@ -65492,7 +66065,7 @@ func (arg1 SwigcptrIMTExecution) ApiDataSet__SWIG_1(arg2 uint16, arg3 byte, arg4
 	_swig_i_1 := arg2
 	_swig_i_2 := arg3
 	_swig_i_3 := arg4
-	swig_r = (uint)(C._wrap_IMTExecution_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_1048(_swig_i_3)))
+	swig_r = (uint)(C._wrap_IMTExecution_ApiDataSet__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.short(_swig_i_1), C.char(_swig_i_2), C.swig_type_1059(_swig_i_3)))
 	return swig_r
 }
 
@@ -65681,7 +66254,7 @@ func (arg1 SwigcptrIMTExecution) VolumeGatewayExt__SWIG_1(arg2 uint64) (_swig_re
 	var swig_r uint
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	swig_r = (uint)(C._wrap_IMTExecution_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1050(_swig_i_1)))
+	swig_r = (uint)(C._wrap_IMTExecution_VolumeGatewayExt__SWIG_1_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1061(_swig_i_1)))
 	return swig_r
 }
 
@@ -65872,7 +66445,7 @@ func (arg1 SwigcptrMTBookItem) GetPrice() (_swig_ret float64) {
 func (arg1 SwigcptrMTBookItem) SetVolume(arg2 int64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTBookItem_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1051(_swig_i_1))
+	C._wrap_MTBookItem_volume_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1062(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTBookItem) GetVolume() (_swig_ret int64) {
@@ -65885,7 +66458,7 @@ func (arg1 SwigcptrMTBookItem) GetVolume() (_swig_ret int64) {
 func (arg1 SwigcptrMTBookItem) SetVolume_ext(arg2 int64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTBookItem_volume_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1053(_swig_i_1))
+	C._wrap_MTBookItem_volume_ext_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1064(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTBookItem) GetVolume_ext() (_swig_ret int64) {
@@ -66014,7 +66587,7 @@ func (arg1 SwigcptrMTBook) GetItems_total() (_swig_ret uint) {
 func (arg1 SwigcptrMTBook) SetFlags(arg2 uint64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTBook_flags_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1055(_swig_i_1))
+	C._wrap_MTBook_flags_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1066(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTBook) GetFlags() (_swig_ret uint64) {
@@ -66027,7 +66600,7 @@ func (arg1 SwigcptrMTBook) GetFlags() (_swig_ret uint64) {
 func (arg1 SwigcptrMTBook) SetDatetime(arg2 int64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTBook_datetime_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1057(_swig_i_1))
+	C._wrap_MTBook_datetime_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1068(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTBook) GetDatetime() (_swig_ret int64) {
@@ -66040,7 +66613,7 @@ func (arg1 SwigcptrMTBook) GetDatetime() (_swig_ret int64) {
 func (arg1 SwigcptrMTBook) SetDatetime_msc(arg2 int64) {
 	_swig_i_0 := arg1
 	_swig_i_1 := arg2
-	C._wrap_MTBook_datetime_msc_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1059(_swig_i_1))
+	C._wrap_MTBook_datetime_msc_set_mt5api_28337e7f9bb00307(C.uintptr_t(_swig_i_0), C.swig_type_1070(_swig_i_1))
 }
 
 func (arg1 SwigcptrMTBook) GetDatetime_msc() (_swig_ret int64) {

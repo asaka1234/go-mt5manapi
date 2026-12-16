@@ -70,6 +70,7 @@ public:
    virtual void      OnHolidayUpdate(const IMTConHoliday* /*config*/) {  }
    virtual void      OnHolidayDelete(const IMTConHoliday* /*config*/) {  }
    virtual void      OnHolidaySync(void)                              {  }
+   virtual void      OnHolidayShift(const uint32_t /*pos*/,const int32_t /*shift*/) {  }
   };
 //+------------------------------------------------------------------+
 

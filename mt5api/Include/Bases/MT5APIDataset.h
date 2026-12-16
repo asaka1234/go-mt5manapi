@@ -4,6 +4,7 @@
 //|                                               www.metaquotes.net |
 //+------------------------------------------------------------------+
 #pragma once
+#include "..\Config\MT5APIConfigParam.h"
 //+------------------------------------------------------------------+
 //| Dataset column interface                                         |
 //+------------------------------------------------------------------+
@@ -998,10 +999,11 @@ public:
    virtual MTAPIRES  WhereAddStringArray(LPCWSTR *values,uint32_t values_total)=0;
    //--- set pointer to ascending sorted array with where values
    virtual MTAPIRES  WhereUIntSet(const uint64_t *values,uint32_t values_total)=0;
+   //--- country filter for country string fields
+   virtual MTAPIRES  WhereCountry(const IMTCountryArray *countries)=0;
    //--- reserved where methods
    virtual MTAPIRES  WhereReserved1(void)=0;
    virtual MTAPIRES  WhereReserved2(void)=0;
-   virtual MTAPIRES  WhereReserved3(void)=0;
    //--- between values int
    virtual MTAPIRES  BetweenInt(int64_t from,int64_t to)=0;
    virtual MTAPIRES  BetweenUInt(uint64_t from,uint64_t to)=0;

@@ -48,8 +48,8 @@
 //+------------------------------------------------------------------+
 //| Report API version                                               |
 //+------------------------------------------------------------------+
-#define MTReportAPIVersion             6230
-#define MTReportAPIDate                L"25 Sep 2026"
+#define MTReportAPIVersion             6410
+#define MTReportAPIDate                L"11 Dec 2026"
 
 //--- PVS Studio helper
 //V_FORMATTED_IO_FUNC, class:IMTReportDashboardHtml, function:Write,     format_arg:1, ellipsis_arg:2, propagate_on_virtual
@@ -133,9 +133,12 @@ struct MTReportParam
       TYPE_ULTENCY_PROVIDER        =12,               // Ultency liquidity provider
       TYPE_ULTENCY_SYMBOLS         =13,               // Ultency aggregated symbols list
       TYPE_PERIOD                  =14,               // period
+      TYPE_ENUM                    =15,               // enumerated string value
+      TYPE_ENUM_SET                =16,               // set of enumerated string values
+      TYPE_COUNTRIES               =17,               // set of country codes
       //--- enumeration borders
       TYPE_FIRST                   =TYPE_STRING,
-      TYPE_LAST                    =TYPE_PERIOD
+      TYPE_LAST                    =TYPE_COUNTRIES
      };
    //---
    uint32_t          type;                            // type
@@ -186,6 +189,14 @@ struct MTReportInfo
       IE_VERSION_FIRST       =IE_VERSION_ANY,
       IE_VERSION_LAST        =IE_VERSION_9,
      };
+   //--- report flags
+   enum EnFlags
+     {
+      FLAG_AUTO_REQUEST      =0x1,                    // do first request automatically when report selected
+      //--- enumeration borders
+      FLAG_NONE              =0,
+      FLAG_ALL               =FLAG_AUTO_REQUEST,
+     };
    //--- information
    uint32_t          version;                         // report version
    uint32_t          version_api;                     // report API version
@@ -200,7 +211,8 @@ struct MTReportInfo
    uint32_t          params_total;                    // request parameters total
    MTReportParam     config[64];                      // config parameters
    uint32_t          config_total;                    // config parameters total
-   uint32_t          reserved[64];                    // reserved
+   uint32_t          flags;                           // report flags
+   uint32_t          reserved[63];                    // reserved
   };
 #pragma pack(pop)
 //+------------------------------------------------------------------+
